@@ -3208,6 +3208,8 @@ void dsnote_app::cancel_if_internal() {
 void dsnote_app::cancel() {
     if (busy()) return;
 
+    qDebug() << "app cancel";
+
     m_current_stt_request.reset();
     m_pending_stt_request.reset();
 
@@ -4942,9 +4944,28 @@ void dsnote_app::undo_or_redu_note() {
 }
 
 void dsnote_app::handle_translator_settings_changed() {
-    if (service_state() != service_state_t::StateIdle) {
-        cancel();
+    switch (service_state()) {
+        case StateUnknown:
+        case StateNotConfigured:
+        case StateBusy:
+        case StateIdle:
+        case StateDownloading:
+        case StateImporting:
+        case StateExporting:
+            break;
+        case StateListeningManual:
+        case StateListeningAuto:
+        case StateTranscribingFile:
+        case StateListeningSingleSentence:
+        case StatePlayingSpeech:
+        case StateWritingSpeechToFile:
+        case StateTranslating:
+        case StateRepairingText:
+            qDebug() << "cancel due to translation settings change";
+            cancel();
+            break;
     }
+
     if (settings::instance()->translator_mode() &&
         settings::instance()->translate_when_typing()) {
         translate_delayed();
@@ -5336,18 +5357,17 @@ void dsnote_app::handle_mc_state_changed() {
                         mtag_tools::write(
                             /*path=*/m_dest_file_info.output_path.toStdString(),
                             /*mtag=*/{
-                                /*title=*/m_dest_file_info.title_tag
-                                    .toStdString(),
-                                /*artist=*/
-                                settings::instance()
-                                    ->mtag_artist_name()
-                                    .toStdString(),
-                                /*album=*/
-                                settings::instance()
-                                    ->mtag_album_name()
-                                    .toStdString(),
-                                /*comment=*/{},
-                                /*track=*/m_dest_file_info.track_tag.toInt()});
+                                .title =
+                                    m_dest_file_info.title_tag.toStdString(),
+                                .artist = settings::instance()
+                                              ->mtag_artist_name()
+                                              .toStdString(),
+                                .album = settings::instance()
+                                             ->mtag_album_name()
+                                             .toStdString(),
+                                .comment = {},
+                                .track = m_dest_file_info.track_tag.toInt(),
+                            });
                     }
                     emit save_note_to_file_done();
                 }
@@ -5550,11 +5570,19 @@ void dsnote_app::open_next_url() {
         return;
     }
 
+    auto url_to_import = m_urls_to_open.front();
+
     auto result = import_url_internal(
-        m_urls_to_open.front(), -1,
+        url_to_import, -1,
         m_stt_destination == stt_destination_t::note_replace);
 
     qDebug() << "import url result:" << result;
+
+    if (m_urls_to_open.empty() || m_urls_to_open.front() != url_to_import) {
+        qDebug() << "urls queue changed during import, likely due to cancel => "
+                    "ignore result";
+        return;
+    }
 
     switch (result) {
         case dsnote_app::url_import_result_t::ok_streams_selection:
@@ -5618,7 +5646,11 @@ void dsnote_app::import_urls(const QList<QUrl> &input_urls, bool replace) {
 }
 
 void dsnote_app::reset_urls_queue() {
-    if (!m_urls_to_open.empty()) m_urls_to_open = std::queue<QUrl>{};
+    if (!m_urls_to_open.empty()) {
+        qDebug() << "reset urls queue: pending-urls-count="
+                 << m_urls_to_open.size();
+        m_urls_to_open = std::queue<QUrl>{};
+    }
 }
 
 void dsnote_app::close_desktop_notification() {
