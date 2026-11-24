@@ -794,6 +794,18 @@ Page {
                                 remorse.execute(qsTr("Resetting tips and hints"), function() { _settings.reset_hints() } )
                             }
                         }
+
+                        TextSwitch {
+                            automaticCheck: false
+                            checked: _settings.logger_log_to_file
+                            text: qsTr("Log to a file")
+                            description: qsTr("Writes diagnostic logs to a file.") + " " + 
+                                         qsTr("Helps with troubleshooting.") + " " +
+                                         qsTr("Logs are saved to: %1").arg(_settings.logger_file)
+                            onClicked: {
+                                _settings.logger_log_to_file = !_settings.logger_log_to_file
+                            }
+                        }
                     }
                 }
             }

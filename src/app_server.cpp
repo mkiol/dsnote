@@ -38,7 +38,7 @@ app_server::app_server(const cmd::options &options, QObject *parent)
         && con.registerObject("/share/files", this)
 #endif
     ) {
-        qDebug() << "dbus app service registration successul";
+        qDebug() << "dbus app service registration successful";
 
         m_pending_request_timer.setSingleShot(true);
         m_pending_request_timer.setInterval(500);  // 1s;

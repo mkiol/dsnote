@@ -93,7 +93,10 @@
     X(fake_keyboard_layout, QString, QString{}, false, 0, 0, 0, false, 0)      \
     X(x11_compose_file, QString, QString{}, false, 0, 0, 0, false, 0)          \
     X(py_path, QString, QString{}, true, 0, 0, 0, false, 0)                    \
-    X(mnt_echo, bool, false, false, false, true, 0, false, 0)
+    X(mnt_echo, bool, false, false, false, true, 0, false, 0)                  \
+    X(logger_log_to_file, bool, false, true, false, true, 0, true, 0)          \
+    X(logger_file, QString, settings::default_app_logger_file(), true, 0, 0,   \
+      0, false, 0)
 
 // name, default-value
 #define GPU_SCAN_TABLE                                          \
@@ -869,6 +872,7 @@ class settings : public QSettings, public singleton<settings> {
     settings();
 
     static launch_mode_t launch_mode;
+    static QString logger_file(launch_mode_t launch_mode);
     void update_setting(const QString &name, const QVariant &new_value,
                         bool force);
     QString module_checksum(const QString &name) const;
@@ -1354,6 +1358,8 @@ class settings : public QSettings, public singleton<settings> {
         hw_t hw_type,
         std::underlying_type_t<hw_feature_flags_t> hw_feature_flags);
     static QString device_id();
+    static QString default_app_logger_file();
+    static QString default_service_logger_file();
 
 #ifdef USE_DESKTOP
     static portal_appearance_t portal_appearance_info();

@@ -192,6 +192,20 @@ ColumnLayout {
         }
     }
 
+    CheckBoxSetting {
+        optionName: "logger_log_to_file"
+        text: qsTranslate("SettingsPage", "Log to a file")
+        toolTipText: qsTranslate("SettingsPage", "Writes diagnostic logs to a file.") + " " + 
+                     qsTranslate("SettingsPage", "Helps with troubleshooting.") + " " +
+                     qsTranslate("SettingsPage", "Logs are saved to: %1").arg(_settings.logger_file)
+    }
+
+    TipMessage {
+        indends: 1
+        visible: _settings.logger_log_to_file
+        text: qsTranslate("SettingsPage", "Logs are saved to: %1").arg(_settings.logger_file)
+    }
+
     Item {
         Layout.fillHeight: true
     }

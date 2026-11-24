@@ -274,7 +274,7 @@ QVariantList variant_list_from_list(const QStringList &list) {
 
 speech_service::speech_service(QObject *parent)
     : QObject{parent}, m_dbus_service_adaptor{this} {
-    qDebug() << "starting service:" << settings::launch_mode;
+    qDebug() << "starting service: launch-mode=" << settings::launch_mode;
 
     connect(models_manager::instance(), &models_manager::models_changed, this,
             &speech_service::handle_models_changed);
@@ -455,6 +455,13 @@ speech_service::speech_service(QObject *parent)
             Qt::QueuedConnection);
 
     if (settings::launch_mode == settings::launch_mode_t::service) {
+        connect(
+            settings::instance(), &settings::logger_log_to_file_changed, this,
+            [] {
+                qWarning() << "log-to-file setting changed => shutting down";
+                QCoreApplication::quit();
+            },
+            Qt::QueuedConnection);
         connect(
             this, &speech_service::state_changed, this,
             [this]() {

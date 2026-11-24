@@ -830,12 +830,15 @@ int main(int argc, char* argv[]) {
     QGuiApplication::setApplicationVersion(QStringLiteral(APP_VERSION));
 
     auto cmd_opts = check_options(app);
-
     if (!cmd_opts.valid) return 0;
 
-    Logger::init(
-        cmd_opts.verbose ? Logger::LogType::Trace : Logger::LogType::Error,
-        cmd_opts.log_file.toStdString());
+    auto logger_log_file = cmd_opts.log_file.isEmpty()
+                               ? settings::logger_file(cmd_opts.launch_mode)
+                               : cmd_opts.log_file;
+    Logger::init(cmd_opts.verbose || !logger_log_file.isEmpty()
+                     ? Logger::LogType::Trace
+                     : Logger::LogType::Error,
+                 logger_log_file.toStdString());
     initQtLogger();
     initAvLogger();
 
@@ -854,8 +857,7 @@ int main(int argc, char* argv[]) {
     }
 
     settings::launch_mode = cmd_opts.launch_mode;
-
-    switch (cmd_opts.launch_mode) {
+    switch (settings::launch_mode) {
         case settings::launch_mode_t::service:
             LOGD("starting service");
             start_service(cmd_opts);

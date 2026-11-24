@@ -381,6 +381,39 @@ settings::settings() : QSettings{settings_filepath(), QSettings::NativeFormat} {
         .removeRecursively();
 }
 
+QString settings::default_app_logger_file() {
+    QDir dir{QStandardPaths::writableLocation(QStandardPaths::CacheLocation)};
+    QDir{}.mkpath(dir.absolutePath());
+    return dir.absoluteFilePath(QStringLiteral("dsnote_log.txt"));
+}
+
+QString settings::default_service_logger_file() {
+    QDir dir{QStandardPaths::writableLocation(QStandardPaths::CacheLocation)};
+    QDir{}.mkpath(dir.absolutePath());
+    return dir.absoluteFilePath(QStringLiteral("dsnote_service_log.txt"));
+}
+
+QString settings::logger_file(launch_mode_t launch_mode) {
+    QSettings s{settings_filepath(), QSettings::NativeFormat};
+
+    if (!s.value("logger_log_to_file", false).toBool()) {
+        // logging to file not enabled
+        return {};
+    }
+
+    if (launch_mode == launch_mode_t::service) {
+        return default_service_logger_file();
+    }
+
+    auto file_path =
+        s.value("logger_file", default_app_logger_file()).toString();
+    if (file_path.isEmpty()) {
+        file_path = default_app_logger_file();
+    }
+
+    return file_path;
+}
+
 #define X(xname, xtype, xdvalue, xrestart, xmin_value, xmax_value, xstep,    \
           xneed_update, ...)                                                 \
     xtype settings::xname() const {                                          \
@@ -505,9 +538,9 @@ QString settings::models_dir_name() const {
 }
 
 QString settings::cache_dir() const {
-    auto dir = value(QStringLiteral("service/cache_dir"),
-                     value(QStringLiteral("cache_dir")))
-                   .toString();
+    auto dir =
+        value(QStringLiteral("cache_dir"), value(QStringLiteral("cache_dir")))
+            .toString();
     if (dir.isEmpty()) {
         dir = QStandardPaths::writableLocation(QStandardPaths::CacheLocation);
         QDir{}.mkpath(dir);
@@ -522,7 +555,7 @@ QUrl settings::cache_dir_url() const {
 
 void settings::set_cache_dir(const QString& value) {
     if (cache_dir() != value) {
-        setValue(QStringLiteral("service/cache_dir"), value);
+        setValue(QStringLiteral("cache_dir"), value);
         emit cache_dir_changed();
     }
 }
