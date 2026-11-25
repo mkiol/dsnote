@@ -43,6 +43,8 @@ QString icon_provider::theme_dir() {
         path = pathTo(QStringLiteral("images/z1.75"));
     } else if (ratio == 2.0) {
         path = pathTo(QStringLiteral("images/z2.0"));
+    } else if (ratio == 2.5) {
+        path = pathTo(QStringLiteral("images/z2.5"));
     } else {
         qWarning() << "unknown pixel ratio so, defaulting to 1.0";
         path = pathTo(QStringLiteral("images/z1.0"));
@@ -50,14 +52,22 @@ QString icon_provider::theme_dir() {
     return path;
 }
 
-QString icon_provider::path_to_id(const QString &id) {
-    QDir dir{theme_dir()};
+QString icon_provider::path_to_id(const QString &id) const {
+    QDir dir{m_theme_dir};
     auto filepath = dir.absoluteFilePath(id.split('?').at(0) + ".png");
     if (!QFile::exists(filepath)) {
         // icon file does not exist => fallback to default icon
         filepath = dir.absoluteFilePath(QStringLiteral("icon-m-item.png"));
     }
     return filepath;
+}
+
+QUrl icon_provider::requestUrl(const QString &id) const {
+    return QUrl::fromLocalFile(path_to_id(id));
+}
+
+QString icon_provider::requestFile(const QString &id) const {
+    return path_to_id(id);
 }
 
 QPixmap icon_provider::requestPixmap(const QString &id, QSize *size,

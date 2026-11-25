@@ -32,6 +32,7 @@
 #include <sailfishapp.h>
 
 #include <QQmlEngine>
+#include <QQuickImageProvider>
 #include <QQuickItem>
 #include <QQuickView>
 #include <QtQml>
@@ -780,7 +781,8 @@ static void start_app(const cmd::options& options,
                                 &dbus_app_server);
 
 #ifdef USE_SFOS
-    view->engine()->addImageProvider(QStringLiteral("icons"), new icon_provider{});
+    view->engine()->addImageProvider(QStringLiteral("icons"),
+                                     s->get_icon_provider());
 
     // add module search path so Opal modules can be found
     view->engine()->addImportPath(

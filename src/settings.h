@@ -19,12 +19,19 @@
 #ifdef USE_DESKTOP
 #include <QQmlApplicationEngine>
 #endif
+#ifdef USE_SFOS
+#include <QQuickImageProvider>
+#include <memory>
+#endif
 
 #include <optional>
 
 #include "engine_table.hxx"
 #include "qdebug.h"
 #include "singleton.h"
+#ifdef USE_SFOS
+#include "icon_provider.hpp"
+#endif
 
 // 1-property-name, 2-type, 3-default-value, 4-restart-required, 5-min-value,
 // 6-max-value, 7-step, 8-update-to-service-needed, 9-dummy
@@ -1119,6 +1126,12 @@ class settings : public QSettings, public singleton<settings> {
     Q_INVOKABLE void trans_rule_move_up(int index);
     Q_INVOKABLE void trans_rule_move_down(int index);
     Q_INVOKABLE void trans_rule_clone(int index);
+#ifdef USE_SFOS
+    Q_INVOKABLE QUrl url_to_icon(const QString &icon_id) const {
+        return m_icon_provider->requestFile(icon_id);
+    }
+    QQuickImageProvider *get_icon_provider() { return m_icon_provider.get(); }
+#endif
 
     // service
     QString models_dir() const;
@@ -1336,6 +1349,9 @@ class settings : public QSettings, public singleton<settings> {
     bool m_native_style = false;
     bool m_kde = false;
     QStringList m_available_qt_styles;
+#ifdef USE_SFOS
+    std::unique_ptr<icon_provider> m_icon_provider;
+#endif
 
 #define X(xname, xtype, ...)                             \
     static xtype normalized_##xname(const xtype &value); \

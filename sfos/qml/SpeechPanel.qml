@@ -1,4 +1,4 @@
-/* Copyright (C) 2021-2023 Michal Kosciesza <michal@mkiol.net>
+/* Copyright (C) 2021-2026 Michal Kosciesza <michal@mkiol.net>
  *
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this
@@ -96,32 +96,6 @@ Item {
         font.italic: root._empty
     }
 
-    onStatusChanged: {
-        if (root.status === 5) blinkAnimation.start()
-        else {
-            blinkAnimation.stop()
-            pauseButton.opacity = 1.0
-        }
-    }
-
-    SequentialAnimation {
-        id: blinkAnimation
-
-        loops: Animation.Infinite
-
-        FadeAnimator {
-            target: pauseButton
-            from: 1.0
-            to: 0.0
-            duration: 500
-        }
-        FadeAnimator {
-            target: pauseButton
-            from: 0.0
-            to: 1.0
-            duration: 500
-        }
-    }
 
     IconButton {
         id: pauseButton

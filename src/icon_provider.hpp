@@ -17,6 +17,8 @@
 class icon_provider : public QQuickImageProvider {
    public:
     icon_provider();
+    QUrl requestUrl(const QString &id) const;
+    QString requestFile(const QString &id) const;
     QPixmap requestPixmap(const QString &id, QSize *size,
                           const QSize &requested_size) override;
 
@@ -25,7 +27,7 @@ class icon_provider : public QQuickImageProvider {
     QString cacheDir;
 
     static QString theme_dir();
-    static QString path_to_id(const QString &id);
+    QString path_to_id(const QString &id) const;
 };
 
 #endif  // ICON_PROVIDER_H

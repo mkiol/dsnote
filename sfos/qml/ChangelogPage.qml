@@ -47,6 +47,7 @@ Page {
                 <li>Improvements for devices with camera cutout (the notch at the top of the screen).
                     Use setting option to add extra padding to keep content below camera cutout
                     (<i>Settings</i> &rarr; <i>User Interface</i> &rarr; <i>Keep content below camera cutout</i>).</li>
+                <li>New Cover actions: start listen and pause read.</li>
                 </ul>
                 <p>" + qsTr("Speech to Text") + "</p>
                 <ul>

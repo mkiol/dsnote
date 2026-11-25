@@ -367,18 +367,34 @@ settings::settings() : QSettings{settings_filepath(), QSettings::NativeFormat} {
     LOGD("flatpak: " << is_flatpak()
                      << (is_flatpak_tiny() ? " (tiny package)" : ""));
 
-    if (launch_mode != launch_mode_t::app) {
-        // in app mode, flags are updated in fa
-        update_addon_flags();
-        update_system_flags();
-        enforce_num_threads();
-        LOGD("error-flags: " << static_cast<error_flags_t>(m_error_flags));
+    switch (launch_mode) {
+        case launch_mode_t::app:
+            // in app mode, flags are updated in fa
+            break;
+        case launch_mode_t::app_standalone:
+        case launch_mode_t::service:
+            update_addon_flags();
+            update_system_flags();
+            enforce_num_threads();
+            LOGD("error-flags: " << static_cast<error_flags_t>(m_error_flags));
+            break;
     }
 
-    // remove qml cache
-    QDir{QStandardPaths::writableLocation(QStandardPaths::CacheLocation) +
-         "/qmlcache"}
-        .removeRecursively();
+    switch (launch_mode) {
+        case launch_mode_t::service:
+            break;
+        case launch_mode_t::app:
+        case launch_mode_t::app_standalone:
+            // remove qml cache
+            QDir{QStandardPaths::writableLocation(
+                     QStandardPaths::CacheLocation) +
+                 "/qmlcache"}
+                .removeRecursively();
+#ifdef USE_SFOS
+            m_icon_provider = std::make_unique<icon_provider>();
+#endif
+            break;
+    }
 }
 
 QString settings::default_app_logger_file() {

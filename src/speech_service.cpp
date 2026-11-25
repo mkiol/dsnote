@@ -3737,9 +3737,7 @@ QVariantMap speech_service::features_availability() {
     m_features_availability.insert("vosk-stt",
                                    QVariantList{ma.stt_vosk, "Vosk STT"});
 
-#ifdef USE_MBROLA
-    ma.tts_espeak_mbrola = true;
-#endif
+    ma.tts_espeak_mbrola = !QStandardPaths::findExecutable("mbrola").isEmpty();
     m_features_availability.insert("espeak-mbrola-tts",
                                    QVariantList{ma.tts_espeak_mbrola, "MBROLA TTS"});
 

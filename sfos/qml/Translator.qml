@@ -49,10 +49,10 @@ Item {
 
     onEnabledChanged: root.update()
     Component.onCompleted: root.update()
-    onTextAreaHeightChanged: {
-        noteTextArea.scrollToBottom()
-        translatedNoteTextArea.scrollToBottom()
-    }
+    // onTextAreaHeightChanged: {
+    //     noteTextArea.scrollToBottom()
+    //     translatedNoteTextArea.scrollToBottom()
+    // }
 
     function update() {
         if (!root.enabled || app.busy || service.busy) return;

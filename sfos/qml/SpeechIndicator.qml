@@ -47,8 +47,6 @@ Item {
             Behavior on opacity { FadeAnimator { duration: 100 } }
 
             SequentialAnimation {
-                id: animation
-
                 running: root.status === 1 || root.status === 4
                 loops: Animation.Infinite
                 alwaysRunToEnd: true
@@ -113,6 +111,8 @@ Item {
     }
 
     Row {
+        id: waveWidget
+
         visible: root.status === 0 || root.status === 1 ||
                  root.status === 4 || root.status === 5
         x: root.width / 8
@@ -123,6 +123,26 @@ Item {
         }
     }
 
+    SequentialAnimation {
+        running: root.status === 5
+        loops: Animation.Infinite
+        alwaysRunToEnd: true
+
+        NumberAnimation {
+            target: waveWidget
+            properties: "opacity"
+            from: 1.0
+            to: 0.0
+            duration: 500
+        }
+        NumberAnimation {
+            target: waveWidget
+            properties: "opacity"
+            from: 0.0
+            to: 1.0
+            duration: 500
+        }
+    }
 
     Grid {
         visible: root.status === 2 || root.status === 3
