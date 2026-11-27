@@ -5,12 +5,10 @@ Name:       harbour-dsnote
 %define __requires_exclude ^libstt.*|libkenlm.*|libtensorflowlite.*|libtflitedelegates.*|libopenblas.*|libwhisper*|libggml*|libparakeet*|libbergamota*|libvosk.*|libonnxruntime.*|libRHVoice*|libaprilasr.*|libgomp.*$
 %define _unpackaged_files_terminate_build 0
 
-%if %{getenv:SFOS_HARBOUR} > 0
-%define sfos_harbour 1
+%if "%{getenv:SFOS_HARBOUR}" != "" && "%{getenv:SFOS_HARBOUR}" != "0"
+%global sfos_harbour %{getenv:SFOS_HARBOUR}
 %endif
 # << macros
-
-%global debug_package %{nil}
 
 Summary:        Speech Note
 Version:        4.9.1

@@ -167,6 +167,7 @@ CoverBackground {
         CoverAction {
             iconSource: {
                 if (root.showActionListen) return "image://theme/icon-cover-unmute"
+                if (root.showActionRead) return "image://theme/icon-cover-play"
                 if (root.showActionStopListen) return root.stopIconUrl
                 if (root.showActionPauseRead) return "image://theme/icon-cover-pause"
                 if (root.showActionResumeRead) return "image://theme/icon-cover-play"
@@ -177,6 +178,11 @@ CoverBackground {
                 if (root.showActionListen) {
                     if (_settings.translator_mode) app.listen_mnt()
                     else app.listen()
+                    return
+                }
+                if (root.showActionRead) {
+                    if (_settings.translator_mode) app.play_speech_translator(app.translated_text.length > 0)
+                    else app.play_speech()
                     return
                 }
                 if (root.showActionStopListen) { app.stop_listen(); return }
