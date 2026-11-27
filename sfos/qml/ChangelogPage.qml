@@ -47,7 +47,8 @@ Page {
                 <li>Improvements for devices with camera cutout (the notch at the top of the screen).
                     Use setting option to add extra padding to keep content below camera cutout
                     (<i>Settings</i> &rarr; <i>User Interface</i> &rarr; <i>Keep content below camera cutout</i>).</li>
-                <li>New Cover actions: start listen and pause read.</li>
+                <li>New Cover actions: Start listen and Pause read.</li>
+                <li>Pull-down menu option to share a note</li>
                 </ul>
                 <p>" + qsTr("Speech to Text") + "</p>
                 <ul>
@@ -118,7 +119,7 @@ Page {
                 </ul>
                 <p>" + qsTr("User Interface") + "</p>
                 <ul>
-                <li>Import a note from a URL. Use the <i>Import a note from a URL</i> option in the main app toolbar to import text content from a link.
+                <li>Import a note from a URL. Use the <i>Import a note from URL</i> option in the main app toolbar to import text content from a link.
                     The URL must use HTTP or HTTPS. For HTML pages, you can choose to extract only the readable text or import the entire page.</li>
                 <li>Setting option to force the English language in the user interface</li>
                 <li>Switch between Notepad and Translator with a tab interface</li>
@@ -330,7 +331,7 @@ Page {
                     If your video file contains one or many subtitle streams, you can import the selected subtitles into notepad.</li>
                 <li>Unified file importing and exporting.
                     Text, subtitles, audio and video files can be imported or exported using unified pull-down menu option
-                    (<i>Import from a file</i> or <i>Export to a file</i>).</li>
+                    (<i>Import from file</i> or <i>Export to file</i>).</li>
                 <li>Settings option to enable/disable remembering the last note.
                     If the option is disabled, the last note will not be available after restarting the app.
                     (<i>User Interface</i> &rarr; <i>Remember the last note</i>)</li>

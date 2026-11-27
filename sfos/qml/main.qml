@@ -61,6 +61,15 @@ ApplicationWindow {
         appWin.activate()
     }
 
+    function shareText(text, title) {
+        var sa = Qt.createQmlObject("import Sailfish.Share 1.0; ShareAction{}", appWin);
+        sa.resources = [{ "data": text, "status": text, "name": "speech-note", linkTitle: "speech-note", "type": "text/plain" }]
+        sa.mimeType = "text/plain"
+        sa.title = title
+        sa.trigger()
+        sa.destroy()
+    }
+
     SpeechConfig {
         id: service
     }
