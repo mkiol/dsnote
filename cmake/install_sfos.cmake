@@ -45,9 +45,7 @@ function(install_rhvoice_library lib_name)
             message(FATAL_ERROR \"Expected one ${lib_name} versioned shared library in ${external_lib_dir}, found \${versioned_libs_count}: \${versioned_libs}\")
         endif()
         list(GET versioned_libs 0 versioned_lib)
-        execute_process(COMMAND ${CMAKE_STRIP} --strip-all \${versioned_lib})
-        execute_process(COMMAND ${patchelf_bin} --remove-rpath \${versioned_lib})
-        execute_process(COMMAND ${patchelf_bin} --set-rpath ${rpath_install_dir} \${versioned_lib})
+
         file(INSTALL DESTINATION \"\${CMAKE_INSTALL_PREFIX}/${lib_install_dir}\" TYPE PROGRAM FILES
             \${versioned_lib}
             \"${external_lib_dir}/${lib_name}.so.1\"

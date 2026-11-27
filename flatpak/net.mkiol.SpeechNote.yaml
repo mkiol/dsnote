@@ -203,20 +203,24 @@ modules:
 
   - name: onnx
     buildsystem: simple
+    build-options:
+      arch:
+        x86_64:
+          env:
+            ONNX_LIB_DIR: runtimes/linux-x64/native
+        aarch64:
+          env:
+            ONNX_LIB_DIR: runtimes/linux-arm64/native
     build-commands:
-      - "cp -r --no-target-directory ./include /app/include"
-      - "cp -r --no-target-directory ./lib /app/lib"
+      - "ln -sr ./${ONNX_LIB_DIR}/libonnxruntime.so ./${ONNX_LIB_DIR}/libonnxruntime.so.1.16.1"
+      - "cp -r --no-target-directory ./build/native/include /app/include"
+      - "cp -r --no-target-directory ./${ONNX_LIB_DIR} /app/lib"
     sources:
       - type: archive
-        only-arches:
-          - x86_64
-        url: https://github.com/microsoft/onnxruntime/releases/download/v1.16.1/onnxruntime-linux-x64-1.16.1.tgz
-        sha256: 53a0f03f71587ed602e99e82773132fc634b74c2d227316fbfd4bf67181e72ed
-      - type: archive
-        only-arches:
-          - aarch64
-        url: https://github.com/microsoft/onnxruntime/releases/download/v1.16.1/onnxruntime-linux-aarch64-1.16.1.tgz
-        sha256: f10851b62eb44f9e811134737e7c6edd15733d2c1549cb6ce403808e9c047385
+        url: https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime/1.16.1
+        dest-filename: onnxruntime.zip
+        strip-components: 0
+        sha256: a868f266afdf52be9c05c4e7152f5d0c2ae523acb5422f9f70c71c8f31865736
 
   - name: piperphonemize
     buildsystem: cmake-ninja

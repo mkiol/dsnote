@@ -5077,8 +5077,11 @@ void speech_service::setup_env() {
     }
 
     const auto *has_overide_ver = getenv("HSA_OVERRIDE_GFX_VERSION");
-    if (has_overide_ver)
+    if (has_overide_ver) {
         qDebug() << "HSA_OVERRIDE_GFX_VERSION:" << has_overide_ver;
+    }
+
+    set_env("ORT_DISABLE_TELEMETRY", "1");
 }
 
 void speech_service::setup_modules() {

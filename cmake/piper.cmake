@@ -4,29 +4,31 @@ set(piper_checksum "765086f555a3bc8550ff4700ee074de691a1ab44c12c549035ae17b6a143
 set(piperphonemize_source_url "https://github.com/rhasspy/piper-phonemize/archive/ba3cc06c5248215928821f1393b2b854a936991a.zip")
 set(piperphonemize_checksum "802ccf0cb234dc848106d5b3682a2ec543f27723734e4352b49fccab8214d740")
 
-set(onnx_arm32_url "https://github.com/mkiol/dsnote/releases/download/v2.0.1/onnxruntime-linux-arm32-1.14.tgz")
-set(onnx_arm32_checksum "4e221f5da63526cd7060a0e21350afc5eb9ba9c050f7ae15d4f34ce1c1d1480f")
-set(onnx_x8664_url "https://github.com/microsoft/onnxruntime/releases/download/v1.16.1/onnxruntime-linux-x64-1.16.1.tgz")
-set(onnx_x8664_checksum "53a0f03f71587ed602e99e82773132fc634b74c2d227316fbfd4bf67181e72ed")
-set(onnx_arm64_url "https://github.com/microsoft/onnxruntime/releases/download/v1.16.1/onnxruntime-linux-aarch64-1.16.1.tgz")
-set(onnx_arm64_checksum "f10851b62eb44f9e811134737e7c6edd15733d2c1549cb6ce403808e9c047385")
-
 set(spdlog_source_url "https://github.com/gabime/spdlog/archive/refs/tags/v1.17.0.tar.gz")
 set(spdlog_checksum "d8862955c6d74e5846b3f580b1605d2428b11d97a410d86e2fb13e857cd3a744")
 
 if(arch_x8664)
-    set(onnx_url ${onnx_x8664_url})
-    set(onnx_checksum ${onnx_x8664_checksum})
+    set(onnx_url "https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime/1.16.1")
+    set(onnx_checksum "a868f266afdf52be9c05c4e7152f5d0c2ae523acb5422f9f70c71c8f31865736")
+    set(onnx_include_dir "build/native/include")
+    set(onnx_lib_dir "runtimes/linux-x64/native")
+    set(onnx_ver "1.16.1")
 elseif(arch_arm32)
-    set(onnx_url ${onnx_arm32_url})
-    set(onnx_checksum ${onnx_arm32_checksum})
+    set(onnx_url "https://github.com/mkiol/dsnote/releases/download/v2.0.1/onnxruntime-linux-arm32-1.14.tgz")
+    set(onnx_checksum "4e221f5da63526cd7060a0e21350afc5eb9ba9c050f7ae15d4f34ce1c1d1480f")
+    set(onnx_include_dir "include")
+    set(onnx_lib_dir "lib")
+    set(onnx_ver "1.14.1")
 elseif(arch_arm64)
-    set(onnx_url ${onnx_arm64_url})
-    set(onnx_checksum ${onnx_arm64_checksum})
+    set(onnx_url "https://www.nuget.org/api/v2/package/Microsoft.ML.OnnxRuntime/1.16.1")
+    set(onnx_checksum "a868f266afdf52be9c05c4e7152f5d0c2ae523acb5422f9f70c71c8f31865736")
+    set(onnx_include_dir "build/native/include")
+    set(onnx_lib_dir "runtimes/linux-arm64/native")
+    set(onnx_ver "1.16.1")
 endif()
 
 ExternalProject_Add(onnx
-    SOURCE_DIR ${external_dir}/onnx
+    SOURCE_DIR ${PROJECT_BINARY_DIR}/external/onnx
     BINARY_DIR ${PROJECT_BINARY_DIR}/external/onnx
     INSTALL_DIR ${PROJECT_BINARY_DIR}/external
     URL "${onnx_url}"
@@ -35,9 +37,10 @@ ExternalProject_Add(onnx
     CONFIGURE_COMMAND ""
     BUILD_COMMAND ""
     BUILD_ALWAYS False
-    INSTALL_COMMAND mkdir -p ${external_include_dir} && mkdir -p ${external_lib_dir} &&
-        cp -r --no-target-directory <SOURCE_DIR>/include ${external_include_dir} &&
-        cp -r --no-target-directory <SOURCE_DIR>/lib ${external_lib_dir}
+    INSTALL_COMMAND ln -sr <SOURCE_DIR>/${onnx_lib_dir}/libonnxruntime.so <SOURCE_DIR>/${onnx_lib_dir}/libonnxruntime.so.${onnx_ver} || true
+    COMMAND mkdir -p ${external_include_dir} && mkdir -p ${external_lib_dir} &&
+        cp -r --no-target-directory <SOURCE_DIR>/build/native/include ${external_include_dir} &&
+        cp -r --no-target-directory <SOURCE_DIR>/${onnx_lib_dir} ${external_lib_dir}
 )
 
 ExternalProject_Add(piperphonemize

@@ -6,7 +6,6 @@ if(NOT ${Boost_FOUND})
    message(FATAL_ERROR "Boost not found but it is required by RHVoice")
 endif()
 
-
 ExternalProject_Add(rhvoice
     SOURCE_DIR ${external_dir}/rhvoice
     BINARY_DIR ${PROJECT_BINARY_DIR}/external/rhvoice
