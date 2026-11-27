@@ -15,7 +15,7 @@ DialogPage {
     property alias selectedUrl: urlField.text
     readonly property bool canAccept: app.is_valid_url(urlField.text.trim())
 
-    title: qsTr("Import from a URL")
+    title: qsTr("Import from URL")
 
     onOpened: {
         urlField.text = app.clipboard_if_url()
@@ -41,7 +41,7 @@ DialogPage {
             Button {
                 Layout.alignment: Qt.AlignRight
                 enabled: root.canAccept
-                text: qsTr("Import from a URL")
+                text: qsTr("Import from URL")
                 icon.name: "globe-symbolic"
                 Keys.onReturnPressed: {
                     root.accept()

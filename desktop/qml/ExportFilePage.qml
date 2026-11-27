@@ -33,7 +33,7 @@ DialogPage {
         return false
     }
 
-    title: qsTr("Export to a file")
+    title: qsTr("Export to file")
 
     footer: Item {
         height: closeButton.height + appWin.padding

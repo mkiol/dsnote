@@ -20,7 +20,7 @@ DialogPage {
     RichLabel {
         text: "<p>" + qsTr("General") + "</p>
         <ul>
-        <li>Import a note from a URL. Use the <i>Import a note from a URL</i> option in the main app toolbar to import text content from a link.
+        <li>Import a note from a URL. Use the <i>Import note from URL</i> option in the main app toolbar to import text content from a link.
             The URL must use HTTP or HTTPS. For HTML pages, you can choose to extract only the readable text or import the entire page.</li>
         <li>Import and Export <i>Rules</i> to a JSON file.
             <i>Rules</i> let you apply text transformation after Speech to Text or before Text to Speech.
@@ -546,7 +546,7 @@ DialogPage {
         <li>Support for more subtitles formats. You can import and export subtitles in SRT, WebVTT and ASS formats.</li>
         <li>Unified file importing and exporting.
             Text, subtitles, audio and video files can be imported or exported using unified menu bar option
-            (<i>Import from a file</i> or <i>Export to a file</i>).</li>
+            (<i>Import from file</i> or <i>Export to file</i>).</li>
         <li>Settings option to enable/disable remembering the last note.
             If the option is disabled, the last note will not be available after restarting the app.
             (<i>User Interface</i> &rarr; <i>Remember the last note</i>)</li>
@@ -591,7 +591,7 @@ DialogPage {
         <li>Mixing speech with audio from an existing file.
             When exporting to a file, you can overlay speech with audio from an existing media file.
             This can be useful when creating voice overs from subtitles
-            (<i>Export to a file</i> &rarr; <i>Mix speech with audio from an existing file</i>).</li>
+            (<i>Export to file</i> &rarr; <i>Mix speech with audio from an existing file</i>).</li>
         <li>Context menu option to read from cursor position or read only selected text.
             To activate context menu use mouse right click.</li>
         <li>Speech audio is always normalized after TTS processing.</li>
@@ -664,7 +664,7 @@ DialogPage {
         <li>New <i>Distil</i> Faster Whisper models for English.
             Distil models are potentially faster than regular models.</li>
         <li>WhisperCpp and FasterWhisper enabled for Chinese-Cantonese language (广东话)</li>
-        <li>Support for Speex audio codec in <i>Transcribe a file</i></li>
+        <li>Support for Speex audio codec in <i>Transcribe file</i></li>
         <li>Translate to English option for WhisperCpp and FasterWhisper models.
             To automatically translate to English, use the switch to the right of the model selection box.
             The option is only visible if you select a non-English <i>WhisperCpp</i> or <i>FasterWhisper</i> model.</li>
@@ -775,7 +775,7 @@ DialogPage {
             instead of being inserted into the current note.</li>
         <li>Stop listening button. Unlike Cancel, with this button you can stop listening but
             the already recorded voice will be decoded into text.</li>
-        <li>Support for Opus audio codec in <i>Transcribe a file</i></li>
+        <li>Support for Opus audio codec in <i>Transcribe file</i></li>
         <li>More effective GPU acceleration for Whisper models. Average decoding time has been shortened by 3 times.</li>
         <li>New Whisper models for English: <i>Distil-Whisper Medium</i> and <i>Distil-Whisper Large-v2</i>.
             Both Distil models are faster than currently enabled <i>Whisper Medium</i> and <i>Whisper Large</i>.</li>
@@ -852,7 +852,7 @@ DialogPage {
         </ul>
         <p>" + qsTr("Speech to Text") + "</p>
         <ul>
-        <li>Support for video files transcription. With <i>Transcribe a file</i> menu option you can convert
+        <li>Support for video files transcription. With <i>Transcribe file</i> menu option you can convert
             audio file or audio from video file to text.
             Following video formats are supported: MP4, MKV, Ogg.
         </li>

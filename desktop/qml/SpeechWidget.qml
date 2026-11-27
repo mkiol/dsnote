@@ -132,10 +132,10 @@ RowLayout {
                                         (app.speech_to_file_progress > 0.0 ? " " +
                                                                              Math.round(app.speech_to_file_progress * 100) + "%" : "")
                             if (app.state === DsnoteApp.StateImporting)
-                                return qsTr("Importing from a file...") +
+                                return qsTr("Importing from file...") +
                                         (app.mc_progress > 0.0 ? " " + Math.round(app.mc_progress * 100) + "%" : "")
                             if (app.state === DsnoteApp.StateExporting)
-                                return qsTr("Exporting to a file...") +
+                                return qsTr("Exporting to file...") +
                                         (app.mc_progress > 0.0 ? " " + Math.round(app.mc_progress * 100) + "%" : "")
                             if (app.state === DsnoteApp.StateTranslating)
                                 return qsTr("Translating...") +

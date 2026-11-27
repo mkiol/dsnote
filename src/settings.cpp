@@ -1474,7 +1474,7 @@ QUrl settings::url_from_file_path(const QString& file_path) const {
     if (url.scheme().isEmpty()) {
         return QUrl::fromLocalFile(file_path);
     }
-    // file_path is already a url
+    // file_path is already url
     return url;
 }
 

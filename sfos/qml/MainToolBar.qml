@@ -35,7 +35,7 @@ PullDownMenu {
     MenuItem {
         visible: !_settings.translator_mode
         enabled: !app.busy
-        text: qsTr("Import from a file")
+        text: qsTr("Import from file")
         onClicked: {
             pageStack.push(fileReadDialog)
         }
@@ -44,7 +44,7 @@ PullDownMenu {
     MenuItem {
         visible: !_settings.translator_mode
         enabled: !app.busy
-        text: qsTr("Import from a URL")
+        text: qsTr("Import from URL")
         onClicked: {
             pageStack.push(Qt.resolvedUrl("ImportUrlDialog.qml"))
         }
@@ -52,24 +52,37 @@ PullDownMenu {
 
     MenuItem {
         enabled: app.note.length !== 0 && !app.busy
-        text: qsTr("Export to a file")
+        text: qsTr("Export to file")
         onClicked: {
             pageStack.push(Qt.resolvedUrl("ExportFilePage.qml"), {translated: false})
         }
     }
 
     MenuItem {
-        visible: _settings.translator_mode
+        enabled: app.note.length !== 0 && !app.busy
+        text: qsTr("Share")
+        onClicked: appWin.shareText(app.note, qsTr("Share note"))
+    }
+
+    MenuItem {
+        visible: _settings.translator_mode && app.mnt_configured
         enabled: app.translated_text.length !== 0 && !app.busy
-        text: qsTr("Export the translation to a file")
+        text: qsTr("Export translation to file")
         onClicked: {
             pageStack.push(Qt.resolvedUrl("ExportFilePage.qml"), {translated: true})
         }
     }
 
+    MenuItem {
+        visible: _settings.translator_mode && app.mnt_configured
+        enabled: app.translated_text.length !== 0 && !app.busy
+        text: qsTr("Share translation")
+        onClicked: appWin.shareText(app.translated_text, qsTr("Share translation"))
+    }
+
     IconMenuItem {
-        visible: _settings.translator_mode
-        icon.source: "image://theme/icon-m-transfer?" + (down ? Theme.highlightColor : Theme.primaryColor)
+        visible: _settings.translator_mode && app.mnt_configured
+        icon.source: "image://theme/icon-m-transfer?" + (down ? Theme.primaryColor : color)
         enabled: !app.busy && app.mnt_configured && app.state === DsnoteApp.StateIdle
         text: qsTr("Switch languages")
         anchors.horizontalCenter: parent.horizontalCenter
@@ -82,8 +95,8 @@ PullDownMenu {
 
     IconMenuItem {
         visible: app.feature_pinyin && ((_settings.translator_mode && (app.active_mnt_lang == "zh" || app.active_mnt_out_lang == "zh")) ||
-                 (!_settings.translator_mode && (app.active_stt_model.lastIndexOf("zh") === 0 || app.active_tts_model.lastIndexOf("zh") === 0)))
-        icon.source: "image://icons/icon-m-pinyin?" + (down ? Theme.highlightColor : Theme.primaryColor)
+                 (!_settings.translator_mode && (app.active_stt_model.lastIndexOf("zh") === 0 || (app.mnt_configured && app.active_tts_model.lastIndexOf("zh") === 0))))
+        icon.source: "image://icons/icon-m-pinyin?" + (down ? Theme.primaryColor : color)
         enabled: !app.busy && app.state === DsnoteApp.StateIdle && app.note.length !== 0
         text: qsTr("Toggle Hanzi/Pinyin")
         anchors.horizontalCenter: parent.horizontalCenter
@@ -101,7 +114,7 @@ PullDownMenu {
     readonly property bool canCancelMnt: app.state === DsnoteApp.StateTranslating &&
                                          app.task_state !== DsnoteApp.TaskStateCancelling
     MenuItem {
-        visible: _settings.translator_mode && app.state === DsnoteApp.StateTranslating
+        visible: _settings.translator_mode && app.mnt_configured && app.state === DsnoteApp.StateTranslating
         enabled: root.canCancelMnt
         text: app.task_state === DsnoteApp.TaskStateCancelling ? qsTr("Cancelling...") : qsTr("Cancel")
         onClicked: {

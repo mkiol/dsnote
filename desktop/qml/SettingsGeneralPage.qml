@@ -194,7 +194,7 @@ ColumnLayout {
 
     CheckBoxSetting {
         optionName: "logger_log_to_file"
-        text: qsTranslate("SettingsPage", "Log to a file")
+        text: qsTranslate("SettingsPage", "Log to file")
         toolTipText: qsTranslate("SettingsPage", "Writes diagnostic logs to a file.") + " " + 
                      qsTranslate("SettingsPage", "Helps with troubleshooting.") + " " +
                      qsTranslate("SettingsPage", "Logs are saved to: %1").arg(_settings.logger_file)

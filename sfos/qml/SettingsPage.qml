@@ -798,7 +798,7 @@ Page {
                         TextSwitch {
                             automaticCheck: false
                             checked: _settings.logger_log_to_file
-                            text: qsTr("Log to a file")
+                            text: qsTr("Log to file")
                             description: qsTr("Writes diagnostic logs to a file.") + " " + 
                                          qsTr("Helps with troubleshooting.") + " " +
                                          qsTr("Logs are saved to: %1").arg(_settings.logger_file)

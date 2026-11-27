@@ -208,7 +208,7 @@ DialogPage {
 
             Layout.fillWidth: root.verticalMode
             icon.name: "document-open-symbolic"
-            text: qsTr("Import from a file")
+            text: qsTr("Import from file")
             onClicked: fileReadDialog.open()
 
             ToolTip.delay: Qt.styleHints.mousePressAndHoldInterval

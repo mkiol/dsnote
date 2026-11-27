@@ -130,7 +130,7 @@ ToolBar {
                                 enabled: !app.busy && app.state === DsnoteApp.StateIdle
                                 action: Action {
                                     icon.name: "document-open-symbolic"
-                                    text: qsTr("Import from a file")
+                                    text: qsTr("Import from file")
                                     shortcut: StandardKey.Open
                                     onTriggered: fileReadDialog.open()
                                 }
@@ -146,7 +146,7 @@ ToolBar {
                                 enabled: !app.busy && app.state === DsnoteApp.StateIdle
                                 action: Action {
                                     icon.name: "globe-symbolic"
-                                    text: qsTr("Import from a URL")
+                                    text: qsTr("Import from URL")
                                     shortcut: "Ctrl+U"
                                     onTriggered: appWin.openDialog("ImportUrlDialog.qml")
                                 }
@@ -158,7 +158,7 @@ ToolBar {
                                 action: Action {
                                     enabled: app.note.length !== 0 && !app.busy && app.state === DsnoteApp.StateIdle
                                     icon.name: "document-save-symbolic"
-                                    text: qsTr("Export to a file")
+                                    text: qsTr("Export to file")
                                     shortcut: StandardKey.Save
                                     onTriggered: appWin.openDialog("ExportFilePage.qml", {"translated": false})
                                 }
@@ -174,7 +174,7 @@ ToolBar {
                                 action: Action {
                                     enabled: app.translated_text.length !== 0 && _settings.translator_mode && !app.busy && app.state === DsnoteApp.StateIdle
                                     icon.name: "document-save-symbolic"
-                                    text: qsTr("Export the translation to a file")
+                                    text: qsTr("Export translation to file")
                                     onTriggered: appWin.openDialog("ExportFilePage.qml", {"translated": true})
                                 }
                                 visible: enabled
@@ -379,7 +379,7 @@ ToolBar {
     Dialogs.FileDialog {
         id: fileReadDialog
 
-        title: qsTr("Import from a file")
+        title: qsTr("Import from file")
         nameFilters: [
             qsTr("All supported files") + " (*.txt *.srt *.ass *.ssa *.sub *.vtt *.wav *.mp3 *.ogg *.oga *.ogx *.opus *.spx *.flac *.m4a *.aac *.mp4 *.mkv *.ogv *.webm)",
             qsTr("All files") + " (*)"]

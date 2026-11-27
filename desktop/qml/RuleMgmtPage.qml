@@ -195,7 +195,7 @@ DialogPage {
 
             ToolTip.delay: Qt.styleHints.mousePressAndHoldInterval
             ToolTip.visible: hovered
-            ToolTip.text: qsTr("Select rules and export to a file")
+            ToolTip.text: qsTr("Select rules and export to file")
             hoverEnabled: true
         }
 
@@ -219,7 +219,7 @@ DialogPage {
 
             ToolTip.delay: Qt.styleHints.mousePressAndHoldInterval
             ToolTip.visible: hovered
-            ToolTip.text: qsTr("Import rules from a file")
+            ToolTip.text: qsTr("Import rules from file")
             hoverEnabled: true
         }
 

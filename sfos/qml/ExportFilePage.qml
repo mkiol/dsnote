@@ -52,7 +52,7 @@ Dialog {
             width: parent.width
 
             DialogHeader {
-                acceptText: qsTr("Export to a file")
+                acceptText: qsTr("Export to file")
             }
 
             ComboBox {

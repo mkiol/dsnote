@@ -37,7 +37,7 @@ Dialog {
             width: parent.width
 
             DialogHeader {
-                acceptText: qsTr("Import from a URL")
+                acceptText: qsTr("Import from URL")
             }
 
             TextField {
