@@ -707,7 +707,7 @@ void tts_engine::post_process_wav(const std::string& wav_file,
     auto header = read_wav_header(is);
     unsigned int sample_size = sizeof(int16_t) * header.num_channels;
 
-    size_t header_size = is.tellg();
+    auto header_size = is.tellg();
     size -= header_size;
 
     auto t_silence_size = [&]() -> size_t {
@@ -764,7 +764,7 @@ void tts_engine::post_process_wav(const std::string& wav_file,
          << ", trailing-silence-size=" << t_silence_size
          << ", silence-to-add-size=" << silence_to_add_size);
 
-    is.seekg(0, std::ios::beg);
+    is.seekg(header_size, std::ios::beg);
 
     size -= t_silence_size;
 
@@ -946,9 +946,9 @@ void tts_engine::process_encode_speech(const task_t& task, size_t& speech_time,
         unsigned int silence_ms_scaled =
             m_config.trailing_silence_dur_msec *
             (task.speed > 10 ? (10U / std::clamp(task.speed, 1U, 20U)) : 1);
-        LOGD("silence_ms_scaled=" << m_config.trailing_silence_dur_msec
-                                  << " => " << silence_ms_scaled
-                                  << ", speed=" << task.speed);
+        LOGD("silence scaled: " << m_config.trailing_silence_dur_msec << " => "
+                                << silence_ms_scaled
+                                << ", speed=" << task.speed);
         post_process_wav(
             output_file_wav, m_config.trim_trailing_silence,
             m_config.has_option('0') || m_config.trim_trailing_silence
