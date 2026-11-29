@@ -29,9 +29,9 @@ class qwen3asr_engine : public stt_engine {
     ~qwen3asr_engine() override;
 
    private:
-    inline static const size_t m_speech_max_size = m_sample_rate * 60;  // 60s
+    inline static const size_t m_speech_max_size = k_sample_rate * 60;  // 60s
     // shorter audio is padded with silence (0.5s)
-    inline static const size_t m_speech_min_size = m_sample_rate / 2;
+    inline static const size_t m_speech_min_size = k_sample_rate / 2;
     // max number of generated tokens depends on audio length (some languages
     // need ~15 tokens per second of speech)
     inline static const size_t m_max_new_tokens_base = 256;
@@ -39,14 +39,14 @@ class qwen3asr_engine : public stt_engine {
     inline static const size_t m_context_max_size = 1000;  // unicode chars
 
     std::optional<py::object> m_model;
-    f32_buf_t m_speech_buf;
     bool m_auto_lang = false;
     // qwen language name or empty when auto-detection should be used
     std::string m_lang_name;
     std::atomic_bool m_cancel_requested = false;
 
     void create_model();
-    samples_process_result_t process_buff() override;
+    samples_process_result_t process_audio_impl(bool vad_status, bool sof,
+                                                bool eof) override;
     void decode_speech(const f32_buf_t& buf);
     static std::string lang_to_qwen_name(const std::string& lang,
                                          const std::string& lang_code);
@@ -56,8 +56,6 @@ class qwen3asr_engine : public stt_engine {
         const std::string& text, const std::string& lang, size_t first_n,
         size_t t0, size_t duration);
     static bool gpu_has_native_bf16(const py::module_& torch, int device_id);
-
-    void reset_impl() override;
     void stop_processing_impl() override;
     void start_processing_impl() override;
     void stop();

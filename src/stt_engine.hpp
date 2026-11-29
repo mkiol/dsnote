@@ -37,10 +37,14 @@ using namespace std::chrono_literals;
 
 class stt_engine {
    public:
-    enum class speech_mode_t { continuous = 0, single_sentence = 1 };
+    enum class speech_mode_t : uint8_t {
+        continuous = 0,
+        continuous_partial = 1,
+        single_sentence = 2,
+    };
     friend std::ostream& operator<<(std::ostream& os, speech_mode_t mode);
 
-    enum class speech_detection_status_t {
+    enum class speech_detection_status_t : uint8_t {
         no_speech = 0,
         speech_detected = 1,
         decoding = 2,
@@ -49,7 +53,7 @@ class stt_engine {
     friend std::ostream& operator<<(std::ostream& os,
                                     speech_detection_status_t status);
 
-    enum class vad_mode_t {
+    enum class vad_mode_t : uint8_t {
         aggressiveness0 = 0,
         aggressiveness1 = 1,
         aggressiveness2 = 2,
@@ -57,13 +61,13 @@ class stt_engine {
     };
     friend std::ostream& operator<<(std::ostream& os, vad_mode_t mode);
 
-    enum class gpu_api_t { opencl, cuda, rocm, vulkan };
+    enum class gpu_api_t : uint8_t { opencl, cuda, rocm, vulkan };
     friend std::ostream& operator<<(std::ostream& os, gpu_api_t api);
 
-    enum class audio_ctx_conf_t { dynamic, no_change, custom };
+    enum class audio_ctx_conf_t : uint8_t { dynamic, no_change, custom };
     friend std::ostream& operator<<(std::ostream& os, audio_ctx_conf_t conf);
 
-    enum class text_format_t { raw, subrip, inline_timestamp };
+    enum class text_format_t : uint8_t { raw, subrip, inline_timestamp };
     friend std::ostream& operator<<(std::ostream& os,
                                     text_format_t text_format);
 
@@ -133,7 +137,7 @@ class stt_engine {
         model_files_t model_files;
         std::string cache_dir;
         std::string lib_dir;
-        speech_mode_t speech_mode = speech_mode_t::continuous;
+        speech_mode_t speech_mode = speech_mode_t::continuous_partial;
         vad_mode_t vad_mode = vad_mode_t::aggressiveness3;
         bool speech_started = false;
         bool insert_stats = false;
@@ -192,29 +196,39 @@ class stt_engine {
 
    protected:
     using f32_buf_t = std::vector<float>;
-    using i16_buf_t = std::vector<short>;
+    using s16_buf_t = std::vector<int16_t>;
 
-    enum class lock_type_t { free, processed, borrowed };
+    enum stt_capa_flags_t : uint8_t {
+        stt_capa_none = 0U,
+        stt_capa_intermediate_decode = 1U << 0U,
+    };
+
+    enum class lock_type_t : uint8_t { free, processed, borrowed };
     friend std::ostream& operator<<(std::ostream& os, lock_type_t lock_type);
 
-    enum class flush_t { regular, eof, exit, restart };
+    enum class flush_t : uint8_t { regular, eof, exit, restart };
     friend std::ostream& operator<<(std::ostream& os, flush_t flush_type);
 
-    enum class samples_process_result_t { wait_for_samples, no_samples_needed };
+    enum class samples_process_result_t : uint8_t {
+        wait_for_samples,
+        no_samples_needed,
+    };
     friend std::ostream& operator<<(std::ostream& os,
                                     samples_process_result_t result);
 
-    enum class state_t { idle, initializing, decoding };
+    enum class state_t : uint8_t { idle, initializing, decoding };
     friend std::ostream& operator<<(std::ostream& os, state_t state);
 
-    inline static const size_t m_sample_rate = 16000;  // 1s
-    inline static const size_t m_in_buf_max_size = 24000;
-    inline static const size_t m_speech_max_size = m_sample_rate * 60;  // 60s
-    inline static const unsigned int m_min_text_size = 4;
-    inline static const auto m_timeout = 10s;
+    inline static const size_t k_sample_rate = 16000;  // 1s
+    inline static const size_t k_in_buf_max_size = 24000;
+    inline static const size_t k_speech_max_size = k_sample_rate * 60;  // 60s
+    inline static const unsigned int k_min_text_size = 4;
+    inline static const size_t k_max_raw_buf_size = 1048576;  // 1MB
+    inline static const auto k_timeout = 10s;
+    inline static const std::string k_file_buf_filename = "stt_buf.pcm";
 
     struct in_buf_t {
-        using buf_t = std::array<int16_t, m_in_buf_max_size>;
+        using buf_t = std::array<s16_buf_t::value_type, k_in_buf_max_size>;
         buf_t buf{};
         buf_t::size_type size = 0;
         bool sof = true;
@@ -253,6 +267,9 @@ class stt_engine {
     size_t m_segment_time_discarded_before = 0;
     size_t m_segment_time_discarded_after = 0;
     std::optional<size_t> m_last_inline_timestamp_t0;
+    std::unique_ptr<std::fstream> m_raw_buf_file;
+    std::vector<char> m_raw_buf;
+    s16_buf_t m_speech_buf;
 
 #ifdef DUMP_AUDIO_TO_FILE
     std::unique_ptr<std::ofstream> m_file_audio_input;
@@ -262,12 +279,12 @@ class stt_engine {
 #endif
 
     /* --- engine class should implement the following functions: */
-    virtual samples_process_result_t process_buff();
-    virtual void reset_impl() = 0;
+    virtual samples_process_result_t process_audio_impl(bool vad_status,
+                                                        bool sof, bool eof);
+    virtual void reset_impl();
     virtual void stop_processing_impl();
     virtual void start_processing_impl();
-    virtual std::string report_stats(size_t nb_samples, size_t sample_rate,
-                                     size_t processing_duration_ms);
+    virtual stt_capa_flags_t engine_capability() const;
     /* --- end */
 
     static void trim(std::string& s);
@@ -275,7 +292,7 @@ class stt_engine {
                                    std::string&& new_text);
     void flush(flush_t type);
     bool lock_buf(lock_type_t desired_lock);
-    bool lock_buff_for_processing();
+    bool lock_buf_for_processing();
     void free_buf(lock_type_t lock);
     void free_buf();
     void set_speech_detection_status(speech_detection_status_t status);
@@ -288,15 +305,22 @@ class stt_engine {
     void restart_sentence_timer();
     void create_punctuator();
     void reset_segment_counters();
-    samples_process_result_t process_buff_full();
+    samples_process_result_t process_audio();
     static bool file_exists(const std::string& file_path);
     static void set_env(const char* name, const char* value, bool force);
-    static void push_buf_to_f32_buf(
-        const std::vector<in_buf_t::buf_t::value_type>& buf,
-        f32_buf_t& f32_buf);
-    static void push_buf_to_f32_buf(const in_buf_t::buf_t::value_type* data,
-                                    in_buf_t::buf_t::size_type size,
-                                    f32_buf_t& f32_buf);
+    static void push_to_f32_buf(const s16_buf_t::value_type* data,
+                                s16_buf_t::size_type size, f32_buf_t& f32_buf);
+    void push_speech_buf_to_f32_buf(f32_buf_t& f32_buf) const;
+    f32_buf_t speech_samples_f32() const;
+    void push_s16_buf_to_speech_buf(const s16_buf_t::value_type* data,
+                                    s16_buf_t::size_type size);
+    void push_raw_buf_to_speech_buf();
+    void push_to_raw_buf(const s16_buf_t::value_type* data,
+                         s16_buf_t::size_type size);
+    void make_raw_buf_file();
+    void remove_file_buf();
+    std::string report_stats(size_t nb_samples, size_t sample_rate,
+                             size_t processing_duration_ms);
 };
 
 #endif  // STT_ENGINE_H

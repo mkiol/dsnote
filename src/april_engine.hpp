@@ -1,4 +1,4 @@
-/* Copyright (C) 2023 Michal Kosciesza <michal@mkiol.net>
+/* Copyright (C) 2023-2026 Michal Kosciesza <michal@mkiol.net>
  *
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this
@@ -10,7 +10,6 @@
 
 #include <april-asr/april_api.h>
 
-#include <memory>
 #include <optional>
 #include <string>
 #include <vector>
@@ -27,13 +26,10 @@ class april_engine : public stt_engine {
     ~april_engine() override;
 
    private:
-    using april_buf_t = std::vector<int16_t>;
-
-    inline static const size_t m_speech_max_size = m_sample_rate * 60;  // 60s
+    inline static const size_t m_speech_max_size = k_sample_rate * 60;  // 60s
 
     AprilASRModel m_model = nullptr;
     AprilASRSession m_session = nullptr;
-    april_buf_t m_speech_buf;
     std::string m_result;
     std::string m_result_prev_segment;
     size_t m_result_size_consumed = 0;
@@ -42,14 +38,15 @@ class april_engine : public stt_engine {
     size_t m_prev_segment_dur_per_token = 0;
     std::vector<text_tools::segment_t> m_segments;
 
-    void create_model();
-    void restart_session(bool force);
-    samples_process_result_t process_buff() override;
-    void decode_speech(april_buf_t& buf, bool eof);
+    samples_process_result_t process_audio_impl(bool vad_status, bool sof,
+                                                bool eof) override;
     void reset_impl() override;
     void start_processing_impl() override;
-    void push_inbuf_to_samples();
+    stt_capa_flags_t engine_capability() const override;
 
+    void create_model();
+    void restart_session(bool force);
+    void decode_speech(s16_buf_t& buf, bool eof);
     static void decode_handler(void* user_data, AprilResultType result_type,
                                size_t size, const AprilToken* token);
 };

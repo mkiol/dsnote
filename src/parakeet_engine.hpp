@@ -137,7 +137,7 @@ class parakeet_engine : public stt_engine {
     inline static const char* supported_parakeetlib_ver = "1.9.1";
     inline static const char* supported_ggmllib_ver = "0.15.1";
 
-    inline static const size_t m_speech_max_size = m_sample_rate * 60;  // 60s
+    inline static const size_t m_speech_max_size = k_sample_rate * 60;  // 60s
 
     struct parakeet_api {
         void* (*parakeet_init_from_file_with_params)(
@@ -180,7 +180,6 @@ class parakeet_engine : public stt_engine {
         }
     };
 
-    f32_buf_t m_speech_buf;
     parakeet_api m_parakeet_api;
     void* m_parakeetlib_handle = nullptr;
     void* m_ggmllib_handle = nullptr;
@@ -190,10 +189,10 @@ class parakeet_engine : public stt_engine {
 
     void open_parakeet_lib();
     void create_model();
-    samples_process_result_t process_buff() override;
+    samples_process_result_t process_audio_impl(bool vad_status, bool sof,
+                                                bool eof) override;
     void decode_speech(const f32_buf_t& buf);
     parakeet_full_params make_wparams();
-    void reset_impl() override;
     void stop_processing_impl() override;
     void start_processing_impl() override;
     bool use_gpu() const;

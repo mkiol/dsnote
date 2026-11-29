@@ -938,18 +938,20 @@ void settings::set_mode(mode_t value) {
 }
 
 QString settings::note() const {
-    if (keep_last_note())
+    if (keep_last_note()) {
         return value(QStringLiteral("note"), {}).toString();
-    else
-        return m_note;
+    }
+
+    return m_note;
 }
 
 void settings::set_note(const QString& value) {
     if (note() != value) {
-        if (keep_last_note())
+        if (keep_last_note()) {
             setValue(QStringLiteral("note"), value);
-        else
+        } else {
             m_note = value;
+        }
         emit note_changed();
     }
 }

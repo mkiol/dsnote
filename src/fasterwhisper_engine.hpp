@@ -1,4 +1,4 @@
-/* Copyright (C) 2023-2024 Michal Kosciesza <michal@mkiol.net>
+/* Copyright (C) 2023-2026 Michal Kosciesza <michal@mkiol.net>
  *
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this
@@ -14,7 +14,6 @@
 #define slots Q_SLOTS
 
 #include <optional>
-#include <vector>
 
 #include "stt_engine.hpp"
 
@@ -26,17 +25,16 @@ class fasterwhisper_engine : public stt_engine {
     ~fasterwhisper_engine() override;
 
    private:
-    inline static const size_t m_speech_max_size = m_sample_rate * 60;  // 60s
+    inline static const size_t m_speech_max_size = k_sample_rate * 60;  // 60s
     inline static const int m_threads = 8;
 
     std::optional<py::object> m_model;
-    f32_buf_t m_speech_buf;
     bool m_auto_lang = false;
 
     void create_model();
-    samples_process_result_t process_buff() override;
+    samples_process_result_t process_audio_impl(bool vad_status, bool sof,
+                                                bool eof) override;
     void decode_speech(const f32_buf_t& buf);
-    void reset_impl() override;
     void stop_processing_impl() override;
     void start_processing_impl() override;
     void stop();

@@ -1,4 +1,4 @@
-/* Copyright (C) 2023 Michal Kosciesza <michal@mkiol.net>
+/* Copyright (C) 2023-2026 Michal Kosciesza <michal@mkiol.net>
  *
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this
@@ -8,8 +8,6 @@
 #ifndef VOSK_ENGINE_H
 #define VOSK_ENGINE_H
 
-#include <memory>
-#include <optional>
 #include <string>
 #include <vector>
 
@@ -26,8 +24,6 @@ class vosk_engine : public stt_engine {
     static bool available();
 
    private:
-    using vosk_buf_t = std::vector<int16_t>;
-
     struct vosk_api {
         VoskModel* (*vosk_model_new)(const char* model_path) = nullptr;
         void (*vosk_model_free)(VoskModel* model) = nullptr;
@@ -54,21 +50,23 @@ class vosk_engine : public stt_engine {
         }
     };
 
-    inline static const size_t m_speech_max_size = m_sample_rate * 60;  // 60s
+    inline static const size_t m_speech_max_size = k_sample_rate * 60;  // 60s
 
-    vosk_buf_t m_speech_buf;
     vosk_api m_vosk_api;
     void* m_lib_handle = nullptr;
     VoskModel* m_vosk_model = nullptr;
     VoskRecognizer* m_vosk_recognizer = nullptr;
 
+    samples_process_result_t process_audio_impl(bool vad_status, bool sof,
+                                                bool eof) override;
+    void reset_impl() override;
+    void start_processing_impl() override;
+    stt_capa_flags_t engine_capability() const override;
+
     void open_lib();
     void create_model();
     void restart_recognizer(bool force);
-    samples_process_result_t process_buff() override;
-    void decode_speech(const vosk_buf_t& buf, bool eof);
-    void reset_impl() override;
-    void start_processing_impl() override;
+    void decode_speech(const s16_buf_t& buf, bool eof);
     void push_inbuf_to_samples();
     std::pair<std::string, std::vector<text_tools::segment_t>>
     segments_from_json(const char* str);

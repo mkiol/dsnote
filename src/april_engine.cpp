@@ -1,4 +1,4 @@
-/* Copyright (C) 2023 Michal Kosciesza <michal@mkiol.net>
+/* Copyright (C) 2023-2026 Michal Kosciesza <michal@mkiol.net>
  *
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this
@@ -9,14 +9,11 @@
 
 #include <dirent.h>
 #include <dlfcn.h>
-#include <stdio.h>
-#include <stdlib.h>
 #include <sys/stat.h>
 #include <unistd.h>
 
-#include <algorithm>
-#include <array>
-#include <chrono>
+#include <cstdio>
+#include <cstdlib>
 
 #include "logger.hpp"
 #include "text_tools.hpp"
@@ -49,6 +46,10 @@ void april_engine::start_processing_impl() {
     create_model();
 
     if (m_config.has_option('i')) create_punctuator();
+}
+
+stt_engine::stt_capa_flags_t april_engine::engine_capability() const {
+    return stt_capa_flags_t::stt_capa_intermediate_decode;
 }
 
 void april_engine::restart_session(bool force) {
@@ -89,73 +90,20 @@ void april_engine::create_model() {
 }
 
 void april_engine::reset_impl() {
-    m_speech_buf.clear();
     restart_session(false);
     m_result.clear();
     m_result_prev_segment.clear();
 }
 
-void april_engine::push_inbuf_to_samples() {
-    auto end = m_in_buf.buf.cbegin();
-    std::advance(end, m_in_buf.size);
-    m_speech_buf.insert(m_speech_buf.end(), m_in_buf.buf.cbegin(), end);
-}
-
-stt_engine::samples_process_result_t april_engine::process_buff() {
-    if (m_in_buf.sof) {
-        m_speech_buf.clear();
+stt_engine::samples_process_result_t april_engine::process_audio_impl(
+    bool vad_status, bool sof, bool eof) {
+    if (sof) {
         restart_session(false);
         m_result.clear();
         m_result_prev_segment.clear();
         m_prev_segment_end_time.reset();
         m_prev_segment_start_time.reset();
         m_segments.clear();
-    }
-
-    const auto& vad_buf = m_vad.voice_samples();
-    bool vad_status = !vad_buf.empty();
-
-    if (vad_status) {
-        LOGD("vad: speech detected");
-
-        if (m_config.speech_mode != speech_mode_t::single_sentence) {
-            set_speech_detection_status(
-                speech_detection_status_t::speech_detected);
-        }
-
-        if (m_config.text_format == text_format_t::raw) {
-            m_speech_buf.insert(m_speech_buf.end(), vad_buf.cbegin(),
-                                vad_buf.cend());
-        } else {
-            m_speech_buf.insert(m_speech_buf.end(), m_in_buf.buf.cbegin(),
-                                m_in_buf.buf.cbegin() + m_in_buf.size);
-        }
-
-        restart_sentence_timer();
-    } else {
-        LOGD("vad: no speech");
-
-        if (m_config.speech_mode == speech_mode_t::single_sentence &&
-            (!m_intermediate_text || m_intermediate_text->empty()) &&
-            sentence_timer_timed_out()) {
-            LOGD("sentence timeout");
-            m_call_backs.sentence_timeout();
-        }
-
-        if (m_speech_buf.empty())
-            m_segment_time_discarded_before +=
-                (1000 * m_in_buf.size) / m_sample_rate;
-        else
-            m_segment_time_discarded_after +=
-                (1000 * m_in_buf.size) / m_sample_rate;
-    }
-
-    auto eof = m_in_buf.eof;
-    m_in_buf.clear();
-
-    if (m_thread_exit_requested) {
-        free_buf();
-        return samples_process_result_t::no_samples_needed;
     }
 
     auto final_decode = [&] {
@@ -186,16 +134,15 @@ stt_engine::samples_process_result_t april_engine::process_buff() {
         m_speech_buf.clear();
 
         if (final_decode)
-            flush(!eof && m_config.speech_mode == speech_mode_t::continuous
+            flush(!eof && m_config.speech_mode ==
+                              speech_mode_t::continuous_partial
                       ? flush_t::regular
                       : flush_t::eof);
     }
 
     if (!vad_status && !final_decode &&
-        m_config.speech_mode == speech_mode_t::continuous)
+        m_config.speech_mode == speech_mode_t::continuous_partial)
         set_speech_detection_status(speech_detection_status_t::no_speech);
-
-    free_buf();
 
     return samples_process_result_t::wait_for_samples;
 }
@@ -226,10 +173,10 @@ void april_engine::decode_handler(void* user_data, AprilResultType result_type,
     }
 }
 
-void april_engine::decode_speech(april_buf_t& buf, bool eof) {
+void april_engine::decode_speech(s16_buf_t& buf, bool eof) {
     LOGD("speech decoding started");
 
-    if (buf.size() > 0) aas_feed_pcm16(m_session, buf.data(), buf.size());
+    if (!buf.empty()) aas_feed_pcm16(m_session, buf.data(), buf.size());
     if (eof) aas_flush(m_session);
 
 #ifdef DEBUG

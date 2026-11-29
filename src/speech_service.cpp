@@ -1581,12 +1581,12 @@ static std::string hanzi_to_pinyin_model_path() {
     return path;
 }
 
-stt_engine::speech_mode_t speech_service::to_stt_speech_mode(
+stt_engine::speech_mode_t speech_service::to_stt_engine_speech_mode(
     speech_mode_t speech_mode) {
     switch (speech_mode) {
         case speech_mode_t::automatic:
         case speech_mode_t::manual:
-            return stt_engine::speech_mode_t::continuous;
+            return stt_engine::speech_mode_t::continuous_partial;
         case speech_mode_t::single_sentence:
             return stt_engine::speech_mode_t::single_sentence;
         case speech_mode_t::play_speech:
@@ -1594,7 +1594,8 @@ stt_engine::speech_mode_t speech_service::to_stt_speech_mode(
         case speech_mode_t::translate:
             break;
     }
-    LOGF("invalid speech mode for stt: " << static_cast<int>(speech_mode));
+    LOGF("invalid speech mode for stt engine: "
+         << static_cast<int>(speech_mode));
 }
 
 QString speech_service::restart_stt_engine(speech_mode_t speech_mode,
@@ -1614,7 +1615,7 @@ QString speech_service::restart_stt_engine(speech_mode_t speech_mode,
                 model_config->stt->ttt->model_file.toStdString();
         config.lang = model_config->stt->lang_id.toStdString();
         config.lang_code = model_config->stt->lang_code.toStdString();
-        config.speech_mode = to_stt_speech_mode(speech_mode);
+        config.speech_mode = to_stt_engine_speech_mode(speech_mode);
         config.options = model_config->options.toStdString();
         config.text_format = stt_text_fromat_from_settings_format(
             static_cast<settings::text_format_t>(get_value_from_options(
@@ -1834,7 +1835,8 @@ QString speech_service::restart_stt_engine(speech_mode_t speech_mode,
             qDebug() << "new stt engine not required, only restart";
             m_stt_engine->stop();
             m_stt_engine->start();
-            m_stt_engine->set_speech_mode(to_stt_speech_mode(speech_mode));
+            m_stt_engine->set_speech_mode(
+                to_stt_engine_speech_mode(speech_mode));
             m_stt_engine->set_text_format(config.text_format);
             m_stt_engine->set_sub_config(config.sub_config);
             m_stt_engine->set_insert_stats(config.insert_stats);
@@ -4593,6 +4595,7 @@ void speech_service::set_listening_state(bool listening) {
                                          << listening);
         m_listening_state = listening;
         emit listening_state_changed();
+        update_task_state();
     }
 
     play_stt_beep_if_needed(beep_role_t::stt_start_listen);
@@ -4624,13 +4627,14 @@ void speech_service::update_task_state() {
             bool do_not_report_partial_state_change =
                 m_current_task &&
                 m_current_task->speech_mode == speech_mode_t::manual &&
-                m_stt_engine->speech_status();
+                m_stt_engine->speech_status() && m_listening_state;
 
             LOGD("stt task state update: dnrpsc="
                  << do_not_report_partial_state_change
                  << ", speech-status=" << m_stt_engine->speech_status()
                  << ", speech-detection-status="
-                 << m_stt_engine->speech_detection_status());
+                 << m_stt_engine->speech_detection_status()
+                 << ", listening_state=" << m_listening_state);
 
             switch (m_stt_engine->speech_detection_status()) {
                 case stt_engine::speech_detection_status_t::speech_detected:
@@ -4725,7 +4729,7 @@ void speech_service::set_state(state_t new_state) {
 
 void speech_service::refresh_status() {
     LOGD("service: refresh status");
-    state_t new_state;
+    state_t new_state = state_t::idle;
 
     if (models_manager::instance()->busy() || !feature_discovery_done() ||
         !m_models_changed_handled) {
@@ -4742,7 +4746,6 @@ void speech_service::refresh_status() {
     } else if (audio_source_type() == source_t::mic) {
         if (!m_current_task) {
             qWarning() << "no current task but source is mic";
-            new_state = state_t::idle;
         } else if (m_current_task->engine == engine_t::tts) {
             new_state = state_t::playing_speech;
         } else if (m_current_task->engine == engine_t::mnt) {
@@ -4750,8 +4753,6 @@ void speech_service::refresh_status() {
                 m_mnt_engine->state() != mnt_engine::state_t::idle &&
                 m_mnt_engine->state() != mnt_engine::state_t::error) {
                 new_state = state_t::translating;
-            } else {
-                new_state = state_t::idle;
             }
         } else if (m_current_task->speech_mode == speech_mode_t::manual) {
             new_state = m_stt_engine && m_stt_engine->started()
@@ -4780,8 +4781,6 @@ void speech_service::refresh_status() {
             m_mnt_engine->state() != mnt_engine::state_t::idle &&
             m_mnt_engine->state() != mnt_engine::state_t::error) {
             new_state = state_t::translating;
-        } else {
-            new_state = state_t::idle;
         }
     } else if (m_current_task &&
                m_current_task->engine == engine_t::text_repair) {
@@ -4789,11 +4788,7 @@ void speech_service::refresh_status() {
             m_text_repair_engine->state() ==
                 text_repair_engine::state_t::processing) {
             new_state = state_t::repairing_text;
-        } else {
-            new_state = state_t::idle;
         }
-    } else {
-        new_state = state_t::idle;
     }
 
     qDebug() << "service refresh status, new state:" << new_state;
@@ -5022,7 +5017,8 @@ void speech_service::remove_cached_files() {
                                      << "*.mp3"
                                      << "*.ogg"
                                      << "*.opus"
-                                     << "*.flac");
+                                     << "*.flac"
+                                     << "*.pcm");
     dir.setFilter(QDir::Files);
 
     for (const auto &file : std::as_const(dir).entryList()) dir.remove(file);

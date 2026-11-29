@@ -326,8 +326,6 @@ void parakeet_engine::open_parakeet_lib() {
 #endif
 }
 
-void parakeet_engine::reset_impl() { m_speech_buf.clear(); }
-
 void parakeet_engine::stop_processing_impl() {
     if (m_parakeet_ctx) {
         LOGD("parakeet cancel");
@@ -355,53 +353,8 @@ void parakeet_engine::create_model() {
     LOGD("parakeet model created");
 }
 
-stt_engine::samples_process_result_t parakeet_engine::process_buff() {
-    if (m_in_buf.sof) {
-        m_speech_buf.clear();
-    }
-
-    const auto& vad_buf = m_vad.voice_samples();
-    bool vad_status = !vad_buf.empty();
-
-    if (vad_status) {
-        LOGD("vad: speech detected");
-
-        if (m_config.speech_mode != speech_mode_t::single_sentence) {
-            set_speech_detection_status(
-                speech_detection_status_t::speech_detected);
-        }
-
-        if (m_config.text_format == text_format_t::raw) {
-            push_buf_to_f32_buf(vad_buf, m_speech_buf);
-        } else {
-            push_buf_to_f32_buf(m_in_buf.buf.data(), m_in_buf.size,
-                                m_speech_buf);
-        }
-
-        restart_sentence_timer();
-    } else {
-        LOGD("vad: no speech");
-
-        if (m_config.speech_mode == speech_mode_t::single_sentence &&
-            m_speech_buf.empty() && sentence_timer_timed_out()) {
-            LOGD("sentence timeout");
-            m_call_backs.sentence_timeout();
-        }
-
-        if (m_config.speech_mode == speech_mode_t::continuous)
-            set_speech_detection_status(speech_detection_status_t::no_speech);
-
-        if (m_speech_buf.empty())
-            m_segment_time_discarded_before +=
-                (1000 * m_in_buf.size) / m_sample_rate;
-        else
-            m_segment_time_discarded_after +=
-                (1000 * m_in_buf.size) / m_sample_rate;
-    }
-
-    auto eof = m_in_buf.eof;
-    m_in_buf.clear();
-
+stt_engine::samples_process_result_t parakeet_engine::process_audio_impl(
+    bool vad_status, [[maybe_unused]] bool sof, bool eof) {
     auto decode_samples = [&] {
         if (m_speech_buf.size() > m_speech_max_size) {
             LOGD("speech buf reached max size");
@@ -429,17 +382,10 @@ stt_engine::samples_process_result_t parakeet_engine::process_buff() {
         if (eof ||
             m_speech_detection_status == speech_detection_status_t::no_speech) {
             flush(eof ? flush_t::eof : flush_t::regular);
-            free_buf();
             return samples_process_result_t::no_samples_needed;
         }
 
-        free_buf();
         return samples_process_result_t::wait_for_samples;
-    }
-
-    if (m_thread_exit_requested) {
-        free_buf();
-        return samples_process_result_t::no_samples_needed;
     }
 
     set_state(state_t::decoding);
@@ -453,10 +399,10 @@ stt_engine::samples_process_result_t parakeet_engine::process_buff() {
     m_segment_time_offset += m_segment_time_discarded_before;
     m_segment_time_discarded_before = 0;
 
-    decode_speech(m_speech_buf);
+    decode_speech(speech_samples_f32());
 
     m_segment_time_offset += (m_segment_time_discarded_after +
-                              (1000 * m_speech_buf.size() / m_sample_rate));
+                              (1000 * m_speech_buf.size() / k_sample_rate));
     m_segment_time_discarded_after = 0;
 
     set_state(state_t::idle);
@@ -472,8 +418,6 @@ stt_engine::samples_process_result_t parakeet_engine::process_buff() {
     flush(eof || m_config.speech_mode == speech_mode_t::single_sentence
               ? flush_t::eof
               : flush_t::regular);
-
-    free_buf();
 
     return samples_process_result_t::wait_for_samples;
 }
@@ -619,7 +563,7 @@ void parakeet_engine::decode_speech(const f32_buf_t& buf) {
     if (m_thread_exit_requested) return;
 
     auto stats = report_stats(
-        buf.size(), m_sample_rate,
+        buf.size(), k_sample_rate,
         static_cast<size_t>(std::max(
             0L, static_cast<long int>(
                     std::chrono::duration_cast<std::chrono::milliseconds>(

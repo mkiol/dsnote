@@ -53,6 +53,7 @@ void Logger::init(LogType level, const std::string &file) {
             m_file.reset();
             LOGW("failed to create log file: " << file);
         } else {
+            LOGI("==== dsnote log start ====");
             LOGI("logging to file enabled");
         }
     }

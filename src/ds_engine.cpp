@@ -1,4 +1,4 @@
-/* Copyright (C) 2021-2023 Michal Kosciesza <michal@mkiol.net>
+/* Copyright (C) 2021-2026 Michal Kosciesza <michal@mkiol.net>
  *
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this
@@ -9,10 +9,7 @@
 
 #include <dlfcn.h>
 
-#include <algorithm>
 #include <chrono>
-#include <cstdint>
-#include <fstream>
 
 #include "cpu_tools.hpp"
 #include "logger.hpp"
@@ -124,6 +121,10 @@ void ds_engine::start_processing_impl() {
     create_punctuator();
 }
 
+stt_engine::stt_capa_flags_t ds_engine::engine_capability() const {
+    return stt_capa_flags_t::stt_capa_intermediate_decode;
+}
+
 void ds_engine::create_ds_model() {
     if (m_ds_model) return;
 
@@ -163,64 +164,15 @@ void ds_engine::create_ds_stream() {
     }
 }
 
-void ds_engine::reset_impl() {
-    m_speech_buf.clear();
-    free_ds_stream();
-}
+void ds_engine::reset_impl() { free_ds_stream(); }
 
-stt_engine::samples_process_result_t ds_engine::process_buff() {
-    if (m_in_buf.sof) {
-        m_speech_buf.clear();
+stt_engine::samples_process_result_t ds_engine::process_audio_impl(
+    bool vad_status, bool sof, bool eof) {
+    if (sof) {
         free_ds_stream();
         create_ds_stream();
         m_decoding_duration = 0;
         m_decoded_samples = 0;
-    }
-
-    const auto& vad_buf = m_vad.voice_samples();
-    bool vad_status = !vad_buf.empty();
-
-    if (vad_status) {
-        LOGD("vad: speech detected");
-
-        if (m_config.speech_mode != speech_mode_t::single_sentence) {
-            set_speech_detection_status(
-                speech_detection_status_t::speech_detected);
-        }
-
-        if (m_config.text_format == text_format_t::raw) {
-            m_speech_buf.insert(m_speech_buf.end(), vad_buf.cbegin(),
-                                vad_buf.cend());
-        } else {
-            m_speech_buf.insert(m_speech_buf.end(), m_in_buf.buf.cbegin(),
-                                m_in_buf.buf.cbegin() + m_in_buf.size);
-        }
-
-        restart_sentence_timer();
-    } else {
-        LOGD("vad: no speech");
-
-        if (m_config.speech_mode == speech_mode_t::single_sentence &&
-            (!m_intermediate_text || m_intermediate_text->empty()) &&
-            sentence_timer_timed_out()) {
-            LOGD("sentence timeout");
-            m_call_backs.sentence_timeout();
-        }
-
-        if (m_speech_buf.empty())
-            m_segment_time_discarded_before +=
-                (1000 * m_in_buf.size) / m_sample_rate;
-        else
-            m_segment_time_discarded_after +=
-                (1000 * m_in_buf.size) / m_sample_rate;
-    }
-
-    auto eof = m_in_buf.eof;
-    m_in_buf.clear();
-
-    if (m_thread_exit_requested) {
-        free_buf();
-        return samples_process_result_t::no_samples_needed;
     }
 
     auto final_decode = [&] {
@@ -251,17 +203,16 @@ stt_engine::samples_process_result_t ds_engine::process_buff() {
         m_speech_buf.clear();
 
         if (final_decode) {
-            flush(!eof && m_config.speech_mode == speech_mode_t::continuous
+            flush(!eof && m_config.speech_mode ==
+                              speech_mode_t::continuous_partial
                       ? flush_t::regular
                       : flush_t::eof);
         }
     }
 
     if (!vad_status && !final_decode &&
-        m_config.speech_mode == speech_mode_t::continuous)
+        m_config.speech_mode == speech_mode_t::continuous_partial)
         set_speech_detection_status(speech_detection_status_t::no_speech);
-
-    free_buf();
 
     return samples_process_result_t::wait_for_samples;
 }
@@ -295,19 +246,23 @@ ds_engine::segments_from_meta(const Metadata* meta) {
         if (t0) {
             if (text[0] == ' ' || i == last_idx) {
                 size_t t1 =
-                    static_cast<double>(end) * 1000 + m_segment_time_offset;
+                    (static_cast<double>(end) * 1000) + m_segment_time_offset;
 
                 if (t1 - *t0 > max_dur || i == last_idx) {
                     if (text[0] == ' ')
                         segment_text.resize(segment_text.size() - 1);
-                    result.second.push_back(
-                        {++m_segment_offset, *t0, t1, std::move(segment_text)});
+                    result.second.push_back({
+                        .n = ++m_segment_offset,
+                        .t0 = *t0,
+                        .t1 = t1,
+                        .text = std::move(segment_text),
+                    });
                     segment_text.clear();
                     t0.reset();
                 }
             }
         } else {
-            t0 = static_cast<double>(*start) * 1000 + m_segment_time_offset;
+            t0 = (static_cast<double>(*start) * 1000) + m_segment_time_offset;
         }
 
         if (text[0] == ' ') start.reset();
@@ -316,7 +271,7 @@ ds_engine::segments_from_meta(const Metadata* meta) {
     return result;
 }
 
-void ds_engine::decode_speech(const ds_buf_t& buf, bool eof) {
+void ds_engine::decode_speech(const s16_buf_t& buf, bool eof) {
     if (!m_ds_stream && eof) return;
 
     LOGD("speech decoding started");
@@ -370,13 +325,7 @@ void ds_engine::decode_speech(const ds_buf_t& buf, bool eof) {
 
         if (eof) m_ds_stream = nullptr;
 
-#ifdef DEBUG
-        LOGD("speech decoded: text=" << result);
-#else
-        LOGD("speech decoded");
-#endif
-
-        std::string stats;
+        LOGT("speech decoded: text=" << result);
 
         if (!buf.empty()) {
             auto decoding_dur =
@@ -387,7 +336,7 @@ void ds_engine::decode_speech(const ds_buf_t& buf, bool eof) {
             m_decoding_duration += decoding_dur;
             m_decoded_samples += buf.size();
 
-            report_stats(m_decoded_samples, m_sample_rate, m_decoding_duration);
+            report_stats(m_decoded_samples, k_sample_rate, m_decoding_duration);
         }
 #ifdef USE_PY
         if (m_punctuator) result = m_punctuator->process(result);

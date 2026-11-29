@@ -14,17 +14,22 @@
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
+#include <filesystem>
 #include <iterator>
 
 #include "logger.hpp"
 #include "text_tools.hpp"
 
 using namespace std::chrono_literals;
+namespace fs = std::filesystem;
 
 std::ostream& operator<<(std::ostream& os, stt_engine::speech_mode_t mode) {
     switch (mode) {
         case stt_engine::speech_mode_t::continuous:
-            os << "automatic";
+            os << "continuous";
+            break;
+        case stt_engine::speech_mode_t::continuous_partial:
+            os << "continuous-partial";
             break;
         case stt_engine::speech_mode_t::single_sentence:
             os << "single-sentence";
@@ -339,8 +344,7 @@ void stt_engine::process() {
                 flush(flush_t::restart);
             }
 
-            if (process_buff_full() ==
-                    samples_process_result_t::wait_for_samples &&
+            if (process_audio() == samples_process_result_t::wait_for_samples &&
                 !m_thread_exit_requested)
                 m_processing_cv.wait(lock);
         }
@@ -414,7 +418,7 @@ void stt_engine::return_buf(const char* c_buf, size_t size, bool sof,
     m_processing_cv.notify_one();
 }
 
-bool stt_engine::lock_buff_for_processing() {
+bool stt_engine::lock_buf_for_processing() {
     if (!lock_buf(lock_type_t::processed)) {
         LOGT("failed to lock for processing");
         return false;
@@ -424,7 +428,7 @@ bool stt_engine::lock_buff_for_processing() {
                                           << ", eof=" << m_in_buf.eof
                                           << ", buf size=" << m_in_buf.size);
 
-    if (!m_in_buf.eof && m_in_buf.size < m_in_buf_max_size) {
+    if (!m_in_buf.eof && m_in_buf.size < k_in_buf_max_size) {
         free_buf();
         return false;
     }
@@ -432,9 +436,15 @@ bool stt_engine::lock_buff_for_processing() {
     return true;
 }
 
+void stt_engine::reset_impl() {
+    // default implementation does nothing
+}
+
 void stt_engine::reset_in_processing() {
     LOGD("reset in processing");
 
+    m_speech_buf.clear();
+    m_raw_buf.clear();
     m_in_buf.clear();
     m_start_time.reset();
     m_vad.reset();
@@ -444,22 +454,24 @@ void stt_engine::reset_in_processing() {
     reset_impl();
 }
 
-stt_engine::samples_process_result_t stt_engine::process_buff() {
+stt_engine::samples_process_result_t stt_engine::process_audio_impl(
+    bool vad_status, bool sof, bool eof) {
     return samples_process_result_t::wait_for_samples;
 }
 
-stt_engine::samples_process_result_t stt_engine::process_buff_full() {
-    if (!lock_buff_for_processing())
+stt_engine::samples_process_result_t stt_engine::process_audio() {
+    if (!lock_buf_for_processing())
         return samples_process_result_t::wait_for_samples;
 
     auto eof = m_in_buf.eof;
     auto sof = m_in_buf.sof;
 
-    LOGD("process samples buf: mode=" << m_config.speech_mode
-                                      << ", in-buf size=" << m_in_buf.size
-                                      << ", sof=" << sof << ", eof=" << eof);
+    LOGD("process audio: mode=" << m_config.speech_mode
+                                << ", in-buf size=" << m_in_buf.size
+                                << ", sof=" << sof << ", eof=" << eof);
 
     if (sof) {
+        m_speech_buf.clear();
         m_start_time.reset();
         m_vad.reset();
         reset_segment_counters();
@@ -484,7 +496,10 @@ stt_engine::samples_process_result_t stt_engine::process_buff_full() {
         m_in_buf.size * sizeof(decltype(m_in_buf.buf)::value_type));
 #endif
 
-    m_vad.remove_silence(m_in_buf.buf.data(), m_in_buf.size);
+    const auto& vad_buf =
+        m_vad.remove_silence(m_in_buf.buf.data(), m_in_buf.size);
+    bool vad_status = !vad_buf.empty();
+    LOGD("vad status: " << vad_status);
 
 #ifdef DUMP_AUDIO_TO_FILE
     const auto& vad_buf = m_vad.voice_samples();
@@ -496,7 +511,86 @@ stt_engine::samples_process_result_t stt_engine::process_buff_full() {
         vad_buf.size() * sizeof(decltype(m_in_buf.buf)::value_type));
 #endif
 
-    return process_buff();
+    if (m_config.speech_mode == speech_mode_t::continuous) {
+        bool intermediate_decode =
+            engine_capability() &
+            stt_capa_flags_t::stt_capa_intermediate_decode;
+
+        if (intermediate_decode) {
+            if (m_config.text_format == text_format_t::raw) {
+                push_s16_buf_to_speech_buf(vad_buf.data(), vad_buf.size());
+            } else {
+                push_s16_buf_to_speech_buf(m_in_buf.buf.data(), m_in_buf.size);
+            }
+
+            m_in_buf.clear();
+
+            vad_status = !eof;
+        } else {
+            if (m_config.text_format == text_format_t::raw) {
+                push_to_raw_buf(vad_buf.data(), vad_buf.size());
+            } else {
+                push_to_raw_buf(m_in_buf.buf.data(), m_in_buf.size);
+            }
+
+            m_in_buf.clear();
+
+            if (!eof) {
+                // not eof => wait for more audio
+                free_buf();
+                return stt_engine::samples_process_result_t::wait_for_samples;
+            }
+
+            vad_status = false;
+            push_raw_buf_to_speech_buf();
+        }
+    } else {
+        if (vad_status) {
+            if (m_config.speech_mode == speech_mode_t::continuous_partial) {
+                set_speech_detection_status(
+                    speech_detection_status_t::speech_detected);
+            }
+
+            if (m_config.text_format == text_format_t::raw) {
+                push_s16_buf_to_speech_buf(vad_buf.data(), vad_buf.size());
+            } else {
+                push_s16_buf_to_speech_buf(m_in_buf.buf.data(), m_in_buf.size);
+            }
+
+            restart_sentence_timer();
+        } else {
+            if (m_config.speech_mode == speech_mode_t::single_sentence &&
+                m_speech_buf.empty() && sentence_timer_timed_out()) {
+                LOGD("sentence timeout");
+                m_call_backs.sentence_timeout();
+            }
+
+            if (m_config.speech_mode == speech_mode_t::continuous_partial) {
+                set_speech_detection_status(
+                    speech_detection_status_t::no_speech);
+            }
+
+            if (m_speech_buf.empty()) {
+                m_segment_time_discarded_before +=
+                    (1000 * m_in_buf.size) / k_sample_rate;
+            } else {
+                m_segment_time_discarded_after +=
+                    (1000 * m_in_buf.size) / k_sample_rate;
+            }
+        }
+
+        m_in_buf.clear();
+    }
+
+    if (m_thread_exit_requested) {
+        free_buf();
+        return samples_process_result_t::no_samples_needed;
+    }
+
+    auto result = process_audio_impl(vad_status, sof, eof);
+
+    free_buf();
+    return result;
 }
 
 std::string stt_engine::merge_texts(const std::string& old_text,
@@ -532,7 +626,7 @@ void stt_engine::set_intermediate_text(const std::string& text,
         m_intermediate_text = text;
         m_intermediate_lang = lang;
         if (m_intermediate_text->empty() ||
-            m_intermediate_text->size() >= m_min_text_size) {
+            m_intermediate_text->size() >= k_min_text_size) {
             m_call_backs.intermediate_text_decoded(m_intermediate_text.value(),
                                                    m_intermediate_lang);
         }
@@ -575,14 +669,14 @@ void stt_engine::set_state(state_t new_state) {
 void stt_engine::flush(flush_t type) {
     LOGD("flush: " << type);
 
-    if (m_config.speech_mode == speech_mode_t::continuous) {
+    if (m_config.speech_mode == speech_mode_t::continuous_partial) {
         set_speech_detection_status(speech_detection_status_t::no_speech);
     }
 
     if (m_intermediate_text && !m_intermediate_text->empty()) {
         if ((type == flush_t::regular || type == flush_t::eof ||
              m_config.speech_mode != speech_mode_t::single_sentence) &&
-            m_intermediate_text->size() >= m_min_text_size) {
+            m_intermediate_text->size() >= k_min_text_size) {
             m_call_backs.text_decoded(m_intermediate_text.value(),
                                       m_intermediate_lang);
 
@@ -646,7 +740,7 @@ void stt_engine::trim(std::string& s) { text_tools::trim(s); }
 
 bool stt_engine::sentence_timer_timed_out() {
     if (m_start_time) {
-        if (std::chrono::steady_clock::now() - *m_start_time >= m_timeout) {
+        if (std::chrono::steady_clock::now() - *m_start_time >= k_timeout) {
             return true;
         }
     } else {
@@ -725,22 +819,113 @@ void stt_engine::set_env(const char* name, const char* value, bool force) {
     setenv(name, value, 1);
 }
 
-void stt_engine::push_buf_to_f32_buf(
-    const std::vector<in_buf_t::buf_t::value_type>& buf, f32_buf_t& f32_buf) {
-    // convert s16 to f32 sample format
-    std::transform(
-        buf.cbegin(), buf.cend(), std::back_inserter(f32_buf), [](auto sample) {
-            return static_cast<f32_buf_t::value_type>(sample) / 32768.0F;
-        });
-}
-
-void stt_engine::push_buf_to_f32_buf(const in_buf_t::buf_t::value_type* data,
-                                     in_buf_t::buf_t::size_type size,
-                                     f32_buf_t& f32_buf) {
-    // convert s16 to f32 sample format
+void stt_engine::push_to_f32_buf(const s16_buf_t::value_type* data,
+                                 s16_buf_t::size_type size,
+                                 f32_buf_t& f32_buf) {
+    const float scale = 1.0F / 32768.0F;
     f32_buf.reserve(f32_buf.size() + size);
     for (size_t i = 0; i < size; ++i) {
-        f32_buf.push_back(static_cast<f32_buf_t::value_type>(data[i]) /
-                          32768.0F);
+        // convert s16 to f32 sample format
+        f32_buf.push_back(static_cast<float>(data[i]) * scale);
     }
+}
+
+stt_engine::f32_buf_t stt_engine::speech_samples_f32() const {
+    f32_buf_t f32_buf;
+    std::transform(
+        m_speech_buf.cbegin(), m_speech_buf.cend(), std::back_inserter(f32_buf),
+        [scale = 1.0F / 32768.0F](auto sample) {
+            // convert s16 to f32 sample format
+            return static_cast<f32_buf_t::value_type>(sample) * scale;
+        });
+    return f32_buf;
+}
+
+void stt_engine::push_s16_buf_to_speech_buf(const s16_buf_t::value_type* data,
+                                            s16_buf_t::size_type size) {
+    m_speech_buf.reserve(m_speech_buf.size() + size);
+    for (size_t i = 0; i < size; ++i) {
+        m_speech_buf.push_back(data[i]);
+    }
+}
+
+void stt_engine::push_to_raw_buf(const s16_buf_t::value_type* data,
+                                 s16_buf_t::size_type size) {
+    auto raw_size = size * sizeof(s16_buf_t::value_type);
+
+    if (!m_raw_buf_file) {
+        auto needed_size = m_raw_buf.size() + raw_size;
+        if (needed_size > k_max_raw_buf_size) {
+            // too much data in buf => copy raw-buf to file
+            make_raw_buf_file();
+            m_raw_buf_file->write(m_raw_buf.data(), m_raw_buf.size());
+            m_raw_buf.clear();
+        } else {
+            // write to raw-buf instead of file
+            m_raw_buf.reserve(needed_size);
+            for (size_t i = 0; i < raw_size; ++i) {
+                m_raw_buf.push_back(reinterpret_cast<const char*>(data)[i]);
+            }
+            return;
+        }
+    }
+
+    // write to file
+    m_raw_buf_file->write(reinterpret_cast<const char*>(data), raw_size);
+}
+
+void stt_engine::push_raw_buf_to_speech_buf() {
+    size_t raw_buf_size = 0;
+
+    if (m_raw_buf_file) {
+        // raw-buf-file exists => pushing data from file
+        raw_buf_size = m_raw_buf_file->tellp();
+        m_raw_buf_file->seekg(0);
+        m_raw_buf_file->seekp(0);
+    } else {
+        // raw-buf-file doesn't exist => pushing data directly from raw-buf
+        raw_buf_size = m_raw_buf.size();
+    }
+
+    m_speech_buf.resize(
+        m_speech_buf.size() +
+        (raw_buf_size / sizeof(decltype(m_speech_buf)::value_type)));
+
+    auto* dst = reinterpret_cast<char*>(m_speech_buf.data());
+
+    if (m_raw_buf_file) {
+        while (raw_buf_size != 0) {
+            auto size_to_read = raw_buf_size < k_max_raw_buf_size
+                                    ? raw_buf_size
+                                    : k_max_raw_buf_size;
+            m_raw_buf_file->read(dst, size_to_read);
+            dst += size_to_read;
+            raw_buf_size -= size_to_read;
+        }
+        remove_file_buf();
+    } else {
+        std::copy(m_raw_buf.cbegin(), m_raw_buf.cend(), dst);
+        m_raw_buf.clear();
+        m_raw_buf.shrink_to_fit();
+    }
+}
+
+void stt_engine::make_raw_buf_file() {
+    m_raw_buf_file = std::make_unique<std::fstream>(
+        fs::path{m_config.cache_dir} / k_file_buf_filename,
+        std::fstream::binary | std::fstream::trunc | std::fstream::in |
+            std::fstream::out);
+}
+
+void stt_engine::remove_file_buf() {
+    if (m_raw_buf_file) {
+        m_raw_buf_file.reset();
+    }
+    std::error_code ec;
+    fs::remove(fs::path{m_config.cache_dir} / k_file_buf_filename, ec);
+}
+
+stt_engine::stt_capa_flags_t stt_engine::engine_capability() const {
+    // default implementation
+    return stt_capa_flags_t::stt_capa_none;
 }

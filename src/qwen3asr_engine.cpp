@@ -13,7 +13,6 @@
 #include <algorithm>
 #include <array>
 #include <chrono>
-#include <fstream>
 #include <sstream>
 #include <stdexcept>
 #include <string_view>
@@ -218,8 +217,6 @@ std::vector<text_tools::segment_t> qwen3asr_engine::make_segments(
     return segments;
 }
 
-void qwen3asr_engine::reset_impl() { m_speech_buf.clear(); }
-
 void qwen3asr_engine::stop_processing_impl() {
     LOGD("qwen3asr cancel");
     m_cancel_requested = true;
@@ -299,52 +296,8 @@ void qwen3asr_engine::create_model() {
     LOGD("qwen3asr model created");
 }
 
-stt_engine::samples_process_result_t qwen3asr_engine::process_buff() {
-    if (m_in_buf.sof) {
-        m_speech_buf.clear();
-    }
-
-    const auto& vad_buf = m_vad.voice_samples();
-    bool vad_status = !vad_buf.empty();
-
-    if (vad_status) {
-        LOGD("vad: speech detected");
-
-        if (m_config.speech_mode != speech_mode_t::single_sentence) {
-            set_speech_detection_status(
-                speech_detection_status_t::speech_detected);
-        }
-
-        if (m_config.text_format == text_format_t::raw)
-            push_buf_to_f32_buf(vad_buf, m_speech_buf);
-        else
-            push_buf_to_f32_buf(m_in_buf.buf.data(), m_in_buf.size,
-                                m_speech_buf);
-
-        restart_sentence_timer();
-    } else {
-        LOGD("vad: no speech");
-
-        if (m_config.speech_mode == speech_mode_t::single_sentence &&
-            m_speech_buf.empty() && sentence_timer_timed_out()) {
-            LOGD("sentence timeout");
-            m_call_backs.sentence_timeout();
-        }
-
-        if (m_config.speech_mode == speech_mode_t::continuous)
-            set_speech_detection_status(speech_detection_status_t::no_speech);
-
-        if (m_speech_buf.empty())
-            m_segment_time_discarded_before +=
-                (1000 * m_in_buf.size) / m_sample_rate;
-        else
-            m_segment_time_discarded_after +=
-                (1000 * m_in_buf.size) / m_sample_rate;
-    }
-
-    auto eof = m_in_buf.eof;
-    m_in_buf.clear();
-
+stt_engine::samples_process_result_t qwen3asr_engine::process_audio_impl(
+    bool vad_status, [[maybe_unused]] bool sof, bool eof) {
     auto decode_samples = [&] {
         if (m_speech_buf.size() > m_speech_max_size) {
             LOGD("speech buf reached max size");
@@ -372,17 +325,9 @@ stt_engine::samples_process_result_t qwen3asr_engine::process_buff() {
         if (eof ||
             m_speech_detection_status == speech_detection_status_t::no_speech) {
             flush(eof ? flush_t::eof : flush_t::regular);
-            free_buf();
             return samples_process_result_t::no_samples_needed;
         }
-
-        free_buf();
         return samples_process_result_t::wait_for_samples;
-    }
-
-    if (m_thread_exit_requested) {
-        free_buf();
-        return samples_process_result_t::no_samples_needed;
     }
 
     set_state(state_t::decoding);
@@ -396,10 +341,10 @@ stt_engine::samples_process_result_t qwen3asr_engine::process_buff() {
     m_segment_time_offset += m_segment_time_discarded_before;
     m_segment_time_discarded_before = 0;
 
-    decode_speech(m_speech_buf);
+    decode_speech(speech_samples_f32());
 
     m_segment_time_offset += (m_segment_time_discarded_after +
-                              (1000 * m_speech_buf.size() / m_sample_rate));
+                              (1000 * m_speech_buf.size() / k_sample_rate));
     m_segment_time_discarded_after = 0;
 
     set_state(state_t::idle);
@@ -415,8 +360,6 @@ stt_engine::samples_process_result_t qwen3asr_engine::process_buff() {
     flush(eof || m_config.speech_mode == speech_mode_t::single_sentence
               ? flush_t::eof
               : flush_t::regular);
-
-    free_buf();
 
     return samples_process_result_t::wait_for_samples;
 }
@@ -440,10 +383,10 @@ void qwen3asr_engine::decode_speech(const f32_buf_t& buf) {
             // transcribe() reads max_new_tokens from the model on every call
             m_model->attr("max_new_tokens") =
                 py::int_(m_max_new_tokens_base +
-                         (m_max_new_tokens_per_sec * (size / m_sample_rate)));
+                         (m_max_new_tokens_per_sec * (size / k_sample_rate)));
 
             auto results = m_model->attr("transcribe")(
-                "audio"_a = py::make_tuple(array, m_sample_rate),
+                "audio"_a = py::make_tuple(array, k_sample_rate),
                 "context"_a =
                     m_config.whisper_config.has_value()
                         ? make_context(m_config.whisper_config->initial_prompt)
@@ -472,9 +415,7 @@ void qwen3asr_engine::decode_speech(const f32_buf_t& buf) {
 
             if (text.empty()) return result_t{std::string{}, auto_lang};
 
-#ifdef DEBUG
-            LOGD("segment: " << text);
-#endif
+            LOGT("segment: " << text);
 
             std::ostringstream os;
 
@@ -485,7 +426,7 @@ void qwen3asr_engine::decode_speech(const f32_buf_t& buf) {
             if (subrip || inline_ts) {
                 auto segments = make_segments(
                     text, auto_lang, 1 + m_segment_offset,
-                    m_segment_time_offset, (1000 * buf.size()) / m_sample_rate);
+                    m_segment_time_offset, (1000 * buf.size()) / k_sample_rate);
                 m_segment_offset += segments.size();
 
                 if (subrip) {
@@ -523,7 +464,7 @@ void qwen3asr_engine::decode_speech(const f32_buf_t& buf) {
     if (m_thread_exit_requested || m_cancel_requested) return;
 
     auto stats = report_stats(
-        buf.size(), m_sample_rate,
+        buf.size(), k_sample_rate,
         static_cast<size_t>(std::max(
             0L, static_cast<long int>(
                     std::chrono::duration_cast<std::chrono::milliseconds>(
@@ -535,9 +476,7 @@ void qwen3asr_engine::decode_speech(const f32_buf_t& buf) {
 
     if (m_config.insert_stats) result.append(" " + stats);
 
-#ifdef DEBUG
-    LOGD("speech decoded: text=" << result);
-#endif
+    LOGT("speech decoded: text=" << result);
 
     if (!m_intermediate_text || m_intermediate_text != result)
         set_intermediate_text(result, auto_lang);

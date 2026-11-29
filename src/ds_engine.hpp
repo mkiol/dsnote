@@ -1,4 +1,4 @@
-/* Copyright (C) 2021-2023 Michal Kosciesza <michal@mkiol.net>
+/* Copyright (C) 2021-2026 Michal Kosciesza <michal@mkiol.net>
  *
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this
@@ -56,8 +56,6 @@ class ds_engine : public stt_engine {
     static bool available();
 
    private:
-    using ds_buf_t = std::vector<int16_t>;
-
     struct ds_api {
         int (*STT_CreateModel)(const char* aModelPath,
                                ModelState** retval) = nullptr;
@@ -77,7 +75,7 @@ class ds_engine : public stt_engine {
         void (*STT_FreeString)(char* str) = nullptr;
         void (*STT_FreeMetadata)(Metadata* m) = nullptr;
 
-        inline auto ok() const {
+        auto ok() const {
             return STT_CreateModel && STT_FreeModel &&
                    STT_EnableExternalScorer && STT_CreateStream &&
                    STT_FreeStream && STT_FinishStream &&
@@ -86,9 +84,8 @@ class ds_engine : public stt_engine {
         }
     };
 
-    inline static const size_t m_speech_max_size = m_sample_rate * 60;  // 60s
+    inline static const size_t m_speech_max_size = k_sample_rate * 60;  // 60s
 
-    ds_buf_t m_speech_buf;
     ds_api m_ds_api;
     void* m_lib_handle = nullptr;
     ModelState* m_ds_model = nullptr;
@@ -96,14 +93,17 @@ class ds_engine : public stt_engine {
     size_t m_decoded_samples = 0;
     size_t m_decoding_duration = 0;
 
+    samples_process_result_t process_audio_impl(bool vad_status, bool sof,
+                                                bool eof) override;
+    void reset_impl() override;
+    void start_processing_impl() override;
+    stt_capa_flags_t engine_capability() const override;
+
     void open_lib();
     void create_ds_model();
     void create_ds_stream();
     void free_ds_stream();
-    samples_process_result_t process_buff() override;
-    void decode_speech(const ds_buf_t& buf, bool eof);
-    void reset_impl() override;
-    void start_processing_impl() override;
+    void decode_speech(const s16_buf_t& buf, bool eof);
     std::pair<std::string, std::vector<text_tools::segment_t>>
     segments_from_meta(const Metadata* meta);
 };

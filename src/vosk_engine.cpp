@@ -9,16 +9,13 @@
 
 #include <dirent.h>
 #include <dlfcn.h>
-#include <locale.h>
-#include <stdio.h>
-#include <stdlib.h>
 #include <sys/stat.h>
 #include <unistd.h>
 
-#include <algorithm>
-#include <array>
-#include <chrono>
-#include <sstream>
+#include <clocale>
+#include <cstdio>
+#include <cstdlib>
+#include <optional>
 
 #include "logger.hpp"
 #include "nlohmann/json.hpp"
@@ -157,13 +154,17 @@ void vosk_engine::start_processing_impl() {
     create_punctuator();
 }
 
+stt_engine::stt_capa_flags_t vosk_engine::engine_capability() const {
+    return stt_capa_flags_t::stt_capa_intermediate_decode;
+}
+
 void vosk_engine::restart_recognizer(bool force) {
     if (!force && !m_vosk_recognizer) return;
 
     if (m_vosk_recognizer) m_vosk_api.vosk_recognizer_free(m_vosk_recognizer);
 
     m_vosk_recognizer =
-        m_vosk_api.vosk_recognizer_new(m_vosk_model, m_sample_rate);
+        m_vosk_api.vosk_recognizer_new(m_vosk_model, k_sample_rate);
     if (m_vosk_recognizer == nullptr) {
         LOGE("failed to create vosk recognizer");
         throw std::runtime_error("failed to create vosk recognizer");
@@ -198,66 +199,18 @@ void vosk_engine::create_model() {
     LOGD("vosk model created");
 }
 
-void vosk_engine::reset_impl() {
-    m_speech_buf.clear();
-
-    restart_recognizer(false);
-}
+void vosk_engine::reset_impl() { restart_recognizer(false); }
 
 void vosk_engine::push_inbuf_to_samples() {
-    auto end = m_in_buf.buf.cbegin();
+    const auto* end = m_in_buf.buf.cbegin();
     std::advance(end, m_in_buf.size);
     m_speech_buf.insert(m_speech_buf.end(), m_in_buf.buf.cbegin(), end);
 }
 
-stt_engine::samples_process_result_t vosk_engine::process_buff() {
-    if (m_in_buf.sof) {
-        m_speech_buf.clear();
+stt_engine::samples_process_result_t vosk_engine::process_audio_impl(
+    bool vad_status, bool sof, bool eof) {
+    if (sof) {
         restart_recognizer(false);
-    }
-
-    const auto& vad_buf = m_vad.voice_samples();
-    bool vad_status = !vad_buf.empty();
-
-    if (vad_status) {
-        LOGD("vad: speech detected");
-
-        if (m_config.speech_mode != speech_mode_t::single_sentence)
-            set_speech_detection_status(
-                speech_detection_status_t::speech_detected);
-
-        if (m_config.text_format == text_format_t::raw)
-            m_speech_buf.insert(m_speech_buf.end(), vad_buf.cbegin(),
-                                vad_buf.cend());
-        else
-            m_speech_buf.insert(m_speech_buf.end(), m_in_buf.buf.cbegin(),
-                                m_in_buf.buf.cbegin() + m_in_buf.size);
-
-        restart_sentence_timer();
-    } else {
-        LOGD("vad: no speech");
-
-        if (m_config.speech_mode == speech_mode_t::single_sentence &&
-            (!m_intermediate_text || m_intermediate_text->empty()) &&
-            sentence_timer_timed_out()) {
-            LOGD("sentence timeout");
-            m_call_backs.sentence_timeout();
-        }
-
-        if (m_speech_buf.empty())
-            m_segment_time_discarded_before +=
-                (1000 * m_in_buf.size) / m_sample_rate;
-        else
-            m_segment_time_discarded_after +=
-                (1000 * m_in_buf.size) / m_sample_rate;
-    }
-
-    auto eof = m_in_buf.eof;
-    m_in_buf.clear();
-
-    if (m_thread_exit_requested) {
-        free_buf();
-        return samples_process_result_t::no_samples_needed;
     }
 
     auto final_decode = [&] {
@@ -287,17 +240,18 @@ stt_engine::samples_process_result_t vosk_engine::process_buff() {
 
         m_speech_buf.clear();
 
-        if (final_decode)
-            flush(!eof && m_config.speech_mode == speech_mode_t::continuous
+        if (final_decode) {
+            flush(!eof && m_config.speech_mode ==
+                              speech_mode_t::continuous_partial
                       ? flush_t::regular
                       : flush_t::eof);
+        }
     }
 
     if (!vad_status && !final_decode &&
-        m_config.speech_mode == speech_mode_t::continuous)
+        m_config.speech_mode == speech_mode_t::continuous_partial) {
         set_speech_detection_status(speech_detection_status_t::no_speech);
-
-    free_buf();
+    }
 
     return samples_process_result_t::wait_for_samples;
 }
@@ -352,8 +306,12 @@ vosk_engine::segments_from_json(const char* str) {
                     size_t t1 = end * 1000 + m_segment_time_offset;
 
                     if (t1 - *t0 > max_dur || it == std::prev(arr.cend())) {
-                        result.second.push_back({++m_segment_offset, *t0, t1,
-                                                 std::move(segment_text)});
+                        result.second.push_back({
+                            .n = ++m_segment_offset,
+                            .t0 = *t0,
+                            .t1 = t1,
+                            .text = std::move(segment_text),
+                        });
                         segment_text.clear();
                         t0.reset();
                     } else {
@@ -373,7 +331,7 @@ vosk_engine::segments_from_json(const char* str) {
     return result;
 }
 
-void vosk_engine::decode_speech(const vosk_buf_t& buf, bool eof) {
+void vosk_engine::decode_speech(const s16_buf_t& buf, bool eof) {
     LOGD("speech decoding started");
 
     auto ret = m_vosk_api.vosk_recognizer_accept_waveform_s(
@@ -390,7 +348,7 @@ void vosk_engine::decode_speech(const vosk_buf_t& buf, bool eof) {
             return;
         } else {
             // append silence to force partial result
-            std::array<vosk_buf_t::value_type, m_in_buf_max_size> silence{};
+            std::array<s16_buf_t::value_type, k_in_buf_max_size> silence{};
 
             auto ret = m_vosk_api.vosk_recognizer_accept_waveform_s(
                 m_vosk_recognizer, silence.data(), silence.size());
