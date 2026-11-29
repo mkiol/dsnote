@@ -79,6 +79,7 @@ ColumnLayout {
         showInsertIndicator: _settings.insert_mode === Settings.InsertAtCursor
         canPinyin: app.active_stt_model.lastIndexOf("zh") === 0 || app.active_tts_model.lastIndexOf("zh") === 0
         textArea {
+            text: app.note
             placeholderText: app.stt_configured || app.tts_configured ?
                                  qsTr("Type here or press %1 to make a note...")
                                     .arg("<i>" + qsTr("Listen") + "</i>") : ""

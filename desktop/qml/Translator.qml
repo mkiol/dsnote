@@ -125,6 +125,7 @@ ColumnLayout {
                     canPinyin: app.feature_pinyin && app.active_mnt_lang === "zh"
                     textArea {
                         placeholderText: app.mnt_configured ? qsTr("Type here text to translate from...") : ""
+                        text: app.note
                         onTextChanged: app.note = root.noteTextArea.textArea.text
                         onCursorPositionChanged: app.last_cursor_position = root.noteTextArea.textArea.cursorPosition
                     }
@@ -402,6 +403,7 @@ ColumnLayout {
                     canReadAll: canReadSelected
                     canPinyin: app.feature_pinyin && app.active_mnt_out_lang === "zh"
                     textArea {
+                        text: app.translated_text
                         onTextChanged: {
                             app.translated_text = root.translatedNoteTextArea.textArea.text
                         }
