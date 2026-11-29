@@ -43,6 +43,7 @@
     X(tts_use_engine_speed_control, bool, true, false, false, true, 0, false,  \
       0)                                                                       \
     X(tts_normalize_audio, bool, true, false, false, true, 0, false, 0)        \
+    X(tts_volume, unsigned int, 100, false, 1, 100, 1, false, 0)               \
     X(stt_insert_stats, bool, false, false, false, true, 0, false, 0)          \
     X(trans_rules_enabled, bool, false, false, false, true, 0, false, 0)       \
     X(mnt_clean_text, bool, false, false, false, true, 0, false, 0)            \

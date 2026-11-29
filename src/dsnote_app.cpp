@@ -3698,13 +3698,15 @@ bool dsnote_app::play_speech_internal(QString text, const QString &input_file,
                settings::instance()->tts_trim_trailing_silence());
     add_if_new(options, "trailing_silence_dur",
                settings::instance()->tts_trailing_silence_dur_msec());
+    add_if_new(options, "inline_timestamp_template",
+               settings::instance()->inline_timestamp_template());
+    add_if_new(options, "volume",
+               static_cast<float>(settings::instance()->tts_volume()) / 100.0F);
 
     if (m_available_tts_ref_voices_map.contains(ref_voice)) {
         auto l = m_available_tts_ref_voices_map.value(ref_voice).toStringList();
         if (l.size() > 1) add_if_new(options, "ref_voice_file", l.at(1));
     }
-    add_if_new(options, "inline_timestamp_template",
-               settings::instance()->inline_timestamp_template());
 
     // for chinese, add pinyin input option
     if (lang == "zh") {
@@ -4154,13 +4156,15 @@ void dsnote_app::speech_to_file_internal(
                settings::instance()->tts_trim_trailing_silence());
     add_if_new(options, "trailing_silence_dur",
                settings::instance()->tts_trailing_silence_dur_msec());
+    add_if_new(options, "inline_timestamp_template",
+               settings::instance()->inline_timestamp_template());
+    add_if_new(options, "volume",
+               static_cast<float>(settings::instance()->tts_volume()) / 100.0F);
 
     if (m_available_tts_ref_voices_map.contains(ref_voice)) {
         auto l = m_available_tts_ref_voices_map.value(ref_voice).toStringList();
         if (l.size() > 1) add_if_new(options, "ref_voice_file", l.at(1));
     }
-    add_if_new(options, "inline_timestamp_template",
-               settings::instance()->inline_timestamp_template());
 
     auto real_audio_format =
         settings::audio_format_from_filename(audio_format, dest_file);

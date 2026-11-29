@@ -252,8 +252,11 @@ class stt_engine {
     std::optional<std::string> m_intermediate_text;
     std::string m_intermediate_lang;
     vad m_vad;
-    denoiser m_denoiser{16000, denoiser::task_flags::task_denoise_hard |
-                                   denoiser::task_flags::task_normalize};
+    denoiser m_denoiser{{
+        .task_flags = denoiser::task_flags_t::task_denoise_hard |
+                      denoiser::task_flags_t::task_normalize,
+        .sample_rate = 16000,
+    }};
     speech_detection_status_t m_speech_detection_status =
         speech_detection_status_t::no_speech;
     bool m_restart_requested = false;

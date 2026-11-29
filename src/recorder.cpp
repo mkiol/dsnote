@@ -233,49 +233,52 @@ void recorder::start() {
 void recorder::denoise(int sample_rate) {
     auto clean_ref_voice = settings::instance()->clean_ref_voice();
 
-    unsigned int flags = denoiser::task_flags::task_probs;
+    denoiser::config_t config = {
+        .task_flags = denoiser::task_flags_t::task_probs,
+        .sample_rate = sample_rate,
+        .full_size =
+            static_cast<uint64_t>(m_audio_device.size() - sizeof(wav_header)),
+    };
     if (clean_ref_voice) {
-        flags |= (denoiser::task_flags::task_normalize_two_pass |
-                  denoiser::task_flags::task_denoise);
+        config.task_flags |= (denoiser::task_flags_t::task_normalize_two_pass |
+                              denoiser::task_flags_t::task_denoise);
     }
 
     auto start = std::chrono::steady_clock::now();
 
-    denoiser dn{
-        sample_rate, flags,
-        static_cast<uint64_t>(m_audio_device.size() - sizeof(wav_header))};
+    denoiser dn{config};
 
-    std::array<char, denoiser::frame_size * 100> buff;
+    std::array<char, denoiser::frame_size * 100> buf;
 
     m_audio_device.seek(sizeof(wav_header));
 
     while (!m_cancel_requested) {
-        auto size = m_audio_device.read(buff.data(), buff.size());
+        auto size = m_audio_device.read(buf.data(), buf.size());
         if (size <= 0) break;
 
-        dn.process_char(buff.data(), size);
+        dn.process_char(buf.data(), size);
 
         if (clean_ref_voice) {
             m_audio_device.seek(m_audio_device.pos() - size);
-            m_audio_device.write(buff.data(), size);
+            m_audio_device.write(buf.data(), size);
         }
 
-        if (static_cast<size_t>(size) < buff.size()) break;
+        if (static_cast<size_t>(size) < buf.size()) break;
     }
 
     if (clean_ref_voice) {
         m_audio_device.seek(sizeof(wav_header));
 
         while (!m_cancel_requested) {
-            auto size = m_audio_device.read(buff.data(), buff.size());
+            auto size = m_audio_device.read(buf.data(), buf.size());
             if (size <= 0) break;
 
-            dn.normalize_second_pass_char(buff.data(), size);
+            dn.normalize_second_pass_char(buf.data(), size);
 
             m_audio_device.seek(m_audio_device.pos() - size);
-            m_audio_device.write(buff.data(), size);
+            m_audio_device.write(buf.data(), size);
 
-            if (static_cast<size_t>(size) < buff.size()) break;
+            if (static_cast<size_t>(size) < buf.size()) break;
         }
     }
 

@@ -231,6 +231,7 @@ DialogPage {
 
                 indends: 1
                 visible: false
+                color: "red"
                 text: qsTr("The file exists and will be overwritten.")
             }
 
@@ -429,6 +430,7 @@ DialogPage {
 
                     indends: 1
                     visible: false
+                    color: "red"
                     text: qsTr("The file exists and will be overwritten.")
                 }
 
@@ -583,6 +585,7 @@ DialogPage {
                     id: overwriteWarningIn1
 
                     indends: 2
+                    color: "red"
                     visible: mixCheck1.checked && !root1.mixOk && pathFieldIn1.text.length !== 0
                     text: qsTr("The file contains no audio.")
                 }

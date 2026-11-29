@@ -55,6 +55,16 @@ ColumnLayout {
                      qsTranslate("SettingsPage", "Disable this option if you observe this problem.")
     }
 
+    SpinBoxFormSetting {
+        indends: 1
+        visible: _settings.tts_normalize_audio
+        optionName: "tts_volume"
+        text: qsTranslate("SettingsPage", "Normalized volume")
+        unitName: "%"
+        toolTipText: qsTranslate("SettingsPage", "Adjusts final playback volume after normalization.") + " " + 
+                     qsTranslate("SettingsPage", "Set below 100% to reduce loudness.")
+    }
+
     // CheckBoxSetting {
     //     visible: false // user should not change this option
     //     optionName: "tts_pinyin"

@@ -72,7 +72,10 @@ Page {
                     Pinyin is supported only for Simplified Chinese script.</li>
                 <li>An option to insert custom pause between sentences.
                     Override default TTS engine sentence pauses with a custom silence duration
-                   (<i>Settings</i> &rarr; <i>Text to Speech</i> &rarr; <i>Insert custom pause between sentences</i>).</li>
+                    (<i>Settings</i> &rarr; <i>Text to Speech</i> &rarr; <i>Insert custom pause between sentences</i>).</li>
+                <li>Normalized volume option.
+                    With this setting option you can adjusts final playback volume after normalization.
+                    (<i>Settings</i> &rarr; <i>Text to Speech</i> &rarr; <i>Normalized volume</i>).</li>
                 </ul>
                 <p>" + qsTr("Translator") + "</p>
                 <ul>

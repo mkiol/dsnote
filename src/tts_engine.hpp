@@ -136,6 +136,7 @@ class tts_engine {
         bool use_gpu = false;
         gpu_device_t gpu_device;
         audio_format_t audio_format = audio_format_t::wav;
+        float volume = 1.0F;
 
         bool has_option(char c) const {
             return options.find(c) != std::string::npos;
@@ -190,13 +191,14 @@ class tts_engine {
     void set_trim_trailing_silence(bool value) {
         m_config.trim_trailing_silence = value;
     }
+    void set_volume(float value) { m_config.volume = value; }
 
    protected:
     enum class task_type_t { speech_encoding, text_restoration };
     enum task_flags : unsigned int {
         task_flag_none = 0U,
         task_flag_first = 1U << 0U,
-        task_flag_last = 1U << 1U
+        task_flag_last = 1U << 1U,
     };
     enum class split_type_t { none, by_sentence, by_words };
 

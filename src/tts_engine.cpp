@@ -194,7 +194,8 @@ std::ostream& operator<<(std::ostream& os, const tts_engine::config_t& config) {
        << ", trim-trailing-silence=" << config.trim_trailing_silence
        << ", use-gpu=" << config.use_gpu << ", gpu-device=["
        << config.gpu_device << "]"
-       << ", audio-format=" << config.audio_format;
+       << ", audio-format=" << config.audio_format
+       << ", volume=" << config.volume;
     return os;
 }
 
@@ -419,7 +420,7 @@ std::string tts_engine::path_to_output_file(const std::string& text,
         std::to_string(create_date_sec(m_config.ref_voice_file)) +
         m_config.ref_prompt + m_config.model_files.diacritizer_path +
         m_config.speaker_id + m_config.lang +
-        (m_config.normalize_audio ? "1" : "0") +
+        (m_config.normalize_audio ? std::to_string(m_config.volume) : "0") +
         (do_speech_change ? "1" : "0") +
         (speech_speed == 10 ? "" : std::to_string(speech_speed)) +
         std::to_string(m_config.trailing_silence_dur_msec) +
@@ -776,8 +777,12 @@ void tts_engine::post_process_wav(const std::string& wav_file,
     char buf[buf_size];
 
     if (m_config.normalize_audio) {
-        denoiser dn{static_cast<int>(header.sample_rate),
-                    denoiser::task_flags::task_normalize_two_pass, size};
+        denoiser dn{{
+            .task_flags = denoiser::task_flags_t::task_normalize_two_pass,
+            .sample_rate = static_cast<int>(header.sample_rate),
+            .full_size = size,
+            .volume = m_config.volume,
+        }};
 
         auto tmp_size = size;
         while (is && tmp_size > 0) {

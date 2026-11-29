@@ -99,7 +99,7 @@
       <mediatype>application/x-subrip</mediatype>
   </provides>
   <releases>
-    <release version="4.9.1" date="2026-11-19">
+    <release version="4.9.1" date="2026-11-29">
       <description>
       <p>General</p>
       <ul>
@@ -167,6 +167,7 @@
       <li>Pinyin support for Chinese langauge.
         If the text you enter is written in Pinyin, it will be internally converted to Chinese characters to ensure accurate speech synthesis.</li>
       <li>An option to insert custom pause between sentences</li>
+      <li>Normalized volume option. With this setting option you can adjusts final playback volume after normalization.</li>
       </ul>
       <p>Translator:</p>
       <ul>

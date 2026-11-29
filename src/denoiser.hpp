@@ -11,26 +11,36 @@
 #include <array>
 #include <cstddef>
 #include <cstdint>
+#include <type_traits>
 #include <vector>
 
 struct DenoiseState;
 
 class denoiser {
    public:
-    enum task_flags : unsigned int {
+    enum task_flags_t : unsigned int {
         task_none = 0U,
         task_denoise = 1U << 0U,
         task_denoise_hard = 1U << 1U,
         task_normalize = 1U << 2U,
         task_normalize_two_pass = 1U << 3U,
         task_probs = 1U << 4U,
+        task_vol_change = 1U << 5U,
     };
+
+    struct config_t {
+        std::underlying_type_t<task_flags_t> task_flags =
+            task_flags_t::task_none;
+        int sample_rate = 0;
+        uint64_t full_size = 0;
+        float volume = 1.0;
+    };
+
     inline static const size_t frame_size = 480;
 
     using sample_t = int16_t;
 
-    explicit denoiser(int sample_rate, unsigned int tasks,
-                      uint64_t full_size = 0);
+    explicit denoiser(config_t config);
     ~denoiser();
     void process(sample_t* buf, size_t size);
     void process_char(char* buf, size_t size);
@@ -44,14 +54,13 @@ class denoiser {
 
     inline static const float m_prob_seg_threshold = 0.1;
     inline static const float m_prob_seg_count = 100;
+
+    config_t m_config;
     float m_prob_acum = 0.0;
     unsigned int m_prob_seg_num = 0;
     unsigned int m_prob_seg_size = 0;
-    int m_sample_rate;
     DenoiseState* m_state = nullptr;
     std::vector<float> m_speech_probs;
-    unsigned int m_task_flags = task_flags::task_none;
-    uint64_t m_full_size = 0;
     int m_normalize_peek = 1;
 
     void normalize_audio(sample_t* audio, size_t size, bool second_pass);

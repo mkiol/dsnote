@@ -544,6 +544,37 @@ Page {
                             }
                         }
 
+                        Slider {
+                            id: volumeSlider
+
+                            visible: _settings.tts_normalize_audio
+                            opacity: enabled ? 1.0 : Theme.opacityLow
+                            width: parent.width
+                            minimumValue: 1
+                            maximumValue: 100
+                            stepSize: 1
+                            handleVisible: true
+                            label: qsTr("Normalized volume")
+                            value: _settings.tts_volume
+                            valueText: value + "%"
+                            onValueChanged: _settings.tts_volume = value
+
+                            Connections {
+                                target: _settings
+                                onTts_volumeChanged: {
+                                    volumeSlider.value = _settings.tts_volume
+                                }
+                            }
+                        }
+
+                        PaddedLabel {
+                            visible: _settings.tts_normalize_audio
+                            font.pixelSize: Theme.fontSizeExtraSmall
+                            color: Theme.secondaryColor
+                            text: qsTr("Adjusts final playback volume after normalization.") + " " + 
+                                  qsTr("Set below 100% to reduce loudness.")
+                        }
+
                         // TextSwitch {
                         //     checked: _settings.tts_pinyin
                         //     automaticCheck: false
