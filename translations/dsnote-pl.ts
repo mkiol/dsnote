@@ -6505,13 +6505,13 @@ Zawsze włączone: Nasłuchiwanie jest zawsze włączone.</translation>
         <location filename="../sfos/qml/SettingsPage.qml" line="833"/>
         <location filename="../desktop/qml/SettingsGeneralPage.qml" line="198"/>
         <source>Writes diagnostic logs to a file.</source>
-        <translation>Zapisuje dzienniki diagnostyczne do pliku.</translation>
+        <translation>Zapisuje dziennik diagnostyczny do pliku.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="834"/>
         <location filename="../desktop/qml/SettingsGeneralPage.qml" line="199"/>
         <source>Helps with troubleshooting.</source>
-        <translation>Pomaga w rozwiązywaniu problemów.</translation>
+        <translation>Pomaga to w rozwiązywaniu problemów.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="835"/>

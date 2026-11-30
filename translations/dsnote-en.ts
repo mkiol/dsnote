@@ -2128,9 +2128,9 @@
     <message numerus="yes">
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="207"/>
         <source>Export %n selected rule(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Export %n selected rule</numerusform>
+            <numerusform>Export %n selected rules</numerusform>
         </translation>
     </message>
     <message>
@@ -2156,9 +2156,9 @@
     <message numerus="yes">
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="245"/>
         <source>Delete %n selected rule(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Delete %n selected rule</numerusform>
+            <numerusform>Delete %n selected rules</numerusform>
         </translation>
     </message>
     <message>
