@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!DOCTYPE TS>
-<TS version="2.1" language="sl" sourcelanguage="en_US">
+<TS version="2.1" language="sl_SI" sourcelanguage="en_US">
 <context>
     <name>AboutPage</name>
     <message>
@@ -14,36 +14,36 @@
         <translation>Različica %1</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/AboutPage.qml" line="53"/>
+        <location filename="../sfos/qml/AboutPage.qml" line="54"/>
         <source>Project website</source>
         <translation>Spletna stran projekta</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/AboutPage.qml" line="57"/>
+        <location filename="../sfos/qml/AboutPage.qml" line="58"/>
         <location filename="../desktop/qml/AboutPage.qml" line="58"/>
         <source>Changes</source>
         <translation>Spremembe</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/AboutPage.qml" line="63"/>
+        <location filename="../sfos/qml/AboutPage.qml" line="64"/>
         <location filename="../desktop/qml/AboutPage.qml" line="94"/>
         <source>Authors</source>
         <translation>Avtorji</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/AboutPage.qml" line="77"/>
+        <location filename="../sfos/qml/AboutPage.qml" line="78"/>
         <location filename="../desktop/qml/AboutPage.qml" line="86"/>
         <source>%1 is developed as an open source project under %2.</source>
-        <translation>%1 je razvit kot odprtokodni projekt pod %2.</translation>
+        <translation>%1 je razvit kot odprtokodni pojekt, skladen z licenco %2.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/AboutPage.qml" line="83"/>
+        <location filename="../sfos/qml/AboutPage.qml" line="84"/>
         <location filename="../desktop/qml/AboutPage.qml" line="107"/>
         <source>Translators</source>
         <translation>Prevajalci</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/AboutPage.qml" line="92"/>
+        <location filename="../sfos/qml/AboutPage.qml" line="93"/>
         <location filename="../desktop/qml/AboutPage.qml" line="117"/>
         <source>Libraries in use</source>
         <translation>Knjižnice v uporabi</translation>
@@ -120,17 +120,17 @@
     </message>
     <message>
         <location filename="../desktop/qml/AddonInstallDialog.qml" line="70"/>
-        <location filename="../desktop/qml/AddonInstallDialog.qml" line="88"/>
+        <location filename="../desktop/qml/AddonInstallDialog.qml" line="90"/>
         <source>The add-on enables faster processing when using the following Speech to Text and Text to Speech engines:</source>
         <translation>Dodatek omogoča hitrejše obdelave, kadar uporablja naslednje stroje za pretvorbo govora v besedilo in besedila v govor:</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/AddonInstallDialog.qml" line="103"/>
+        <location filename="../desktop/qml/AddonInstallDialog.qml" line="107"/>
         <source>If you&apos;re interested in fast and accurate Speech to Text processing, consider using %1 with Vulkan hardware acceleration, which works without installing an add-on.</source>
         <translation>Če ste zainteresirani za hitro in natančno obdelavo govora v besedilo, razmislite o uporabi %1 z Vulkan strojni pospeševanjem, ki deluje brez nameščanja dodatkov.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/AddonInstallDialog.qml" line="112"/>
+        <location filename="../desktop/qml/AddonInstallDialog.qml" line="116"/>
         <source>Note that installing the add-on requires a significant amount of disk space.</source>
         <translation>Upoštevajte, da namestitev dodatka zahteva znatne količine diskovnega prostora.</translation>
     </message>
@@ -145,160 +145,173 @@
     </message>
     <message>
         <location filename="../sfos/qml/ChangelogPage.qml" line="32"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="65"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="77"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="93"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="114"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="159"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="193"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="210"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="257"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="101"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="134"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="146"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="162"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="183"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="228"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="262"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="279"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="326"/>
         <location filename="../desktop/qml/ChangelogPage.qml" line="17"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="63"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="75"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="98"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="119"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="148"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="247"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="263"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="153"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="165"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="188"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="209"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="238"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="337"/>
         <location filename="../desktop/qml/ChangelogPage.qml" line="353"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="379"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="451"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="545"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="645"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="741"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="758"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="812"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="443"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="469"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="541"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="635"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="735"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="831"/>
         <location filename="../desktop/qml/ChangelogPage.qml" line="848"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="876"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="891"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="916"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="902"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="938"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="966"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="981"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="1006"/>
         <source>Version %1</source>
         <translation>Različica %1</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="69"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="97"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="152"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="184"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="201"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="247"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="295"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="67"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="91"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="123"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="216"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="255"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="317"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="370"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="431"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="513"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="619"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="671"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="762"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="80"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="138"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="166"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="221"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="253"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="270"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="316"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="364"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="112"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="157"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="181"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="213"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="306"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="345"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="407"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="460"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="521"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="603"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="709"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="761"/>
         <location filename="../desktop/qml/ChangelogPage.qml" line="852"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="942"/>
         <source>Translator</source>
         <translation>Prevajalec</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="48"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="81"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="139"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="180"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="241"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="283"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="46"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="87"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="102"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="137"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="186"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="312"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="420"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="492"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="596"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="698"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="785"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="826"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="866"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="880"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="900"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="920"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="93"/>
+        <source>Libraries</source>
+        <translation type="unfinished">Knjižnice</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="68"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="117"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="150"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="208"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="249"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="310"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="352"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="88"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="177"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="192"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="227"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="276"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="402"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="510"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="582"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="686"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="788"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="875"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="916"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="956"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="970"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="990"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="1010"/>
         <source>Text to Speech</source>
         <translation>Besedilo v govor</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ChangelogPage.qml" line="36"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="163"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="79"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="152"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="251"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="267"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="105"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="232"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="21"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="169"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="242"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="341"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="357"/>
         <source>General</source>
         <translation>Splošno</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="21"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="220"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="323"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="365"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="523"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="649"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="37"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="310"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="413"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="455"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="613"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="739"/>
         <source>Accessibility</source>
         <translation>Dostopnost</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="40"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="86"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="122"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="172"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="224"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="278"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="38"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="83"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="108"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="133"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="163"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="294"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="390"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="483"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="53"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="109"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="155"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="191"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="241"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="293"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="347"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="57"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="173"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="198"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="223"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="253"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="384"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="480"/>
         <location filename="../desktop/qml/ChangelogPage.qml" line="573"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="675"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="745"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="766"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="816"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="884"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="907"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="924"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="663"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="765"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="835"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="856"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="906"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="974"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="997"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="1014"/>
         <source>Speech to Text</source>
         <translation>Govor v besedilo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="630"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="723"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="720"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="813"/>
         <source>Other</source>
         <translation>Drugo</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="54"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="107"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="118"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="168"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="197"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="214"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="261"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="53"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="141"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="157"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="278"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="361"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="383"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="455"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="560"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="660"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="796"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="841"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="860"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="895"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="45"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="123"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="176"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="187"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="237"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="266"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="283"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="330"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="124"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="231"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="247"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="368"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="451"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="473"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="545"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="650"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="750"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="886"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="931"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="950"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="985"/>
         <source>User Interface</source>
         <translation>Uporabniški vmesnik</translation>
     </message>
@@ -326,16 +339,20 @@
     <message>
         <location filename="../sfos/qml/DirPage.qml" line="83"/>
         <source>No directories</source>
-        <translation>Ni imenikov</translation>
+        <translation>Mape ne obstajajo</translation>
     </message>
 </context>
 <context>
     <name>ExportFilePage</name>
     <message>
+        <source>Export to a file</source>
+        <translation type="vanished">Izvozi v datoteko</translation>
+    </message>
+    <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="55"/>
         <location filename="../desktop/qml/ExportFilePage.qml" line="36"/>
-        <source>Export to a file</source>
-        <translation>Izvozi v datoteko</translation>
+        <source>Export to file</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="62"/>
@@ -365,7 +382,7 @@
         <location filename="../sfos/qml/ExportFilePage.qml" line="83"/>
         <location filename="../sfos/qml/ExportFilePage.qml" line="179"/>
         <location filename="../desktop/qml/ExportFilePage.qml" line="175"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="258"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="259"/>
         <source>SRT Subtitles</source>
         <translation>Podnapisi SRT</translation>
     </message>
@@ -373,7 +390,7 @@
         <location filename="../sfos/qml/ExportFilePage.qml" line="84"/>
         <location filename="../sfos/qml/ExportFilePage.qml" line="180"/>
         <location filename="../desktop/qml/ExportFilePage.qml" line="176"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="259"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="260"/>
         <source>ASS Subtitles</source>
         <translation>Podnapisi ASS</translation>
     </message>
@@ -381,7 +398,7 @@
         <location filename="../sfos/qml/ExportFilePage.qml" line="85"/>
         <location filename="../sfos/qml/ExportFilePage.qml" line="181"/>
         <location filename="../desktop/qml/ExportFilePage.qml" line="177"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="260"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="261"/>
         <source>WebVTT Subtitles</source>
         <translation>Podnapisi WebVTT</translation>
     </message>
@@ -389,7 +406,7 @@
         <location filename="../sfos/qml/ExportFilePage.qml" line="89"/>
         <location filename="../sfos/qml/ExportFilePage.qml" line="178"/>
         <location filename="../desktop/qml/ExportFilePage.qml" line="181"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="257"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="258"/>
         <source>Plain text</source>
         <translation>Navadno besedilo</translation>
     </message>
@@ -402,8 +419,8 @@
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="122"/>
         <location filename="../sfos/qml/ExportFilePage.qml" line="267"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="416"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="577"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="417"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="579"/>
         <source>Change</source>
         <translation>Spremeni</translation>
     </message>
@@ -424,14 +441,14 @@
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="160"/>
         <location filename="../sfos/qml/ExportFilePage.qml" line="305"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="234"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="432"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="235"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="434"/>
         <source>The file exists and will be overwritten.</source>
         <translation>Datoteka obstaja in bo prepisana.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="165"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="240"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="241"/>
         <source>Text file format</source>
         <translation>Format besedilne datoteke</translation>
     </message>
@@ -441,103 +458,103 @@
         <location filename="../sfos/qml/ExportFilePage.qml" line="321"/>
         <location filename="../sfos/qml/ExportFilePage.qml" line="337"/>
         <location filename="../desktop/qml/ExportFilePage.qml" line="195"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="242"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="256"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="373"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="440"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="454"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="243"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="257"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="374"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="442"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="456"/>
         <source>Auto</source>
-        <translation>Avto</translation>
+        <translation>Samodejno</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="192"/>
         <location filename="../sfos/qml/ExportFilePage.qml" line="337"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="241"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="439"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="242"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="441"/>
         <source>When %1 is selected, the format is chosen based on the file extension.</source>
         <translation>Ko je izbrana %1, se oblika izbere glede na pripono datoteke.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="309"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="438"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="440"/>
         <source>Audio file format</source>
         <translation>Format zvočne datoteke</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="342"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="473"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="475"/>
         <source>Compression quality</source>
         <translation>Kakovost stiskanja</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="352"/>
         <location filename="../sfos/qml/ExportFilePage.qml" line="364"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="474"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="485"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="476"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="487"/>
         <source>High</source>
         <translation>Visoka</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="353"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="486"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="488"/>
         <source>Medium</source>
         <translation>Srednja</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="354"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="487"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="489"/>
         <source>Low</source>
         <translation>Nizka</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="364"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="474"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="476"/>
         <source>%1 results in a larger file size.</source>
         <translation>%1 povzroči večjo velikost datoteke.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="373"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="505"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="507"/>
         <source>Write metadata to audio file</source>
         <translation>Zapiši metapodatke v zvočno datoteko</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="374"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="512"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="514"/>
         <source>Write track number, title, artist and album tags to audio file.</source>
         <translation>Zapišite številko skladbe, naslov, izvajalca in oznake albuma v zvočno datoteko.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="385"/>
         <location filename="../sfos/qml/ExportFilePage.qml" line="386"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="520"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="522"/>
         <source>Track number</source>
         <translation>Številka skladbe</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="398"/>
         <location filename="../sfos/qml/ExportFilePage.qml" line="399"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="530"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="532"/>
         <source>Title</source>
         <translation>Naslov</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="409"/>
         <location filename="../sfos/qml/ExportFilePage.qml" line="410"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="538"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="540"/>
         <source>Album</source>
         <translation>Album</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="422"/>
         <location filename="../sfos/qml/ExportFilePage.qml" line="423"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="549"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="551"/>
         <source>Artist</source>
         <translation>Umetnik</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="438"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="380"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="381"/>
         <source>Text to Speech model has not been set up yet.</source>
         <translation>Model besedila v govor še ni nastavljen.</translation>
     </message>
@@ -553,19 +570,19 @@
     </message>
     <message>
         <location filename="../desktop/qml/ExportFilePage.qml" line="213"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="411"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="412"/>
         <source>File path</source>
         <translation>Pot datoteke</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ExportFilePage.qml" line="216"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="414"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="415"/>
         <source>Select file to export</source>
         <translation>Izberi datoteko za izvoz</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ExportFilePage.qml" line="216"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="414"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="415"/>
         <source>Specify file to export</source>
         <translation>Določi datoteko za izvoz</translation>
     </message>
@@ -575,72 +592,72 @@
         <translation>Izberi datoteko</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="277"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="641"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="278"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="644"/>
         <source>Save File</source>
         <translation>Shrani datoteko</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="279"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="627"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="643"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="280"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="630"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="646"/>
         <source>All supported files</source>
         <translation>Vse podprte datoteke</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="280"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="628"/>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="644"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="281"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="631"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="647"/>
         <source>All files</source>
         <translation>Vse datoteke</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="562"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="564"/>
         <source>Mix speech with audio from an existing file</source>
         <translation>Zmešaj govor z zvokom iz obstoječe datoteke</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="570"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="572"/>
         <source>File for mixing</source>
         <translation>Datoteka za mešanje</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="573"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="575"/>
         <source>Set the file you want to use for mixing</source>
         <translation>Nastavi datoteko, ki jo želite uporabiti za mešanje</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="587"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="590"/>
         <source>The file contains no audio.</source>
         <translation>Datoteka ne vsebuje zvoka.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="595"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="598"/>
         <source>Audio stream</source>
         <translation>Avdio tok</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="601"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="604"/>
         <source>Volume change</source>
         <translation>Sprememba glasnosti</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="602"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="605"/>
         <source>Modify the volume of the audio from the file selected for mixing.</source>
         <translation>Spremenite glasnost zvoka iz datoteke, izbrane za mešanje.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="603"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="606"/>
         <source>Allowed values are between -30 dB and 30 dB.</source>
         <translation>Dovoljene vrednosti so med -30 dB in 30 dB.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="604"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="607"/>
         <source>When the value is set to 0, the volume will not be changed.</source>
         <translation>Ko je vrednost nastavljena na 0, se glasnost ne spremeni.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ExportFilePage.qml" line="625"/>
+        <location filename="../desktop/qml/ExportFilePage.qml" line="628"/>
         <source>Open file</source>
         <translation>Odpri datoteko</translation>
     </message>
@@ -693,6 +710,16 @@
         <translation type="unfinished">Napredno</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/GpuComboBox.qml" line="80"/>
+        <source>This engine can be slow when using %1.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/GpuComboBox.qml" line="81"/>
+        <source>Disable hardware acceleration if you observe problems.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>Other</source>
         <translation type="vanished">Drugo</translation>
     </message>
@@ -702,32 +729,20 @@
         <translation>Preglasi različico GPE</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/GpuComboBox.qml" line="80"/>
         <source>Tip: %1 acceleration is most effective when processing long sentences with large models.</source>
-        <translation>Nasvet: %1 pospeševanje je najbolj učinkovito pri procesiranju dolgih stavkov z velikimi modeli.</translation>
+        <translation type="vanished">Nasvet: %1 pospeševanje je najbolj učinkovito pri procesiranju dolgih stavkov z velikimi modeli.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/GpuComboBox.qml" line="81"/>
         <source>For short sentences, better results can be obtained with %1 or without hardware acceleration enabled.</source>
-        <translation>Za kratke stavke je mogoče doseči boljše rezultate z %1 ali brez omogočenega strojnega pospeševanja.</translation>
+        <translation type="vanished">Za kratke stavke je mogoče doseči boljše rezultate z %1 ali brez omogočenega strojnega pospeševanja.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/GpuComboBox.qml" line="88"/>
-        <source>This engine can be slow when using %1.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/GpuComboBox.qml" line="89"/>
-        <source>Disable hardware acceleration if you observe problems.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/GpuComboBox.qml" line="95"/>
+        <location filename="../desktop/qml/GpuComboBox.qml" line="87"/>
         <source>Most likely, NVIDIA kernel module has not been fully initialized.</source>
         <translation>Najverjetneje modul jedra NVIDIA ni bil v celoti inicializiran.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/GpuComboBox.qml" line="96"/>
+        <location filename="../desktop/qml/GpuComboBox.qml" line="88"/>
         <source>Try executing %1 before running Speech Note.</source>
         <translation>Poskusite izvesti %1, preden zaženete Speech Note.</translation>
     </message>
@@ -795,13 +810,14 @@
     <name>ImportUrlDialog</name>
     <message>
         <location filename="../sfos/qml/ImportUrlDialog.qml" line="40"/>
-        <location filename="../desktop/qml/ImportUrlDialog.qml" line="48"/>
-        <source>Import from a URL</source>
+        <location filename="../desktop/qml/ImportUrlDialog.qml" line="18"/>
+        <location filename="../desktop/qml/ImportUrlDialog.qml" line="44"/>
+        <source>Import from URL</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../sfos/qml/ImportUrlDialog.qml" line="47"/>
-        <location filename="../desktop/qml/ImportUrlDialog.qml" line="84"/>
+        <location filename="../desktop/qml/ImportUrlDialog.qml" line="75"/>
         <source>Enter URL</source>
         <translation type="unfinished"></translation>
     </message>
@@ -812,18 +828,18 @@
     </message>
     <message>
         <location filename="../sfos/qml/ImportUrlDialog.qml" line="51"/>
-        <location filename="../desktop/qml/ImportUrlDialog.qml" line="92"/>
+        <location filename="../desktop/qml/ImportUrlDialog.qml" line="84"/>
         <source>The URL must be of HTTP or HTTPS type and should point to text content.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../sfos/qml/ImportUrlDialog.qml" line="75"/>
-        <location filename="../desktop/qml/ImportUrlDialog.qml" line="99"/>
+        <location filename="../desktop/qml/ImportUrlDialog.qml" line="90"/>
         <source>When importing an HTML, extract only the readable text</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ImportUrlDialog.qml" line="61"/>
+        <location filename="../desktop/qml/ImportUrlDialog.qml" line="57"/>
         <source>Cancel</source>
         <translation type="unfinished">Prekliči</translation>
     </message>
@@ -871,7 +887,7 @@
     <name>LangsPage</name>
     <message>
         <location filename="../sfos/qml/LangsPage.qml" line="65"/>
-        <location filename="../desktop/qml/LangsPage.qml" line="32"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="33"/>
         <source>Languages</source>
         <translation>Jeziki</translation>
     </message>
@@ -883,36 +899,36 @@
     <message>
         <location filename="../sfos/qml/LangsPage.qml" line="69"/>
         <location filename="../sfos/qml/LangsPage.qml" line="110"/>
-        <location filename="../desktop/qml/LangsPage.qml" line="243"/>
-        <location filename="../desktop/qml/LangsPage.qml" line="270"/>
-        <location filename="../desktop/qml/LangsPage.qml" line="404"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="244"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="271"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="405"/>
         <source>Speech to Text</source>
         <translation>Govor v besedilo</translation>
     </message>
     <message>
         <location filename="../sfos/qml/LangsPage.qml" line="70"/>
         <location filename="../sfos/qml/LangsPage.qml" line="112"/>
-        <location filename="../desktop/qml/LangsPage.qml" line="244"/>
-        <location filename="../desktop/qml/LangsPage.qml" line="282"/>
-        <location filename="../desktop/qml/LangsPage.qml" line="406"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="245"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="283"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="407"/>
         <source>Text to Speech</source>
         <translation>Besedilo v govor</translation>
     </message>
     <message>
         <location filename="../sfos/qml/LangsPage.qml" line="71"/>
         <location filename="../sfos/qml/LangsPage.qml" line="114"/>
-        <location filename="../desktop/qml/LangsPage.qml" line="245"/>
-        <location filename="../desktop/qml/LangsPage.qml" line="294"/>
-        <location filename="../desktop/qml/LangsPage.qml" line="408"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="246"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="295"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="409"/>
         <source>Translator</source>
         <translation>Prevajalec</translation>
     </message>
     <message>
         <location filename="../sfos/qml/LangsPage.qml" line="72"/>
         <location filename="../sfos/qml/LangsPage.qml" line="116"/>
-        <location filename="../desktop/qml/LangsPage.qml" line="246"/>
-        <location filename="../desktop/qml/LangsPage.qml" line="306"/>
-        <location filename="../desktop/qml/LangsPage.qml" line="410"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="247"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="307"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="411"/>
         <source>Other</source>
         <translation>Drugo</translation>
     </message>
@@ -922,12 +938,12 @@
         <translation>Vrsta modela</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="349"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="350"/>
         <source>Close</source>
         <translation>Zapri</translation>
     </message>
     <message numerus="yes">
-        <location filename="../desktop/qml/LangsPage.qml" line="489"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="490"/>
         <source>%n voice(s)</source>
         <translation>
             <numerusform>%n glas</numerusform>
@@ -937,7 +953,7 @@
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../desktop/qml/LangsPage.qml" line="490"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="491"/>
         <source>%n model(s)</source>
         <translation>
             <numerusform>%n model</numerusform>
@@ -947,59 +963,59 @@
         </translation>
     </message>
     <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="563"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="564"/>
         <source>Experimental</source>
         <translation>Poskusno</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="606"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="607"/>
         <source>Show model details</source>
         <translation>Prikaži podrobnosti modela</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="637"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="638"/>
         <source>Enable</source>
         <translation>Omogoči</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="653"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="654"/>
         <source>Disable</source>
         <translation>Onemogoči</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="661"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="662"/>
         <source>Cancel</source>
         <translation>Prekliči</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="645"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="646"/>
         <source>Delete</source>
         <translation>Izbriši</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="325"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="326"/>
         <source>Go back</source>
         <translation>Pojdi nazaj</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="567"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="568"/>
         <source>This model is experimental and may not work well.</source>
-        <translation>To je poskusni model in morda ne bo deloval v skladu s pričakovanji</translation>
+        <translation>To je poskusni model in morda ne bo deloval v skladu s pričakovanji.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="629"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="630"/>
         <source>Download</source>
         <translation>Prenesi</translation>
     </message>
     <message>
         <location filename="../sfos/qml/LangsPage.qml" line="147"/>
-        <location filename="../desktop/qml/LangsPage.qml" line="671"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="672"/>
         <source>There are no languages that match your search criteria.</source>
         <translation>Ni jezikov, ki bi ustrezali vašim iskalnim kriterijem.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/LangsPage.qml" line="148"/>
-        <location filename="../desktop/qml/LangsPage.qml" line="672"/>
+        <location filename="../desktop/qml/LangsPage.qml" line="673"/>
         <source>There are no models that match your search criteria.</source>
         <translation>Ni modelov, ki ustrezajo vašim iskalnim kriterijem.</translation>
     </message>
@@ -1021,160 +1037,198 @@
     <name>MainToolBar</name>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="31"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="192"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="199"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="194"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="201"/>
         <source>Languages and Models</source>
         <translation>Jeziki in modeli</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="38"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="131"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="365"/>
-        <source>Import from a file</source>
-        <translation>Uvoz iz datoteke</translation>
+        <location filename="../desktop/qml/MainToolBar.qml" line="133"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="382"/>
+        <source>Import from file</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="47"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="147"/>
-        <source>Import from a URL</source>
+        <location filename="../desktop/qml/MainToolBar.qml" line="149"/>
+        <source>Import from URL</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="55"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="159"/>
-        <source>Export to a file</source>
-        <translation>Izvozi v datoteko</translation>
+        <location filename="../desktop/qml/MainToolBar.qml" line="161"/>
+        <source>Export to file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/MainToolBar.qml" line="63"/>
+        <source>Share</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="64"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="175"/>
-        <source>Export the translation to a file</source>
-        <translation>Izvozi prevod v datoteko</translation>
+        <source>Share note</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../sfos/qml/MainToolBar.qml" line="75"/>
+        <location filename="../sfos/qml/MainToolBar.qml" line="70"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="177"/>
+        <source>Export translation to file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/MainToolBar.qml" line="79"/>
+        <location filename="../sfos/qml/MainToolBar.qml" line="80"/>
+        <source>Share translation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/MainToolBar.qml" line="87"/>
+        <source>Switch languages</source>
+        <translation type="unfinished">Preklopi med jeziki</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/MainToolBar.qml" line="101"/>
+        <source>Toggle Hanzi/Pinyin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/MainToolBar.qml" line="119"/>
         <source>Cancelling...</source>
         <translation type="unfinished">Preklic...</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/MainToolBar.qml" line="75"/>
+        <location filename="../sfos/qml/MainToolBar.qml" line="119"/>
         <source>Cancel</source>
         <translation type="unfinished">Prekliči</translation>
+    </message>
+    <message>
+        <source>Import from a file</source>
+        <translation type="vanished">Uvoz iz datoteke</translation>
+    </message>
+    <message>
+        <source>Export to a file</source>
+        <translation type="vanished">Izvozi v datoteko</translation>
+    </message>
+    <message>
+        <source>Export the translation to a file</source>
+        <translation type="vanished">Izvozi prevod v datoteko</translation>
     </message>
     <message>
         <source>Mode: %1</source>
         <translation type="vanished">Način: %1</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="339"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="348"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="356"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="365"/>
         <source>Translator</source>
         <translation>Prevajalec</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="322"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="331"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="339"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="348"/>
         <source>Notepad</source>
         <translation>Beležnica</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="26"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="72"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="74"/>
         <source>Settings</source>
         <translation>Nastavitve</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="21"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="83"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="85"/>
         <source>About %1</source>
         <translation>O programu %1</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="91"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="93"/>
         <source>Quit</source>
         <translation>Zapusti</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="111"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="118"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="113"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="120"/>
         <source>File</source>
         <translation>Datoteka</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="48"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="50"/>
         <source>Open Menu</source>
         <translation>Odpri meni</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="53"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="55"/>
         <source>Menu</source>
         <translation>Meni</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="138"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="140"/>
         <source>Import a note from a text file, subtitle file, video or audio file.</source>
         <translation>Uvozite opombo iz besedilne datoteke, datoteke s podnapisi, video ali zvočne datoteke.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="139"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="141"/>
         <source>If the imported file is an audio or video file, the audio is converted to text.</source>
         <translation>Če je uvožena datoteka zvočna ali video datoteka, se zvok pretvori v besedilo.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="167"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="169"/>
         <source>Export the current note to a text file, subtitle file or audio file.</source>
         <translation>Izvozite trenutno opombo v besedilno datoteko, datoteko s podnapisi ali zvočno datoteko.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="183"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="185"/>
         <source>Export the translated note to a text file, subtitle file or audio file.</source>
         <translation>Izvozite prevedeno opombo v besedilno datoteko, datoteko s podnapisi ali zvočno datoteko.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="209"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="211"/>
         <source>Repair text</source>
         <translation>Popravi besedilo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="224"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="226"/>
         <source>Restore punctuation</source>
         <translation>Obnovi ločila</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="234"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="244"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="236"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="246"/>
         <source>Restore diacritical marks (%1)</source>
         <translation>Obnovi diakritične znake (%1)</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="234"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="236"/>
         <source>Arabic</source>
         <translation>arabščina</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="244"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="246"/>
         <source>Hebrew</source>
         <translation>hebrejščina</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="260"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="267"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="277"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="284"/>
         <source>Voice profiles</source>
         <translation>Glasovni profili</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="275"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="282"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="292"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="299"/>
         <source>Rules</source>
         <translation>Pravila</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="367"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="384"/>
         <source>All supported files</source>
         <translation>Vse podprte datoteke</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="368"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="385"/>
         <source>All files</source>
         <translation>Vse datoteke</translation>
     </message>
@@ -1182,218 +1236,218 @@
 <context>
     <name>ModelFilteringWidget</name>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="216"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="219"/>
         <source>Model type</source>
         <translation>Vrsta modela</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="229"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="232"/>
         <source>Speech to Text</source>
         <translation>Govor v besedilo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="230"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="233"/>
         <source>Text to Speech</source>
         <translation>Besedilo v govor</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="231"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="234"/>
         <source>Translator</source>
         <translation>Prevajalec</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="232"/>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="305"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="235"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="311"/>
         <source>Other</source>
         <translation>Drugo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="167"/>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="172"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="170"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="175"/>
         <source>Hide filter options</source>
         <translation>Skrij možnosti filtra</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="161"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="164"/>
         <source>Filter options for models</source>
         <translation>Možnosti filtrov za modele</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="167"/>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="172"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="170"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="175"/>
         <source>Show filter options</source>
         <translation>Prikaži možnosti filtra</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="212"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="215"/>
         <source>Filtering by model type</source>
         <translation>Filtriranje po zvrsti modela</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="237"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="240"/>
         <source>Model types</source>
         <translation>Zvrsti modela</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="248"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="251"/>
         <source>Filter by the model type.</source>
         <translation>Filtrirajte po vrsti modela.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="272"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="275"/>
         <source>Filtering by engine type</source>
         <translation>Filtriranje po vrsti stroja</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="276"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="279"/>
         <source>Engine</source>
         <translation>Stroj</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="310"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="316"/>
         <source>Engine types</source>
         <translation>Zvrsti stroja</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="321"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="327"/>
         <source>Filter by the engine type.</source>
         <translation>Filtriraj po vrsti stroja.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="345"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="351"/>
         <source>Filtering by speed</source>
         <translation>Filtriranje po hitrosti</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="349"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="355"/>
         <source>Processing speed</source>
         <translation>Hitrost obdelave</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="362"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="368"/>
         <source>Fast</source>
         <translation>Hitra</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="363"/>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="424"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="369"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="430"/>
         <source>Medium</source>
         <translation>Srednja</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="364"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="370"/>
         <source>Slow</source>
         <translation>Počasna</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="369"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="375"/>
         <source>Speed levels</source>
         <translation>Ravni hitrosti</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="380"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="386"/>
         <source>Filter by the processing power required by the model.</source>
         <translation>Filtriraj glede na procesorsko moč, ki jo zahteva model.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="381"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="387"/>
         <source>Fast model works well even on older hardware.</source>
         <translation>Hitri model dobro deluje tudi na starejši strojni opremi.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="382"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="388"/>
         <source>Slow model needs new CPU and sometimes works only when GPU acceleration is enabled.</source>
         <translation>Počasen model potrebuje nov CPE in včasih deluje le, če je omogočeno pospeševanje GPE.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="406"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="412"/>
         <source>Filtering by quality</source>
         <translation>Filtriranje po kakovosti</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="410"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="416"/>
         <source>Quality</source>
         <translation>Kakovost</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="423"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="429"/>
         <source>High</source>
         <translation>Visoka</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="425"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="431"/>
         <source>Low</source>
         <translation>Nizka</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="430"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="436"/>
         <source>Quality levels</source>
         <translation>Ravni kakovosti</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="441"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="447"/>
         <source>Filter by the quality of the output produced by the model.</source>
         <translation>Filtriraj po kakovosti izpisa, ki ga ustvari model.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="442"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="448"/>
         <source>In case of STT, it is the accuracy of speech recognition.</source>
         <translation>V primeru STT je to natančnost prepoznavanja govora.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="443"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="449"/>
         <source>In case of TTS, it is the naturalness of synthesized voice.</source>
         <translation>V primeru TTS je to naravnost sintetiziranega glasu.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="467"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="473"/>
         <source>Filtering by additional capabilities</source>
         <translation>Filtriranje po dodatnih zmožnostih</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="471"/>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="493"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="477"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="499"/>
         <source>Additional capabilities</source>
         <translation>Dodatne zmožnosti</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="484"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="490"/>
         <source>Intermediate Results</source>
         <translation>Vmesni rezultati</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="485"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="491"/>
         <source>Punctuation</source>
         <translation>Ločila</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="486"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="492"/>
         <source>Voice Cloning</source>
         <translation>Kloniranje glasu</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="487"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="493"/>
         <source>Voice Text Description</source>
         <translation>Opis govora v besedilo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="504"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="510"/>
         <source>Filter by additional capabilities offered by model.</source>
         <translation>Filtriraj po dodatnih zmogljivostih, ki jih ponuja model.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="505"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="511"/>
         <source>Select to show only models with selected capabilities.</source>
         <translation>Izberite za prikaz samo modelov z izbranimi zmogljivostmi.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="114"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="117"/>
         <source>Type to search</source>
         <translation>Vnesite za iskanje</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="130"/>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="136"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="133"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="139"/>
         <source>Clear text</source>
         <translation>Počisti besedilo</translation>
     </message>
@@ -1447,103 +1501,103 @@
         <translation>Stroj</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="159"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="167"/>
         <source>Supported hardware acceleration</source>
         <translation>Podprto strojno pospeševanje</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="190"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="197"/>
         <source>Processing speed</source>
         <translation>Hitrost obdelave</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="200"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="207"/>
         <source>Fast</source>
         <translation>Hitra</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="202"/>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="226"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="209"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="233"/>
         <source>Medium</source>
         <translation>Srednja</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="204"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="211"/>
         <source>Slow</source>
         <translation>Počasna</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="214"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="221"/>
         <source>Quality</source>
         <translation>Kakovost</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="224"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="231"/>
         <source>High</source>
         <translation>Visoka</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="228"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="235"/>
         <source>Low</source>
         <translation>Nizka</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="238"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="245"/>
         <source>Additional capabilities</source>
         <translation>Dodatne zmožnosti</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="249"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="256"/>
         <source>Intermediate Results</source>
         <translation>Vmesni rezultati</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="251"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="258"/>
         <source>Punctuation</source>
         <translation>Ločila</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="253"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="260"/>
         <source>Voice Cloning</source>
         <translation>Kloniranje glasu</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="255"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="262"/>
         <source>Voice Text Description</source>
         <translation>Opis govora v besedilo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="269"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="276"/>
         <source>Model card</source>
         <translation>Kartica modela</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="295"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="302"/>
         <source>License</source>
         <translation>Licenca</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="313"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="320"/>
         <source>Show license</source>
         <translation>Prikaži licenco</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="282"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="289"/>
         <source>Total download size</source>
         <translation>Skupna velikost prenosa</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="322"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="329"/>
         <source>This model is experimental and may not work well.</source>
-        <translation>To je poskusni model in morda ne bo deloval v skladu s pričakovanji</translation>
+        <translation>To je poskusni model in morda ne bo deloval v skladu s pričakovanji.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="332"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="339"/>
         <source>The model does not have any files to download.</source>
         <translation>Model nima datotek za prenos.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="340"/>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="347"/>
         <source>Files to download</source>
         <translation>Datoteke za prenos</translation>
     </message>
@@ -1607,132 +1661,132 @@
 <context>
     <name>Notepad</name>
     <message>
-        <location filename="../sfos/qml/Notepad.qml" line="71"/>
-        <location filename="../desktop/qml/Notepad.qml" line="81"/>
+        <location filename="../sfos/qml/Notepad.qml" line="78"/>
+        <location filename="../desktop/qml/Notepad.qml" line="84"/>
         <source>Type here or press %1 to make a note...</source>
         <translation>Vnesite tukaj ali pritisnite %1, da ustvarite opombo...</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Notepad.qml" line="72"/>
-        <location filename="../sfos/qml/Notepad.qml" line="146"/>
-        <location filename="../desktop/qml/Notepad.qml" line="82"/>
-        <location filename="../desktop/qml/Notepad.qml" line="154"/>
-        <location filename="../desktop/qml/Notepad.qml" line="175"/>
+        <location filename="../sfos/qml/Notepad.qml" line="79"/>
+        <location filename="../sfos/qml/Notepad.qml" line="154"/>
+        <location filename="../desktop/qml/Notepad.qml" line="85"/>
+        <location filename="../desktop/qml/Notepad.qml" line="161"/>
+        <location filename="../desktop/qml/Notepad.qml" line="182"/>
         <source>Listen</source>
         <translation>Poslušaj</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Notepad.qml" line="111"/>
-        <location filename="../desktop/qml/Notepad.qml" line="104"/>
+        <location filename="../sfos/qml/Notepad.qml" line="121"/>
+        <location filename="../desktop/qml/Notepad.qml" line="107"/>
         <source>Inline timestamps</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Notepad.qml" line="119"/>
-        <location filename="../desktop/qml/Notepad.qml" line="20"/>
+        <location filename="../sfos/qml/Notepad.qml" line="127"/>
+        <location filename="../desktop/qml/Notepad.qml" line="21"/>
         <source>Neither Speech to Text nor Text to Speech model has been set up yet.</source>
         <translation>Niti model Govor v besedilo niti Besedilo v govor še nista nastavljena.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Notepad.qml" line="120"/>
-        <location filename="../desktop/qml/Notepad.qml" line="21"/>
+        <location filename="../sfos/qml/Notepad.qml" line="128"/>
+        <location filename="../desktop/qml/Notepad.qml" line="22"/>
         <source>Go to the %1 to download models for the languages you intend to use.</source>
         <translation>Pojdite na %1, da prenesete modele za jezike, ki jih nameravate uporabljati.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Notepad.qml" line="121"/>
-        <location filename="../desktop/qml/Notepad.qml" line="22"/>
+        <location filename="../sfos/qml/Notepad.qml" line="129"/>
+        <location filename="../desktop/qml/Notepad.qml" line="23"/>
         <source>Languages and Models</source>
         <translation>Jeziki in modeli</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Notepad.qml" line="135"/>
-        <location filename="../desktop/qml/Notepad.qml" line="140"/>
+        <location filename="../sfos/qml/Notepad.qml" line="143"/>
+        <location filename="../desktop/qml/Notepad.qml" line="147"/>
         <source>No Speech to Text model</source>
-        <translation>Brez modela Govor v besedilo</translation>
+        <translation>Brez modela govora v besedilo</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Notepad.qml" line="139"/>
+        <location filename="../sfos/qml/Notepad.qml" line="147"/>
         <source>Speech to Text</source>
         <translation>Govor v besedilo</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Notepad.qml" line="169"/>
-        <location filename="../desktop/qml/Notepad.qml" line="189"/>
+        <location filename="../sfos/qml/Notepad.qml" line="177"/>
+        <location filename="../desktop/qml/Notepad.qml" line="197"/>
         <source>No Text to Speech model</source>
-        <translation>Brez modela Besedilo v govor</translation>
+        <translation>Brez modela besedila v govor</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Notepad.qml" line="173"/>
+        <location filename="../sfos/qml/Notepad.qml" line="181"/>
         <source>Text to Speech</source>
         <translation>Besedilo v govor</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Notepad.qml" line="183"/>
-        <location filename="../desktop/qml/Notepad.qml" line="254"/>
-        <location filename="../desktop/qml/Notepad.qml" line="262"/>
+        <location filename="../sfos/qml/Notepad.qml" line="191"/>
+        <location filename="../desktop/qml/Notepad.qml" line="261"/>
+        <location filename="../desktop/qml/Notepad.qml" line="269"/>
         <source>Read</source>
         <translation>Preberi</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Notepad.qml" line="107"/>
-        <location filename="../desktop/qml/Notepad.qml" line="102"/>
+        <location filename="../sfos/qml/Notepad.qml" line="117"/>
+        <location filename="../desktop/qml/Notepad.qml" line="105"/>
         <source>Plain text</source>
         <translation>Navadno besedilo</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Notepad.qml" line="109"/>
-        <location filename="../desktop/qml/Notepad.qml" line="103"/>
+        <location filename="../sfos/qml/Notepad.qml" line="119"/>
+        <location filename="../desktop/qml/Notepad.qml" line="106"/>
         <source>SRT Subtitles</source>
         <translation>Podnapisi SRT</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="72"/>
+        <location filename="../desktop/qml/Notepad.qml" line="73"/>
         <source>Notepad</source>
         <translation>Beležnica</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="139"/>
+        <location filename="../desktop/qml/Notepad.qml" line="146"/>
         <source>Speech to Text model</source>
         <translation>Model govora v besedilo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="141"/>
+        <location filename="../desktop/qml/Notepad.qml" line="148"/>
         <source>Translate to English</source>
         <translation>Prevedi v angleščino</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="185"/>
+        <location filename="../desktop/qml/Notepad.qml" line="193"/>
         <source>This model requires a voice profile.</source>
         <translation>Ta model zahteva glasovni profil.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="186"/>
+        <location filename="../desktop/qml/Notepad.qml" line="194"/>
         <source>Voice profiles</source>
         <translation>Glasovni profili</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="187"/>
+        <location filename="../desktop/qml/Notepad.qml" line="195"/>
         <source>Voice profile</source>
         <translation>Glasovni profil</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="190"/>
+        <location filename="../desktop/qml/Notepad.qml" line="198"/>
         <source>No voice profile</source>
         <translation>Ni glasovnega profila</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="186"/>
+        <location filename="../desktop/qml/Notepad.qml" line="194"/>
         <source>Text to Speech model</source>
         <translation>Model besedila v govor</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="186"/>
+        <location filename="../desktop/qml/Notepad.qml" line="194"/>
         <source>Create one in %1.</source>
         <translation>Ustvarite ga v %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="188"/>
+        <location filename="../desktop/qml/Notepad.qml" line="196"/>
         <source>Speech speed</source>
         <translation>Hitrost govora</translation>
     </message>
@@ -1753,291 +1807,289 @@
 <context>
     <name>PackItem</name>
     <message>
-        <location filename="../sfos/qml/PackItem.qml" line="39"/>
         <source>Set as default for this language</source>
-        <translation>Nastavi kot privzeto za ta jezik</translation>
+        <translation type="vanished">Nastavi kot privzeto za ta jezik</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/PackItem.qml" line="49"/>
         <source>Enable</source>
-        <translation>Omogoči</translation>
+        <translation type="vanished">Omogoči</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/PackItem.qml" line="49"/>
         <source>Download</source>
-        <translation>Prenesi</translation>
+        <translation type="vanished">Prenesi</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/PackItem.qml" line="55"/>
         <source>Disable</source>
-        <translation>Onemogoči</translation>
+        <translation type="vanished">Onemogoči</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/PackItem.qml" line="55"/>
         <source>Delete</source>
-        <translation>Izbriši</translation>
+        <translation type="vanished">Izbriši</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/PackItem.qml" line="61"/>
         <source>Cancel</source>
-        <translation>Prekliči</translation>
+        <translation type="vanished">Prekliči</translation>
     </message>
 </context>
 <context>
     <name>RuleEditPage</name>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="33"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="35"/>
         <source>Edit rule</source>
         <translation>Pravilo urejanja</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="42"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="44"/>
         <source>Replace: %1</source>
         <translation>Zamenjaj: %1</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="109"/>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="299"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="180"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="392"/>
         <source>Pattern</source>
         <translation>Vzorec</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="114"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="185"/>
         <source>A pattern is used to find a match in the text and replace it with another text.</source>
         <translation>Vzorec se uporablja za iskanje vzorca v besedilu in zamenjavo za drugo besedilo.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="116"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="187"/>
         <source>To define a more advanced pattern, you can use a regular expression.</source>
         <translation>Za določanje bolj naprednega vzorca lahko uporabite regularni izraz.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="123"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="194"/>
         <source>When defining a regular expression pattern, you can use tags for the following character classes:</source>
         <translation>Kadar določate vzorec regularnega izraza, lahko uporabite značke za naslednje razrede znakov:</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="153"/>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="313"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="224"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="406"/>
         <source>Replacement text</source>
         <translation>Besedilo zamenjave</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="223"/>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="225"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="314"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="316"/>
         <source>Type here to see how the rule changes the text.</source>
         <translation>Vtipkajte sem, da vidite, kako je pravilo zamenjalo besedilo.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="233"/>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="235"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="324"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="326"/>
         <source>Text after applying the rule.</source>
         <translation>Besedilo po uporabi pravila.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="233"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="324"/>
         <source>Red color means that pattern doesn&apos;t match the text.</source>
         <translation>Rdeča barva označuje, da vzorec ne ustreza besedilu.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="272"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="365"/>
         <source>Pattern type</source>
         <translation>Zvrst vzorca</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="274"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="367"/>
         <source>Type of a pattern.</source>
         <translation>Zvrst vzorca.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="287"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="380"/>
         <source>Replace</source>
         <translation>Zamenjaj</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="33"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="35"/>
         <source>Create a new rule</source>
         <translation>Ustvari novo pravilo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="125"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="196"/>
         <source>Matches any character (including newline).</source>
         <translation>Ustreza kakršnemkoli znaku
 (vključno novi vrstici).</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="126"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="197"/>
         <source>Matches a newline.</source>
         <translation>Ustreza novi vrstici.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="127"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="198"/>
         <source>Matches a non-digit.</source>
         <translation>Ustreza ne-števki.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="128"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="199"/>
         <source>Matches a whitespace character.</source>
         <translation>Ustreza znaku presledka.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="129"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="200"/>
         <source>Matches a non-whitespace character.</source>
         <translation>Ustreza znaku ne-presledka.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="130"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="201"/>
         <source>Matches a word character.</source>
         <translation>Ustreza znaku besede.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="131"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="202"/>
         <source>Matches a non-word character.</source>
         <translation>Ustreza znaku ne-besede.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="141"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="212"/>
         <source>Matches %1, %2 and %3.</source>
         <translation>Ustreza %1, %2 in %3.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="142"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="213"/>
         <source>Matches any text put in square brackets.</source>
-        <translation>Ustreza kateremkoli besedilu postavljenim v oglate oklepaje.</translation>
+        <translation>Ustreza kateremkoli besedilu, postavljenim v oglate oklepaje.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="143"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="214"/>
         <source>Captures any word ending in a period.</source>
-        <translation>Zajame katero koli besedo, ki se konča s piko.</translation>
+        <translation>Zajame katero kolibesedo, ki se konča s piko.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="158"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="229"/>
         <source>A replacement text is inserted instead of the text matched by the pattern.</source>
         <translation>Besedilo zamenjave je vstavljeno namesto ujemajočega besedila z vzorcem.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="115"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="186"/>
         <source>A simple pattern is just plain text.</source>
         <translation>Enostavni vzorec je kar enostavno besedilo.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="139"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="210"/>
         <source>Here are some examples of regular expression patterns:</source>
         <translation>Tu je nekaj primerov vzorcev regularnih izrazov:</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="159"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="230"/>
         <source>Simple replacement text is just plain text.</source>
         <translation>Preprosto besedilo zamenjave je kar preprosto besedilo.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="160"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="231"/>
         <source>To define more advanced replacement, you can use a regular expression pattern that contains capturing groups.</source>
         <translation>Za določanje naprednejših zamenjav lahko uporabljate regularne izraze, ki vsebujejo zajemajoče grupe.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="167"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="238"/>
         <source>To pass the captured text from the pattern as a replacement, use the following tags:</source>
         <translation>Za prenos zajetega besedila iz vzorca kot nadomestila, uporabite naslednje oznake:</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="169"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="240"/>
         <source>Resolves to the text captured in the first capture group.</source>
         <translation>Se razreši v besedilo zajeto v prvi grupi zajetja.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="170"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="241"/>
         <source>Resolves to the text captured in the second capture group.</source>
         <translation>Se razreši v besedilo zajeto v drugi grupi zajetja.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="171"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="242"/>
         <source>Makes all characters in the first capture group be capitalized.</source>
         <translation>Postavi vse znake v prvi grupi zajetja v velike črke.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="172"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="243"/>
         <source>Causes all characters in the first capture group to be lowercase.</source>
         <translation>Povzroči, da so vsi znake v prvi grupi zajetja v malih črkah.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="196"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="269"/>
+        <source>Switch to the JSON representation of the rule.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="278"/>
         <source>Save</source>
         <translation>Shrani</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="206"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="288"/>
         <source>Cancel</source>
         <translation>Prekliči</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="253"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="345"/>
         <source>Case sensitive</source>
-        <translation>Občutljivo na male/velike črke.</translation>
+        <translation>Občutljivo na male/velike črke</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="275"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="368"/>
         <source>You can simply replace the found text or replace the text with a regular expression.</source>
         <translation>Lahko enostavno zamenjate najdeno besedilo ali zamenjate besedilo z regularnim izrazom.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="288"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="381"/>
         <source>Replace (Regular expression)</source>
-        <translation>Zamenjaj (Regularni
-izraz)</translation>
+        <translation>Zamenjaj (Regularni izraz)</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="324"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="417"/>
         <source>Name</source>
         <translation>Ime</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="325"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="418"/>
         <source>Optional name of the rule. If the name is not specified, the default name will be used.</source>
         <translation>Neobvezno ime pravila. Če ime ni določeno, bo uporabljeno privzeto ime.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="335"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="428"/>
         <source>Languages</source>
         <translation>Jeziki</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="341"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="434"/>
         <source>All languages</source>
         <translation>Vsi jeziki</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="350"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="443"/>
         <source>List of language codes</source>
         <translation>Seznam kod jezikov</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="353"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="446"/>
         <source>A comma separated list of language codes for which the rule should be enabled.</source>
-        <translation>Seznam kod jezikov ločen z vejicami za katere naj bi bilo pravilo omogočeno.</translation>
+        <translation>Seznam kod jezikov ločen z vejicami, za katere naj bo pravilo omogočeno.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="354"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="447"/>
         <source>Example: %1 means that the rule applies only to Czech, Slovak and Polish languages.</source>
         <translation>Primer: %1 pomeni, da se pravilo uveljavlja samo za češki, slovaški in poljski jezik.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="362"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="456"/>
         <source>Types of usage</source>
         <translation>Zvrsti uporabe</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="368"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="462"/>
         <source>Speech to Text</source>
         <translation>Govor v besedilo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="378"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="472"/>
         <source>Text to Speech</source>
         <translation>Besedilo v govor</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="388"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="482"/>
         <source>Read the text</source>
         <translation>Beri besedilo</translation>
     </message>
@@ -2045,225 +2097,318 @@ izraz)</translation>
 <context>
     <name>RuleMgmtPage</name>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="25"/>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="53"/>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="61"/>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="62"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="33"/>
+        <source>Select rules to export</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="34"/>
+        <source>Select rules to delete</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="36"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="131"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="139"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="140"/>
         <source>Rules</source>
         <translation>Pravila</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="34"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="46"/>
         <source>Replace: %1</source>
         <translation>Zamenjaj: %1</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="61"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="139"/>
         <source>%1 allows you to create text transformations that can be applied after Speech to Text or before Text to Speech.</source>
         <translation>%1 dovoljuje ustvarjanje transformacij besedil, ki so lahko uveljavljene po govori v besedilo ali pred besedilom v govor.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="62"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="140"/>
         <source>With %1, you can easily and flexibly correct errors in decoded text or correct mispronounced words.</source>
         <translation>Z %1 lahko enostavno in prilagodljivo popravljate napake v dekodiranem besedilu ali popravljate nepravilno izgovorjene besede.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="69"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="147"/>
         <source>Rules are applied to text sequentially, starting from the rule at the top to the bottom.</source>
         <translation>Pravila so uveljavljena zaporedno na besedilo z začetnim pravilom na vrhu in proti dnu.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="70"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="148"/>
         <source>Text transformation is performed automatically in the background when text is received from the Speech to Text engine (%1) or before text is sent to the Text to Speech engine (%2).</source>
         <translation>Transformacija besedila se izvaja samodejno v ozadju, ko je besedilo sprejeto iz stroja za govor v besedilo (%1) ali pred pošiljanjem besedila v stroj za besedilo v govor (%2).</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="71"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="149"/>
         <source>Listening</source>
         <translation>Poslušanje</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="71"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="149"/>
         <source>Reading</source>
         <translation>Branje</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="78"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="156"/>
         <source>Here are examples of typical use of the rules:</source>
         <translation>Tu so primeri tipične uporabe pravil:</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="80"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="158"/>
         <source>Converting a word (e.g., &quot;period&quot;, &quot;comma&quot;) into a punctuation mark in Speech to Text</source>
         <translation>Pretvorba besede (npr. &quot;pika&quot;, &quot;vejica&quot;) v ločilo v govoru v besedilo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="81"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="159"/>
         <source>Inserting a new line into a note while dictating</source>
         <translation>Vstavljanje nove vrstice v zabeležko med narekovanjem</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="82"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="160"/>
         <source>Changing the spelling of foreign language names (e.g., first or last names) to make the pronunciation correct</source>
         <translation>Sprememba črkovanja imen v tujih jezikih (npr. imen ali priimkov), da je izgovorjava pravilna</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="83"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="161"/>
         <source>Removing special characters from text that cause mispronunciation by Text to Speech engine</source>
         <translation>Odstranjevanje posebnih znakov iz besedila, ki povzročajo nepravilno izgovorjavo v stroju za besedilo v govor</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="98"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="182"/>
         <source>Create a new rule</source>
         <translation>Ustvari novo pravilo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="107"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="192"/>
+        <source>Export</source>
+        <translation type="unfinished">Izvozi</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="198"/>
+        <source>Select rules and export to file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="207"/>
+        <source>Export %n selected rule(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="216"/>
+        <source>Import</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="222"/>
+        <source>Import rules from file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="230"/>
+        <source>Delete multiple</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="236"/>
+        <source>Select and delete multiple rules at once</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message numerus="yes">
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="245"/>
+        <source>Delete %n selected rule(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="254"/>
+        <source>Cancel</source>
+        <translation type="unfinished">Prekliči</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="264"/>
         <source>Help</source>
         <translation>Pomoč</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="127"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="285"/>
         <source>Close</source>
         <translation>Zapri</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="175"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="348"/>
         <source>Move up</source>
         <translation>Premakni navzgor</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="188"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="361"/>
         <source>Move down</source>
         <translation>Premakni navzdol</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="218"/>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="221"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="392"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="395"/>
         <source>Speech to Text</source>
         <translation>Govor v besedilo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="234"/>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="237"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="409"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="412"/>
         <source>Text to Speech</source>
         <translation>Besedilo v govor</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="243"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="419"/>
         <source>Edit</source>
         <translation>Uredi</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="257"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="434"/>
         <source>Clone</source>
         <translation>Kloniraj</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="273"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="451"/>
         <source>Delete</source>
         <translation>Izbriši</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="287"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="465"/>
         <source>You haven&apos;t created any rules yet.</source>
         <translation>Niste še ustvarili nobenega pravila.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/RuleMgmtPage.qml" line="288"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="466"/>
         <source>Use %1 to make a new one.</source>
         <translation>Uporabi %1, da ustvarite novo.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="495"/>
+        <source>Save File</source>
+        <translation type="unfinished">Shrani datoteko</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="497"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="511"/>
+        <source>All supported files</source>
+        <translation type="unfinished">Vse podprte datoteke</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="498"/>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="512"/>
+        <source>All files</source>
+        <translation type="unfinished">Vse datoteke</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleMgmtPage.qml" line="509"/>
+        <source>Open file</source>
+        <translation type="unfinished">Odpri datoteko</translation>
     </message>
 </context>
 <context>
     <name>ScrollTextArea</name>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="141"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="148"/>
         <source>Read selection</source>
         <translation>Preberi izbor</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="141"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="148"/>
         <source>Read All</source>
         <translation>Preberi vse</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="155"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="162"/>
         <source>Read from cursor position</source>
         <translation>Beri od položaja kazalca</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="168"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="175"/>
         <source>Read to cursor position</source>
         <translation>Beri do položaja kazalca</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="186"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="193"/>
         <source>Translate selection</source>
         <translation>Prevedi izbor</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="186"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="193"/>
         <source>Translate All</source>
         <translation>Prevedi vse</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="202"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="209"/>
         <source>Translate from cursor position</source>
         <translation>Prevedi s položaja kazalca</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="217"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="224"/>
         <source>Translate to cursor position</source>
         <translation>Prevedi do položaja kazalca</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="109"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="116"/>
         <source>Insert control tag</source>
         <translation>Vstavi kontrolno oznako</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="251"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="258"/>
         <source>Text format</source>
         <translation>Oblika besedila</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="251"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="258"/>
         <source>The text format may be incorrect!</source>
         <translation>Oblika besedila morda ni pravilna!</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="265"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="272"/>
         <source>Text formats</source>
         <translation>Formati besedila</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="277"/>
         <location filename="../desktop/qml/ScrollTextArea.qml" line="284"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="291"/>
+        <source>Toggle Hanzi/Pinyin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="299"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="306"/>
         <source>Copy</source>
         <translation>Kopiraj</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="292"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="299"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="314"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="321"/>
         <source>Paste</source>
         <translation>Prilepi</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="307"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="314"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="329"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="336"/>
         <source>Clear</source>
         <translation>Počisti</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="322"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="334"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="344"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="356"/>
         <source>Undo</source>
         <translation>Razveljavi</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="342"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="349"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="364"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="371"/>
         <source>Redo</source>
         <translation>Uveljavi</translation>
     </message>
@@ -2375,173 +2520,444 @@ izraz)</translation>
         <translation type="vanished">Ko je ta možnost omogočena, so v uporabniškem vmesniku vidne možnosti povezane s podnapisi.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="143"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="241"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="43"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="140"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="161"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="261"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="47"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="122"/>
         <source>Listening mode</source>
         <translation>Način poslušanja</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="150"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="163"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="44"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="57"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="168"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="181"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="48"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="61"/>
         <source>One sentence</source>
         <translation>En stavek</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="151"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="165"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="46"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="58"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="169"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="183"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="50"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="62"/>
         <source>Press and hold</source>
         <translation>Pritisnite in zadržite</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="152"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="167"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="242"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="48"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="59"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="141"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="170"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="185"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="262"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="52"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="63"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="123"/>
         <source>Always on</source>
         <translation>Vedno vklopljeno</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="203"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="221"/>
         <source>Translate to English</source>
         <translation>Prevedi v angleščino</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="204"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="222"/>
         <source>Speech will be automatically translated into English.</source>
         <translation>Govor bo samodejno preveden v angleščino.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="197"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="205"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="229"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="215"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="223"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="249"/>
         <source>The option works only with %1 models.</source>
         <translation>Možnost deluje samo z modeli %1.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="476"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="506"/>
         <source>This works only for Arabic language.</source>
-        <translation>To deluje samo za arabski jezik.</translation>
+        <translation>Deluje le za arabski jezik.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="139"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="157"/>
         <location filename="../desktop/qml/SettingsPage.qml" line="77"/>
-        <location filename="../desktop/qml/SettingsPage.qml" line="108"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="109"/>
         <source>Speech to Text</source>
         <translation>Govor v besedilo</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="119"/>
+        <source>Subtitles and inline timestamps support</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="120"/>
+        <source>Enable support for subtitles and inline timestamps.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="121"/>
+        <source>When this option is enabled, options related to subtitles and inline timestamps are visible in the user interface.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="128"/>
+        <source>Keep content below camera cutout</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="139"/>
+        <source>Don&apos;t add extra padding</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="140"/>
+        <source>Add extra padding</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="151"/>
+        <source>Controls whether extra padding is added to keep content below the camera cutout (the notch at the top of the screen).</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="181"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="48"/>
+        <source>Clicking on the %1 button starts listening, which ends when the first sentence is recognized.</source>
+        <translation>S klikom na gumb %1 se začne poslušanje, ki se konča, ko je prepoznan prvi stavek.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="182"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="184"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="186"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="702"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="720"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="99"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="37"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="65"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="49"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="51"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="53"/>
+        <location filename="../desktop/qml/Translator.qml" line="574"/>
+        <source>Listen</source>
+        <translation>Poslušaj</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="183"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="50"/>
+        <source>Pressing and holding the %1 button enables listening. When you stop holding, listening will turn off.</source>
+        <translation>Če pritisnete in držite gumb %1, omogočite poslušanje. Ko nehate držati, se poslušanje izklopi.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="185"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="52"/>
+        <source>After clicking on the %1 button, listening is always turn on.</source>
+        <translation>Po kliku na gumb %1 je poslušanje vedno vklopljeno.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="237"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="103"/>
+        <source>To read translated text, enable the %1 option in Translator settings.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="237"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="238"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="697"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="705"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="35"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="40"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="103"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="104"/>
+        <location filename="../desktop/qml/Translator.qml" line="565"/>
+        <source>Echo translation</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="238"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="705"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="40"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="104"/>
+        <source>When both options are on, %1 takes precedence.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="244"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="109"/>
+        <source>Use note as context</source>
+        <translation>Uporabi zaznamek kot kontekst</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="248"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="110"/>
+        <source>Use an existing note as the initial context in decoding.</source>
+        <translation>Uporabi obstoječ zaznamek kot začetni kontekst v dekodiranju.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="259"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="120"/>
+        <source>Temporarily pause listening for the duration of audio processing.</source>
+        <translation>Začasni premor poslušanja za trajanje obdelave glasu.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="290"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="142"/>
+        <source>Use Pinyin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="294"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="143"/>
+        <source>When transcribing Chinese, use Pinyin instead of Chinese characters.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="447"/>
+        <source>Inline timestamp</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="454"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="225"/>
+        <source>Timestamp interval</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="557"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="62"/>
+        <source>Normalized volume</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="574"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="64"/>
+        <source>Adjusts final playback volume after normalization.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="575"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="65"/>
+        <source>Set below 100% to reduce loudness.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="591"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="77"/>
+        <source>Insert custom pause between sentences</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="595"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="78"/>
+        <source>Override default TTS engine sentence pauses with a custom silence duration.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="596"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="79"/>
+        <source>This option has no effect when %1 is disabled.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="609"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="86"/>
+        <source>Sentence pause duration</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="671"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="79"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="119"/>
+        <source>Translator</source>
+        <translation type="unfinished">Prevajalec</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="677"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="23"/>
+        <source>Translate as you type</source>
+        <translation type="unfinished">Prevajaj med tipkanjem</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="686"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="28"/>
+        <source>Clean up the text</source>
+        <translation type="unfinished">Očisti besedilo</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="690"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="29"/>
+        <source>Remove duplicate whitespaces and extra line breaks in the text before translation.</source>
+        <translation type="unfinished">Pred prevajanjem odstrani podvojene presledke in odvečne prelome vrstic v besedilu.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="691"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="30"/>
+        <source>If the input text is incorrectly formatted, this option may improve the translation quality.</source>
+        <translation type="unfinished">Če je vneseno besedilo nepravilno oblikovano, lahko ta možnost izboljša kakovost prevoda.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="701"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="36"/>
+        <location filename="../desktop/qml/Translator.qml" line="573"/>
+        <source>When text is inserted using Speech to Text (%1 button), it is translated to the chosen language and immediately read aloud using the selected Text to Speech model.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="703"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="38"/>
+        <source>This option works in Translator only. To echo text before translation, enable the %1 option in Speech to Text settings.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="709"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="52"/>
+        <source>Voice options in translator mode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="719"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="720"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="64"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="65"/>
+        <source>Show %1 option</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="719"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="107"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="64"/>
+        <source>Read</source>
+        <translation type="unfinished">Preberi</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="721"/>
+        <source>Show both options</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="734"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="53"/>
+        <source>Choose which voice options appear in translator mode.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="740"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="45"/>
+        <source>Translate to Pinyin</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="744"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="46"/>
+        <source>When translating into Chinese, use Pinyin instead of Chinese characters.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="750"/>
+        <source>Other</source>
+        <translation>Drugo</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="756"/>
         <location filename="../desktop/qml/SettingsGeneralPage.qml" line="127"/>
         <source>When importing an HTML, extract only the readable text</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="128"/>
-        <source>Subtitles and inline timestamps support</source>
+        <location filename="../sfos/qml/SettingsPage.qml" line="776"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="170"/>
+        <source>Clear cache</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="129"/>
-        <source>Enable support for subtitles and inline timestamps.</source>
+        <location filename="../sfos/qml/SettingsPage.qml" line="783"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="86"/>
+        <source>Unload model after inactivity</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="130"/>
-        <source>When this option is enabled, options related to subtitles and inline timestamps are visible in the user interface.</source>
+        <location filename="../sfos/qml/SettingsPage.qml" line="784"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="87"/>
+        <source>Automatically unload the model from memory after a period of inactivity.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="163"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="44"/>
-        <source>Clicking on the %1 button starts listening, which ends when the first sentence is recognized.</source>
-        <translation>S klikom na gumb %1 se začne poslušanje, ki se konča, ko je prepoznan prvi stavek.</translation>
+        <location filename="../sfos/qml/SettingsPage.qml" line="785"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="88"/>
+        <source>This frees up memory, but the model will need to reload the next time it&apos;s used.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="164"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="166"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="168"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="45"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="47"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="49"/>
-        <source>Listen</source>
-        <translation>Poslušaj</translation>
+        <location filename="../sfos/qml/SettingsPage.qml" line="793"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="103"/>
+        <source>Unload all models</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="165"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="46"/>
-        <source>Pressing and holding the %1 button enables listening. When you stop holding, listening will turn off.</source>
-        <translation>Če pritisnete in držite gumb %1, omogočite poslušanje. Ko nehate držati, se poslušanje izklopi.</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="167"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="48"/>
-        <source>After clicking on the %1 button, listening is always turn on.</source>
-        <translation>Po kliku na gumb %1 je poslušanje vedno vklopljeno.</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="224"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="117"/>
-        <source>Use note as context</source>
-        <translation>Uporabi zaznamek kot kontekst</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="228"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="124"/>
-        <source>Use an existing note as the initial context in decoding.</source>
-        <translation>Uporabi obstoječ zaznamek kot začetni kontekst v dekodiranju.</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="239"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="138"/>
-        <source>Temporarily pause listening for the duration of audio processing.</source>
-        <translation>Začasni premor poslušanja za trajanje obdelave glasu.</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="581"/>
-        <source>Other</source>
-        <translation>Drugo</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="597"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="171"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="798"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="180"/>
         <source>Location of language files</source>
-        <translation>Lokacije jezikovnih datotek</translation>
+        <translation>Lokacija jezikovnih datotek</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="599"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="172"/>
-        <source>Directory where language files are downloaded to and stored.</source>
-        <translation>Imenik, kamor so prenesene jezikovne datoteke in shranjene.</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="603"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="800"/>
         <location filename="../desktop/qml/SettingsGeneralPage.qml" line="181"/>
+        <source>Directory where language files are downloaded to and stored.</source>
+        <translation>Mapa, kamor so prenesene in shranjene jezikovne datoteke.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="804"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="190"/>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="33"/>
         <source>Change</source>
         <translation>Spremeni</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="612"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="813"/>
         <source>Set default</source>
         <translation>Nastavi privzeto</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="447"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="823"/>
+        <source>Reset tips and hints</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="825"/>
+        <source>Resetting tips and hints</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="832"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="197"/>
+        <source>Log to file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="833"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="198"/>
+        <source>Writes diagnostic logs to a file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="834"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="199"/>
+        <source>Helps with troubleshooting.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="835"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="200"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="206"/>
+        <source>Logs are saved to: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="477"/>
         <location filename="../desktop/qml/SettingsPage.qml" line="78"/>
-        <location filename="../desktop/qml/SettingsPage.qml" line="113"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="114"/>
         <source>Text to Speech</source>
         <translation>Besedilo v govor</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="459"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="489"/>
         <source>Speech speed</source>
         <translation>Hitrost govora</translation>
     </message>
@@ -2551,310 +2967,292 @@ izraz)</translation>
         <translation>Ponovno zaženi vloge za uveljavitev sprememb.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsPage.qml" line="80"/>
-        <location filename="../desktop/qml/SettingsPage.qml" line="123"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="81"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="129"/>
         <source>Advanced</source>
         <translation>Napredno</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="35"/>
         <location filename="../desktop/qml/SettingsPage.qml" line="76"/>
-        <location filename="../desktop/qml/SettingsPage.qml" line="103"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="104"/>
         <source>User Interface</source>
         <translation>Uporabniški vmesnik</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsPage.qml" line="79"/>
-        <location filename="../desktop/qml/SettingsPage.qml" line="118"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="80"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="124"/>
         <source>Accessibility</source>
         <translation>Dostopnost</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="475"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="505"/>
         <source>Restore diacritics before speech synthesis</source>
         <translation>Obnovi diakritične znake pred sintezo govora</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="524"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="121"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="629"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="126"/>
         <source>Sync speech with timestamps</source>
         <translation>Sinhronizacija govora s časovnimi žigi</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="533"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="549"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="122"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="135"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="638"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="654"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="127"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="140"/>
         <source>Don&apos;t sync</source>
         <translation>Ne sinhroniziraj</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="549"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="122"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="654"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="127"/>
         <source>Subtitle timestamps are ignored when reading or exporting to a file.</source>
-        <translation>Časovne žige s podnapisi se ne upoštevajo pri branju ali izvozu v datoteko.</translation>
+        <translation>Časovni žigi s podnapisi se ne upoštevajo pri branju ali izvozu v datoteko.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="534"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="550"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="123"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="136"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="639"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="655"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="128"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="141"/>
         <source>Sync but don&apos;t adjust speed</source>
         <translation>Sinhroniziraj, a ne prilagajaj hitrosti</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="550"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="123"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="655"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="128"/>
         <source>Speech is synchronized according to timestamps.</source>
         <translation>Govor je sinhroniziran glede na časovne žige.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="551"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="124"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="656"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="129"/>
         <source>Speech is synchronized according to timestamps. The speed is adjusted automatically so that the duration of the speech is never longer than the duration of the subtitle segment.</source>
         <translation>Govor je sinhroniziran glede na časovne žige. Hitrost se samodejno prilagodi tako, da trajanje govora ni nikoli daljše od trajanja segmenta podnapisov.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="536"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="552"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="125"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="138"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="641"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="657"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="130"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="143"/>
         <source>Sync and increase or decrease speed to fit</source>
         <translation>Sinhroniziraj in povečaj ali zmanjšaj hitrost do prileganja</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="552"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="125"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="657"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="130"/>
         <source>Speech is synchronized according to timestamps. The speed is adjusted automatically so that the duration of the speech is exactly the same as the duration of the subtitle segment.</source>
         <translation>Govor je sinhroniziran glede na časovne žige. Hitrost se samodejno prilagaja tako, da je trajanje govora popolnoma enako kot trajanje segmenta podnapisov.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="535"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="551"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="124"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="137"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="640"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="656"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="129"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="142"/>
         <source>Sync and increase speed to fit</source>
         <translation>Sinhroniziraj in povečaj hitrost, da se uskladi</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="560"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="159"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="665"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="164"/>
         <source>When SRT Subtitles text format is set, changing the speech speed is disabled because the speed will be adjusted automatically.</source>
         <translation>Ko je nastavljen format besedila podnapisov SRT, je spreminjanje hitrosti govora onemogočeno, ker bo hitrost samodejno prilagojena.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="588"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="166"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="766"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="165"/>
         <source>When closing, delete all cached audio files.</source>
         <translation>Ob zapiranju izbriši vse predpomnjene zvočne datoteke.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="258"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="160"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="278"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="134"/>
         <source>Insert statistics</source>
         <translation>Vstavi statistiko</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="262"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="167"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="282"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="135"/>
         <source>Inserts processing related information to the text, such as processing time and audio length.</source>
         <translation>V besedilo vstavi informacije, povezane z obdelavo, kot sta čas obdelave in dolžina zvoka.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="263"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="168"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="283"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="136"/>
         <source>This option can be useful for comparing the performance of different models, engines and their parameters.</source>
         <translation>Ta možnost je lahko uporabna za primerjavo delovanja različnih modelov, strojev in njihovih parametrov.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="264"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="169"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="284"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="137"/>
         <source>This option does not work with all engines.</source>
         <translation>Ta možnost ne deluje pri vseh strojih.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="214"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="104"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="232"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="704"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="39"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="101"/>
         <source>Echo mode</source>
         <translation>Način odmeva</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="218"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="111"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="236"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="102"/>
         <source>After processing, the decoded text will be immediately read out using the currently set Text to Speech model.</source>
         <translation>Po obdelavi bo dekodirano besedilo nemudoma prebrano s trenutnimi nastavitvami modela besedila v govor.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsPage.qml" line="75"/>
-        <location filename="../desktop/qml/SettingsPage.qml" line="98"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="99"/>
         <source>General</source>
         <translation>Splošno</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="318"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="519"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="174"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="117"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="348"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="624"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="147"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="122"/>
         <source>Subtitles</source>
         <translation>Podnapisi</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="325"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="178"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="355"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="151"/>
         <source>Minimum segment duration</source>
         <translation>Najmanjše trajanje segmenta</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="349"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="179"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="379"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="152"/>
         <source>Set the minimum duration (in seconds) of the subtitle segment.</source>
         <translation>Nastavi minimalno trajanje (v sekundah) segmenta podnapisov.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="350"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="125"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="180"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="380"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="153"/>
         <source>This option only works with %1 and %2 models.</source>
         <translation>Ta možnost deluje samo z modeli %1 in %2.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="357"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="194"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="387"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="167"/>
         <source>Break text lines</source>
         <translation>Prelomi vrstice besedila</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="367"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="203"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="397"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="176"/>
         <source>Minimum line length</source>
         <translation>Najmanjša dolžina vrstice</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="393"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="220"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="423"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="193"/>
         <source>Maximum line length</source>
         <translation>Največja dolžina vrstice</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="417"/>
-        <source>Inline timestamp</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="424"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="259"/>
-        <source>Timestamp interval</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="485"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="43"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="515"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="596"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="37"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="79"/>
         <source>Split text into sentences</source>
         <translation>Razdeli besedilo na stavke</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="486"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="50"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="516"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="38"/>
         <source>The text will be divided into sentences and speech synthesis for each sentence will be performed in parallel.</source>
         <translation>Besedilo bo razdeljeno na stavke in vzporedno bo izvedena sinteza govora za vsak stavek.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="487"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="51"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="517"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="39"/>
         <source>This speeds up reading, but in some models the naturalness of speech may be reduced.</source>
         <translation>To pospeši branje, vendar je pri nekaterih modelih lahko zmanjšana naravnost govora.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="496"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="57"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="526"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="44"/>
         <source>Use engine speed control</source>
         <translation>Uporabite nadzor hitrosti stroja</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="497"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="64"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="527"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="45"/>
         <source>If the TTS engine supports speed control, it will be used.</source>
         <translation>Če stroj TTS podpira nadzor hitrosti, bo uporabljen.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="498"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="65"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="528"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="46"/>
         <source>When this option is disabled, speed manipulation takes place during audio post-processing.</source>
         <translation>Ko je ta možnost onemogočena, se hitrost spreminja med naknadno obdelavo zvoka.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="499"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="66"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="529"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="47"/>
         <source>The actual speed after audio post-processing is much more predictable, but the naturalness of speech may be reduced.</source>
         <translation>Dejanska hitrost po naknadni obdelavi zvoka je veliko bolj predvidljiva, vendar se lahko zmanjša naravnost govora.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="508"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="72"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="538"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="52"/>
         <source>Normalize audio</source>
         <translation>Normaliziraj zvok</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="509"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="79"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="539"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="53"/>
         <source>The volume of the audio will be normalized.</source>
         <translation>Glasnost zvoka bo normalizirana.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="510"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="80"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="540"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="54"/>
         <source>The volume is normalized independently for each sentence, which can lead to unstable volume levels in different sentences.</source>
         <translation>Glasnost je normalizirana neodvisno za vsak stavek, kar lahko vodi v nestabilne ravni zvoka v različnih stavkih.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="511"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="81"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="541"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="55"/>
         <source>Disable this option if you observe this problem.</source>
         <translation>Onemogoči to možnost, če zaznate ta problem.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="566"/>
-        <source>Translator</source>
-        <translation type="unfinished">Prevajalec</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="572"/>
-        <source>Translate as you type</source>
-        <translation type="unfinished">Prevajaj med tipkanjem</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="587"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="159"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="765"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="158"/>
         <source>Clear cache on close</source>
         <translation>Počisti predpomnilnik ob zaprtju</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="32"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="33"/>
         <source>Use global keyboard shortcuts</source>
         <translation>Uporabi globalne bližnjice na tipkovnici</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="39"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="40"/>
         <source>Shortcuts allow you to start or stop listening and reading using keyboard.</source>
         <translation>Bližnjice vam omogočajo, da zaganjate ali ustavljate poslušanje in branje s tipkovnico.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="40"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="41"/>
         <source>Speech to Text result can be appended to the current note, inserted into any active window (currently in focus) or copied to the clipboard.</source>
         <translation>Rezultat govora v besedilo je mogoče dodati trenutni opombi, vstaviti v katero koli aktivno okno (trenutno v fokusu) ali kopirati v odložišče.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="41"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="42"/>
         <source>Text to Speech reading can be from current note or from text in the clipboard.</source>
         <translation>Branje besedila v govor je lahko iz trenutne opombe ali iz besedila v odložišču.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="42"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="43"/>
         <source>Keyboard shortcuts function even when the application is not active (e.g. minimized or in the background).</source>
         <translation>Bližnjice na tipkovnici delujejo tudi, ko aplikacija ni aktivna (npr. strnjena ali v ozadju).</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="50"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="51"/>
         <source>Configure global keyboard shortcuts</source>
         <translation>Konfiguriraj globalne bližnjice na tipkovnici</translation>
     </message>
@@ -2874,249 +3272,270 @@ izraz)</translation>
         <translation>Globalne bližnjice na tipkovnici</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="74"/>
+        <location filename="../src/settings.h" line="123"/>
         <source>Start listening</source>
         <translation>Začni poslušati</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="77"/>
+        <location filename="../src/settings.h" line="126"/>
         <source>Start listening, always translate</source>
         <translation>Začni poslušanje, vedno prevajaj</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="81"/>
+        <location filename="../src/settings.h" line="130"/>
         <source>Start listening, text to active window</source>
         <translation>Začni poslušati, besedilo v aktivno okno</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="86"/>
+        <location filename="../src/settings.h" line="135"/>
         <source>Start listening, always translate, text to active window</source>
         <translation>Začni poslušanje, vedno prevajaj, besedilo v dejavno okno</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="91"/>
+        <location filename="../src/settings.h" line="140"/>
         <source>Start listening, text to clipboard</source>
         <translation>Začni poslušati, besedilo na odložišče</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="96"/>
+        <location filename="../src/settings.h" line="145"/>
         <source>Start listening, always translate, text to clipboard</source>
         <translation>Začni poslušanje, vedno prevajaj, besedilo na odložišče</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="101"/>
+        <location filename="../src/settings.h" line="150"/>
         <source>Stop listening</source>
-        <translation>Nehaj poslušati</translation>
+        <translation>Prenehaj poslušati</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="104"/>
+        <location filename="../src/settings.h" line="153"/>
         <source>Start reading</source>
         <translation>Začni brati</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="107"/>
+        <location filename="../src/settings.h" line="156"/>
         <source>Start reading text from clipboard</source>
         <translation>Začni brati besedilo iz odložišča</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="111"/>
+        <location filename="../src/settings.h" line="160"/>
         <source>Start reading text selected in active window</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="115"/>
+        <location filename="../src/settings.h" line="164"/>
         <source>Pause/Resume reading</source>
         <translation>Premor/nadaljuj branje</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="117"/>
+        <location filename="../src/settings.h" line="166"/>
         <source>Cancel</source>
         <translation>Prekliči</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="120"/>
+        <location filename="../src/settings.h" line="169"/>
         <source>Switch to next STT model</source>
         <translation>Preklopi na naslednji model STT</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="126"/>
+        <location filename="../src/settings.h" line="175"/>
         <source>Switch to previous STT model</source>
         <translation>Preklopi na prejšnji model STT</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="123"/>
+        <location filename="../src/settings.h" line="172"/>
         <source>Switch to next TTS model</source>
         <translation>Preklopi na naslednji model TTS</translation>
     </message>
     <message>
-        <location filename="../src/settings.h" line="130"/>
+        <location filename="../src/settings.h" line="179"/>
         <source>Switch to previous TTS model</source>
         <translation>Preklopi na prejšnji model TTS</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="97"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="99"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="107"/>
+        <source>Hold behavior for %1 shortcuts</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="100"/>
+        <source>Hold the shortcut key to start listening, release it to stop.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="108"/>
+        <source>Hold the shortcut key to start reading, release it to cancel.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="113"/>
         <source>Allow external applications to invoke actions</source>
         <translation>Dovoli zunanjim aplikacijam, da prikličejo dejanja</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="104"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="120"/>
         <source>Action allow external application to invoke certain operation when %1 is running.</source>
         <translation>Dejanje omogoča zunanji aplikaciji, da prikliče določeno operacijo, ko se %1 izvaja.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="113"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="128"/>
         <source>Action allows external application to invoke certain operation when %1 is running.</source>
         <translation>Dejanje omogoča zunanji aplikaciji, da pokliče določeno operacijo, ko se %1 izvaja.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="114"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="129"/>
         <source>An action can be triggered via DBus call or with command-line option.</source>
         <translation>Dejanje je mogoče sprožiti prek klica DBus ali z možnostjo ukazne vrstice.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="115"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="130"/>
         <source>The following actions are currently supported:</source>
         <translation>Trenutno so podprta naslednja dejanja:</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="117"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="132"/>
         <source>Starts listening.</source>
         <translation>Začne poslušati.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="118"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="133"/>
         <source>Starts listening and always translate decoded text.</source>
         <translation>Začni poslušanje in vedno prevajaj dekodirano besedilo.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="119"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="134"/>
         <source>Starts listening. The decoded text is inserted into the active window.</source>
         <translation>Začne poslušati. Dekodirano besedilo se vstavi v aktivno okno.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="120"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="135"/>
         <source>Starts listening. The decoded text is translated and inserted into the active window.</source>
         <translation>Začni poslušanje. Dekodirano besedilo je prevedeno in vstavljeno v dejavno okno.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="121"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="136"/>
         <source>Starts listening. The decoded text is copied to the clipboard.</source>
         <translation>Začne poslušanje. Dekodirano besedilo je skopirano na odložišče.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="122"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="137"/>
         <source>Starts listening. The decoded text is translated and copied to the clipboard.</source>
         <translation>Začne poslušanje. Dekodirano besedilo je prevedeno skopirano na odložišče.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="123"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="138"/>
         <source>Stops listening. The already captured voice is decoded into text.</source>
-        <translation>Neha poslušati. Že zajeti glas se dekodira v besedilo.</translation>
+        <translation>Preneha poslušati. Že zajeti glas se dekodira v besedilo.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="124"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="139"/>
+        <source>Transcribe a file specified by command-line %1 option.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="140"/>
         <source>Starts reading.</source>
         <translation>Začne brati.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="125"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="141"/>
         <source>Starts reading text from the clipboard.</source>
         <translation>Začne brati besedilo iz odložišča.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="142"/>
+        <source>Starts reading text from command-line %1 option.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="143"/>
+        <source>Starts reading text from a file specified by command-line %1 option.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="144"/>
+        <source>Starts reading text of a web page specified by command-line %1 option.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="145"/>
+        <source>Start reading text selected in the active window.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <source>Starts reading text from command-line option --text.</source>
         <translation type="vanished">Začne branje besedila iz možnosti ukazne vrstice --text.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="126"/>
-        <source>Starts reading text from command-line %1 option.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="127"/>
-        <source>Starts reading text from a file specified by command-line %1 option.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="128"/>
-        <source>Starts reading text of a web page specified by command-line %1 option.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="129"/>
-        <source>Start reading text selected in the active window.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="130"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="146"/>
         <source>Pauses or resumes reading.</source>
         <translation>Začasno ustavi ali nadaljuje branje.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="131"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="147"/>
         <source>Cancels any of the above operations.</source>
         <translation>Prekliče katero koli od zgornjih operacij.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="132"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="148"/>
         <source>Switches to next STT model.</source>
         <translation>Preklopi na naslednji model STT.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="133"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="149"/>
         <source>Switches to previous STT model.</source>
         <translation>Preklopi na prejšnji model STT.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="134"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="150"/>
         <source>Switches to next TTS model.</source>
         <translation>Preklopi na naslednji model TTS.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="135"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="151"/>
         <source>Switches to previous TTS model.</source>
         <translation>Preklopi na prejšnji model TTS.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="136"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="152"/>
         <source>Sets STT model.</source>
         <translation>Nastavi model STT.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="137"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="153"/>
         <source>Sets TTS model.</source>
         <translation>Nastavi model TTS.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="139"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="155"/>
         <source>For example, to trigger %1 action, execute the following command: %2.</source>
         <translation>Če želite na primer sprožiti dejanje %1, izvedite naslednji ukaz: %2.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="150"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="419"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="166"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="412"/>
         <source>Unable to connect to %1 daemon.</source>
         <translation>Ni mogoče vzpostaviti povezave z demonom %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="152"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="421"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="168"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="414"/>
         <source>For %1 action to work, %2 daemon must be installed and running.</source>
         <translation>Da bi dejanje %1 delovalo, mora biti nameščen in zagnan demon %2.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="155"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="424"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="171"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="417"/>
         <source>Also make sure that the Flatpak application has permission to access %1 daemon socket file.</source>
         <translation>Prav tako se prepričajte, da ima aplikacija Flatpak dovoljenje za dostop do datoteke vtičnice demona %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="161"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="177"/>
         <source>Toggle behavior for actions</source>
         <translation>Preklopi vedenje za dejanja</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="168"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="178"/>
         <source>Start listening/reading shortcuts or actions will also stop listening/reading if they are triggered while listening/reading is active.</source>
         <translation>Bližnjice ali dejanja za začetek poslušanja/branja bodo prav tako ustavila poslušanje/branje, če se sprožijo med aktivnim poslušanjem/branjem.</translation>
     </message>
@@ -3126,214 +3545,257 @@ izraz)</translation>
         <translation>Razpoložljivost izbirnih funkcij</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="60"/>
         <source>CPU options</source>
-        <translation>Možnosti procesorja</translation>
+        <translation type="vanished">Možnosti procesorja</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="64"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="439"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="647"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="483"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="731"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="917"/>
         <source>Number of simultaneous threads</source>
         <translation>Število sočasnih niti</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="65"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="440"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="648"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="484"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="732"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="918"/>
         <source>Set the maximum number of simultaneous CPU threads.</source>
         <translation>Nastavi največje število hkratnih niti CPE.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="52"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="138"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="72"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="75"/>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="53"/>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="134"/>
         <source>Auto</source>
         <translation>Avto</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="86"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="115"/>
         <source>Hardware acceleration options</source>
         <translation>Možnosti strojnega pospeševanja</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="92"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="107"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="122"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="139"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="169"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="121"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="136"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="151"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="168"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="199"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="214"/>
         <source>Use %1</source>
         <translation>Uporabi %1</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="99"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="114"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="129"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="128"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="143"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="158"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="206"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="221"/>
         <source>Try to find %1 compatible graphic cards in the system.</source>
         <translation>Poskusi v sistemu najti %1 združljivih grafičnih kartic.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="100"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="115"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="132"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="147"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="177"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="129"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="144"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="161"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="176"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="207"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="222"/>
         <source>Disable this option if you observe problems when launching the application.</source>
         <translation>Onemogoči to možnost, če opazite težave pri zagonu aplikacije.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="130"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="159"/>
         <source>Only dedicated graphics cards are included. To search for integrated graphics cards, also enable %1.</source>
         <translation>Vključene so samo namenske grafične kartice. Če želite iskati integrirane grafične kartice, omogočite tudi %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="131"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="160"/>
         <source>Use %1 (Integrated GPU)</source>
         <translation>Uporabi %1 (integriran GPE)</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="146"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="175"/>
         <source>Try to find %1 compatible integrated graphic cards in the system.</source>
         <translation>Poskusite v sistemu najti %1 združljivih integriranih grafičnih kartic.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="176"/>
         <source>Try to find %1 compatible hardware in the system.</source>
-        <translation>Poskusite najti %1 združljivo strojno opremo v sistemu.</translation>
+        <translation type="vanished">Poskusite najti %1 združljivo strojno opremo v sistemu.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="229"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="60"/>
+        <source>CPU and memory options</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="95"/>
+        <source>Inactivity timeout</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="97"/>
+        <source>After a specified number of seconds of inactivity, the model will be unloaded to free up memory.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="98"/>
+        <source>Lower values save memory but slow down the next response, as model needs to be reloaded.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="99"/>
+        <source>Higher values keep responses fast but hold memory longer.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="108"/>
+        <source>Unloads all active models to free up memory.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="109"/>
+        <source>Models will reload automatically when needed.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="230"/>
         <source>Override GPU version</source>
         <translation>Preglasi različico GPE</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="236"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="237"/>
         <source>Override AMD GPU version.</source>
         <translation>Preglasi različico AMD GPU.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="237"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="238"/>
         <source>Enable this option if you observe problems when using GPU acceleration with AMD graphics card.</source>
         <translation>Omogoči to možnost, če opazite težave pri uporabi pospeševanja GPE z grafično kartico AMD.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="244"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="245"/>
         <source>Version</source>
         <translation>Različica</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="245"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="246"/>
         <source>Value has the same effect as %1 environment variable.</source>
         <translation>Vrednost ima enak učinek kot spremenljivka okolja %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="251"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="456"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="481"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="522"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="549"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="664"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="689"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="252"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="500"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="525"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="566"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="593"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="618"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="748"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="773"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="798"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="824"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="934"/>
+        <location filename="../desktop/qml/SpinBoxFormSetting.qml" line="42"/>
+        <location filename="../desktop/qml/TextFieldFormSetting.qml" line="29"/>
         <source>Reset</source>
         <translation>Ponastavi</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="257"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="258"/>
         <source>Libraries</source>
         <translation>Knjižnice</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="263"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="264"/>
         <source>Detection of Python libraries</source>
         <translation>Zaznavanje knjižnic Python</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="264"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="265"/>
         <source>Determine how and whether Python libraries are detected when the application is launched.</source>
         <translation>Določi, kako in ali so knjižnice Python zaznane ob zagonu aplikacije.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="273"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="274"/>
         <source>On</source>
         <translation>Vklopljeno</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="274"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="275"/>
         <source>Off (Assume all are available)</source>
         <translation>Izklopljeno (predpostavljeno, da so vsi na voljo)</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="275"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="276"/>
         <source>Off (Assume none are available)</source>
         <translation>Izklopljeno (predpostavljeno, da ni nobenega na voljo)</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="296"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="295"/>
         <source>Location of Python libraries (version: %1)</source>
         <translation>Lokacija knjižnic Python (različica: %1)</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="297"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="296"/>
         <source>Python libraries directory (%1).</source>
         <translation>Imenik knjižnic Python (%1).</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="298"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="305"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="297"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="301"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="389"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="396"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="404"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="408"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="393"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="401"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="402"/>
         <source>Leave blank to use the default value.</source>
         <translation>Če želite uporabiti privzeto vrednost, pustite prazno.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="300"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="299"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="391"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="174"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="183"/>
         <source>Make sure that the Flatpak application has permissions to access the directory.</source>
         <translation>Prepričajte se, da ima aplikacija Flatpak dovoljenja za dostop do imenika.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="301"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="300"/>
         <source>This option may be useful if you use %1 module to manage Python libraries.</source>
         <translation>Ta možnost je lahko uporabna, če za upravljanje knjižnic Python uporabljate modul %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="320"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="328"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="316"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="324"/>
         <source>Disable detection of %1</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="341"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="333"/>
+        <source>Assume %1 is available</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="346"/>
         <source>Keystroke sending method</source>
         <translation>Način pošiljanja pritiskov tipk</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="342"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="347"/>
         <source>Simulated keystroke sending method used in %1.</source>
         <translation>Simulirana metoda pošiljanja pritiskov tipk uporabljena v %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="352"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="357"/>
         <source>Legacy</source>
         <translation>Zapuščina</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="372"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="379"/>
         <source>Keystroke delay</source>
         <translation>Zakasnitev pritiska tipke</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="373"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="381"/>
         <source>The delay between simulated keystrokes used in %1.</source>
         <translation>Zakasnitev med simuliranimi pritiski tipk uporabljena v %1.</translation>
     </message>
@@ -3348,81 +3810,91 @@ izraz)</translation>
         <translation>Datoteka za sestavljanje X11, uporabljena v %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="402"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="399"/>
         <source>Keyboard layout</source>
         <translation>Razporeditev tipkovnice</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="403"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="400"/>
         <source>Keyboard layout used in %1.</source>
         <translation>Razporeditev tipkovnice uporabljena v %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="432"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="419"/>
+        <source>If %1 uses a non-standard location for the socket file, use %2 environment variable to set the location of that file.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="421"/>
+        <source>Detailed error message: %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="428"/>
         <source>Text to window method</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="433"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="429"/>
         <source>Method used to insert recognized text into the active window.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="444"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="440"/>
         <source>Simulate paste (%1)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="445"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="441"/>
         <source>Simulate paste in terminal (%1)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="446"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="442"/>
         <source>Simulate typing</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="464"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="460"/>
         <source>Text from window method</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="465"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="461"/>
         <source>Method used to get selected text from the active window.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="475"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="471"/>
         <source>Simulate copy (%1)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="476"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="472"/>
         <source>Simulate copy in terminal (%1)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="490"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="486"/>
         <source>Other options</source>
         <translation>Druge možnosti</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="497"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="493"/>
         <source>Global keyboard shortcuts method</source>
         <translation>Metoda globalnih bližnjic na tipkovnici</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="498"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="494"/>
         <source>Method used to set global keyboard shortcuts.</source>
         <translation>Metoda uporabljena za nastavitev globalnih bližnjic na tipkovnici.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="334"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="343"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="373"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="339"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="348"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="381"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="388"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="403"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="400"/>
         <source>Insert into active window</source>
         <translation>Vstavi v aktivno okno</translation>
     </message>
@@ -3476,334 +3948,377 @@ izraz)</translation>
         <translation>Izberi Imenik</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="23"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="175"/>
+        <source>Delete all cached audio files.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="27"/>
         <source>Audio input device</source>
         <translation>Avdio vhodna naprava</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="24"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="28"/>
         <source>Select preferred audio input device.</source>
         <translation>Izberite želeno avdio vhodno napravo.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="78"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="99"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="82"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="96"/>
         <source>Restore punctuation</source>
         <translation>Obnovi ločila</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="85"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="83"/>
         <source>Enable advanced punctuation restoration after speech recognition. To make it work, make sure you have enabled %1 model for your language.</source>
-        <translation>Omogoči napredno obnovitev ločil po razpoznavanju govora. Če želite, da deluje, se prepričajte, da ste omogočili model %1 za vaš jezik.</translation>
+        <translation>Omogoči napredno obnovitev ločil po prepoznavanju govora. Če želite, da deluje, se prepričajte, da ste omogočili model %1 za vaš jezik.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="87"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="99"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="85"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="96"/>
         <source>Punctuation</source>
         <translation>Ločila</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="88"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="86"/>
         <source>When this option is enabled model initialization takes much longer and memory usage is much higher.</source>
         <translation>Ko je ta možnost omogočena, inicializacija modela traja veliko dlje in poraba pomnilnika je veliko višja.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="89"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="87"/>
         <source>This option only works with models that do not natively support punctuation.</source>
         <translation>Ta možnost deluje samo z modeli, ki ne podpirajo ločil.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="98"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="95"/>
         <source>To make %1 work, download %2 model.</source>
         <translation>Da bi %1 deloval, prenesite model %2.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="235"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="131"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="255"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="119"/>
         <source>Pause listening while processing</source>
         <translation>Začasno ustavi poslušanje med obdelavo</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="240"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="139"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="260"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="121"/>
         <source>This option can be useful when %1 is %2.</source>
         <translation>Ta možnost je lahko uporabna, kadar je %1 enak %2.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="354"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="382"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="168"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="240"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="319"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="416"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="173"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="255"/>
         <source>Engine options</source>
         <translation>Možnosti stroja</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="172"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="400"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="608"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="190"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="444"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="692"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="878"/>
         <source>Profile</source>
         <translation>Profil</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="193"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="401"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="609"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="211"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="445"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="693"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="879"/>
         <source>Profiles allow you to change the processing parameters in the engine.</source>
         <translation>Profili vam omogočajo spreminjanje parametrov obdelave v stroju.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="194"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="402"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="610"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="212"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="446"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="694"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="880"/>
         <source>You can set the parameters to get the fastest processing (%1) or the highest accuracy (%2).</source>
         <translation>Parametre lahko nastavite tako, da dosežete najhitrejšo obdelavo (%1) ali najvišjo natančnost (%2).</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="181"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="195"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="403"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="417"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="611"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="625"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="199"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="213"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="447"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="461"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="695"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="709"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="881"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="895"/>
         <source>Best performance</source>
         <translation>Najboljša zmogljivost</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="182"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="196"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="404"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="418"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="612"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="626"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="200"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="214"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="448"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="462"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="696"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="710"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="882"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="896"/>
         <source>Best quality</source>
         <translation>Najboljša kakovost</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="248"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="147"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="268"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="128"/>
         <source>Play tone when starting and stopping listening</source>
         <translation>Predvajaj ton ob začetku in koncu poslušanja</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="252"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="154"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="272"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="129"/>
         <source>Play an audible tone when starting and stopping listening.</source>
         <translation>Predvajaj zvočni signal ob začetku in koncu poslušanja.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="235"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="111"/>
+        <source>This option only works with %1, %2 and %3 models.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="208"/>
         <source>Inline timestamp settings</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="239"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="212"/>
         <source>Template</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="253"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="219"/>
         <source>Edit</source>
         <translation type="unfinished">Uredi</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="260"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="226"/>
         <source>Minimum seconds between timestamps.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="279"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="245"/>
         <source>Edit Timestamp Template</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="315"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="281"/>
         <source>Available tokens:&lt;br&gt;&lt;b&gt;{hh}&lt;/b&gt; (hours), &lt;b&gt;{mm}&lt;/b&gt; (minutes), &lt;b&gt;{ss}&lt;/b&gt; (seconds), &lt;b&gt;{text}&lt;/b&gt; (transcribed text)</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="330"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="296"/>
         <source>Presets:</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="336"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="301"/>
         <source>Standard</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="341"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="306"/>
         <source>Short</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="405"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="613"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="449"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="697"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="883"/>
         <source>If you want to manually set individual engine parameters, select %1.</source>
         <translation>Če želite ročno nastaviti posamezne parametre stroja, izberite %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="406"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="419"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="493"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="507"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="614"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="627"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="450"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="463"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="537"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="551"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="698"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="711"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="884"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="897"/>
         <source>Custom</source>
         <translation>Po meri</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="441"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="649"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="485"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="733"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="919"/>
         <source>A higher value does not necessarily speed up decoding.</source>
         <translation>Ni nujno, da višja vrednost pospeši dekodiranje.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="465"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="673"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="509"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="757"/>
         <source>Beam search width</source>
         <translation>Širina iskanja snopa</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="466"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="674"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="510"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="758"/>
         <source>A higher value may improve quality, but decoding time may also increase.</source>
         <translation>Višja vrednost lahko izboljša kakovost, vendar se lahko podaljša tudi čas dekodiranja.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="490"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="534"/>
         <source>Audio context size</source>
         <translation>Velikost zvočnega konteksta</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="491"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="535"/>
         <source>When %1 is set, the size is adjusted dynamically for each audio chunk.</source>
         <translation>Ko je nastavljen %1, se velikost dinamično prilagaja za vsak zvočni del.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="491"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="505"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="535"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="549"/>
         <source>Dynamic</source>
         <translation>Dinamično</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="492"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="536"/>
         <source>When %1 is set, the default fixed size is used.</source>
         <translation>Ko je nastavljen %1, se uporablja privzeta fiksna velikost.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="492"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="506"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="536"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="550"/>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="27"/>
         <source>Default</source>
         <translation>Privzeto</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="493"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="537"/>
         <source>To define a custom size, use the %1 option.</source>
         <translation>Če želite določiti velikost po meri, uporabite možnost %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="494"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="552"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="538"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="596"/>
         <source>A smaller value speeds up decoding, but can have a negative impact on accuracy.</source>
         <translation>Manjša vrednost pospeši dekodiranje, vendar lahko negativno vpliva na natančnost.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="536"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="580"/>
         <source>Size</source>
         <translation>Velikost</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="560"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="699"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="603"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="783"/>
+        <source>Temperature</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="621"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="801"/>
+        <source>With a higher value the model produces more diverse, creative, and sometimes unpredictable outputs.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="629"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="835"/>
         <source>Use Flash Attention</source>
         <translation>Uporabite Flash Attention</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="567"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="706"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="636"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="842"/>
         <source>Flash Attention may reduce the time of decoding when using GPU acceleration.</source>
         <translation>Flash Attention lahko skrajša čas dekodiranja pri uporabi pospeševanja GPU.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="568"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="707"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="637"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="843"/>
         <source>Disable this option if you observe problems.</source>
         <translation>Onemogočite to možnost, če opazite težave.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="576"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="645"/>
         <source>Use %1 model for automatic language detection</source>
         <translation>Za samodejno zaznavanje jezika uporabite model %1</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="583"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="652"/>
         <source>In automatic language detection, the %1 model is used instead of the selected model.</source>
         <translation>Pri samodejnem zaznavanju jezika se namesto izbranega modela uporabi model %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="584"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="653"/>
         <source>This reduces processing time, but the automatically detected language may be incorrect.</source>
-        <translation>To skrajša čas obdelave, vendar je lahko samodejno zaznan jezik napačen.</translation>
+        <translation>Skrajša čas obdelave, vendar je lahko samodejno zaznan jezik napačen.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="22"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="809"/>
+        <source>Repetition Penalty</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="827"/>
+        <source>A higher value makes model less likely to repeat the same content.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="23"/>
         <source>Restore diacritical marks before speech synthesis</source>
         <translation>Obnovite diakritične znake pred sintezo govora</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="29"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="24"/>
         <source>This works only for Arabic and Hebrew languages.</source>
-        <translation>To deluje samo za arabski in hebrejski jezik.</translation>
+        <translation>Deluje le za arabski in hebrejski jezik.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="38"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="32"/>
         <source>Diacritics restoration for Hebrew language is not available.</source>
         <translation>Obnovitev diakritičnih znakov za hebrejski jezik ni na voljo.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="87"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="92"/>
         <source>Use control tags</source>
         <translation>Uporabi kontrolne oznake</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="96"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="105"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="101"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="110"/>
         <source>Control tags allow you to dynamically change the speed of synthesized text or add silence between sentences.</source>
         <translation>Kontrolne oznake vam omogočajo dinamično spreminjanje hitrosti sintetiziranega besedila ali dodajanje tišine med stavki.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="97"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="102"/>
         <source>When this option is disabled, tags are ignored.</source>
         <translation>Ko je ta možnost onemogočena, so oznake prezrte.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="106"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="111"/>
         <source>To use control tags, insert %1 into the text.</source>
         <translation>Če želite uporabiti kontrolne oznake, v besedilo vstavite %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="108"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="113"/>
         <source>The following control tags are currently supported:</source>
         <translation>Trenutno so podprte naslednje kontrolne oznake:</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="110"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="115"/>
         <source>Changes speed.</source>
         <translation>Spremeni hitrost.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="110"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="115"/>
         <source>%1 is a floating-point number in the range from 0.1 to 2.0.</source>
         <translation>%1 je število s plavajočo vejico v območju od 0,1 do 2,0.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="111"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="116"/>
         <source>Inserts silence.</source>
         <translation>Vstavi tišino.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="111"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="116"/>
         <source>%1 is a floating-point number and %2 is an unit name (%3).</source>
         <translation>%1 je število s plavajočo vejico in %2 je ime enote (%3).</translation>
     </message>
@@ -3858,22 +4373,48 @@ izraz)</translation>
         <translation>Začni strnjeno v sistemskem pladnju</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="120"/>
+        <source>User interface color appearance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="121"/>
+        <source>Force dark or light color appearance.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="135"/>
+        <source>Don&apos;t force any appearance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="136"/>
+        <source>Force dark appearance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="137"/>
+        <source>Force light appearance</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="155"/>
         <source>Use custom graphical style</source>
         <translation>Uporabi grafični slog po meri</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsUiPage.qml" line="130"/>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="164"/>
         <source>Graphical style</source>
         <translation>Grafični slog</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsUiPage.qml" line="131"/>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="165"/>
         <source>Application graphical interface style.</source>
         <translation>Grafični slog vmesnika aplikacije.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsUiPage.qml" line="132"/>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="122"/>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="166"/>
         <source>Change if you observe problems with incorrect colors under a dark theme.</source>
         <translation>Spremenite, če opazite težave z napačnimi barvami pod temno temo.</translation>
     </message>
@@ -3910,7 +4451,7 @@ izraz)</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="48"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="122"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="123"/>
         <source>Downloading content...</source>
         <translation type="unfinished"></translation>
     </message>
@@ -3921,106 +4462,123 @@ izraz)</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="51"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="124"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="125"/>
         <source>Cancelling, please wait...</source>
         <translation>Preklic, počakajte...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="52"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="126"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="127"/>
         <source>Getting ready, please wait...</source>
         <translation>Priprava, počakajte...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="53"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="130"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="131"/>
         <source>Converting text to speech...</source>
         <translation>Pretvarjanje besedila v govor...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="55"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="134"/>
-        <source>Importing from a file...</source>
-        <translation>Uvažanje iz datoteke...</translation>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="135"/>
+        <source>Importing from file...</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="57"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="137"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="138"/>
+        <source>Exporting to file...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Importing from a file...</source>
+        <translation type="vanished">Uvažanje iz datoteke...</translation>
+    </message>
+    <message>
         <source>Exporting to a file...</source>
-        <translation>Izvažanje v datoteko...</translation>
+        <translation type="vanished">Izvažanje v datoteko...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="60"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="148"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="151"/>
         <source>Processing, please wait...</source>
         <translation>Obdelava, počakajte...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="61"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="144"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="145"/>
         <source>Transcribing audio file...</source>
         <translation>Transkripcija zvočne datoteke...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="64"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="151"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="154"/>
         <source>Say something...</source>
         <translation>Povejte nekaj...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="65"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="152"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="155"/>
         <source>Reading is paused.</source>
         <translation>Branje je zaustavljeno.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="66"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="153"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="156"/>
         <source>Reading a note...</source>
-        <translation>Branje opombe...</translation>
+        <translation>Branje opombe ...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="59"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="140"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="141"/>
         <source>Translating...</source>
-        <translation>Prevajanje...</translation>
+        <translation>Prevajanje ...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="47"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="120"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="121"/>
         <source>Busy...</source>
-        <translation>Zaseden...</translation>
+        <translation>Obdelujem ...</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="128"/>
         <source>Repairing the text...</source>
-        <translation>Popravljam besedilo...</translation>
+        <translation type="vanished">Popravljam besedilo ...</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="224"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="236"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="227"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="239"/>
         <source>Resume reading</source>
         <translation>Nadaljuj z branjem</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="224"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="236"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="227"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="239"/>
         <source>Pause reading</source>
         <translation>Premor pri branju</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="271"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="274"/>
         <source>Stop</source>
-        <translation>Stop</translation>
+        <translation>Ustavi</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="260"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="263"/>
         <source>Stops listening. The already captured voice is decoded into text.</source>
-        <translation>Neha poslušati. Že zajeti glas se dekodira v besedilo.</translation>
+        <translation>Preneha poslušati. Že zajeti glas se dekodira v besedilo.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="286"/>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="304"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="129"/>
+        <source>Converting text...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="149"/>
+        <source>Keep talking... (processing your last sentence while you talk)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="289"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="307"/>
         <source>Cancel</source>
         <translation>Prekliči</translation>
     </message>
@@ -4058,45 +4616,45 @@ izraz)</translation>
 <context>
     <name>TextContextMenu</name>
     <message>
-        <location filename="../desktop/qml/TextContextMenu.qml" line="59"/>
+        <location filename="../desktop/qml/TextContextMenu.qml" line="66"/>
         <source>Undo</source>
         <translation>Razveljavi</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/TextContextMenu.qml" line="71"/>
+        <location filename="../desktop/qml/TextContextMenu.qml" line="78"/>
         <source>Redo</source>
         <translation>Ponovi</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/TextContextMenu.qml" line="85"/>
+        <location filename="../desktop/qml/TextContextMenu.qml" line="92"/>
         <source>Cut</source>
         <translation>Izreži</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/TextContextMenu.qml" line="97"/>
+        <location filename="../desktop/qml/TextContextMenu.qml" line="104"/>
         <source>Copy</source>
         <translation>Kopiraj</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/TextContextMenu.qml" line="109"/>
+        <location filename="../desktop/qml/TextContextMenu.qml" line="116"/>
         <source>Paste</source>
         <translation>Prilepi</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/TextContextMenu.qml" line="121"/>
+        <location filename="../desktop/qml/TextContextMenu.qml" line="128"/>
         <source>Delete</source>
         <translation>Izbriši</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/TextContextMenu.qml" line="135"/>
+        <location filename="../desktop/qml/TextContextMenu.qml" line="142"/>
         <source>Select All</source>
-        <translation>Izberi Vse</translation>
+        <translation>Izberi vse</translation>
     </message>
 </context>
 <context>
     <name>TextFieldWithHelpForm</name>
     <message>
-        <location filename="../desktop/qml/TextFieldWithHelpForm.qml" line="40"/>
+        <location filename="../desktop/qml/TextFieldWithHelpForm.qml" line="42"/>
         <source>Help</source>
         <translation>Pomoč</translation>
     </message>
@@ -4104,207 +4662,249 @@ izraz)</translation>
 <context>
     <name>Translator</name>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="77"/>
-        <location filename="../desktop/qml/Translator.qml" line="25"/>
+        <location filename="../sfos/qml/Translator.qml" line="86"/>
+        <location filename="../desktop/qml/Translator.qml" line="26"/>
         <source>Translator model has not been set up yet.</source>
         <translation>Model prevajalnika še ni nastavljen.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="78"/>
-        <location filename="../desktop/qml/Translator.qml" line="26"/>
+        <location filename="../sfos/qml/Translator.qml" line="87"/>
+        <location filename="../desktop/qml/Translator.qml" line="27"/>
         <source>Go to the %1 to download models for the languages you intend to use.</source>
         <translation>Pojdite na %1, da prenesete modele za jezike, ki jih nameravate uporabljati.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="79"/>
-        <location filename="../desktop/qml/Translator.qml" line="27"/>
+        <location filename="../sfos/qml/Translator.qml" line="88"/>
+        <location filename="../desktop/qml/Translator.qml" line="28"/>
         <source>Languages and Models</source>
         <translation>Jeziki in modeli</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="107"/>
-        <location filename="../desktop/qml/Translator.qml" line="113"/>
+        <location filename="../sfos/qml/Translator.qml" line="117"/>
+        <location filename="../desktop/qml/Translator.qml" line="127"/>
         <source>Type here text to translate from...</source>
         <translation>Tukaj vnesite besedilo za prevod iz...</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="156"/>
-        <location filename="../desktop/qml/Translator.qml" line="138"/>
+        <location filename="../sfos/qml/Translator.qml" line="172"/>
+        <location filename="../desktop/qml/Translator.qml" line="153"/>
         <source>Inline timestamps</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="170"/>
-        <location filename="../sfos/qml/Translator.qml" line="255"/>
-        <location filename="../desktop/qml/Translator.qml" line="179"/>
-        <location filename="../desktop/qml/Translator.qml" line="371"/>
+        <location filename="../sfos/qml/Translator.qml" line="191"/>
+        <location filename="../sfos/qml/Translator.qml" line="315"/>
+        <location filename="../desktop/qml/Translator.qml" line="200"/>
+        <location filename="../desktop/qml/Translator.qml" line="438"/>
         <source>No Translator model</source>
         <translation>Ni modela prevajalnika</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="174"/>
+        <location filename="../sfos/qml/Translator.qml" line="195"/>
         <source>Translate from</source>
         <translation>Prevedi iz</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="185"/>
-        <location filename="../sfos/qml/Translator.qml" line="271"/>
-        <location filename="../desktop/qml/Translator.qml" line="200"/>
-        <location filename="../desktop/qml/Translator.qml" line="392"/>
-        <source>No Text to Speech model</source>
-        <translation>Brez modela Besedilo v govor</translation>
+        <location filename="../sfos/qml/Translator.qml" line="207"/>
+        <location filename="../desktop/qml/Translator.qml" line="224"/>
+        <source>No Speech to Text model</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="189"/>
-        <location filename="../sfos/qml/Translator.qml" line="275"/>
+        <location filename="../sfos/qml/Translator.qml" line="211"/>
+        <source>Speech to Text</source>
+        <translation type="unfinished">Govor v besedilo</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/Translator.qml" line="220"/>
+        <location filename="../sfos/qml/Translator.qml" line="393"/>
+        <location filename="../desktop/qml/Translator.qml" line="255"/>
+        <location filename="../desktop/qml/Translator.qml" line="283"/>
+        <location filename="../desktop/qml/Translator.qml" line="291"/>
+        <location filename="../desktop/qml/Translator.qml" line="296"/>
+        <source>Listen</source>
+        <translation type="unfinished">Poslušaj</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/Translator.qml" line="244"/>
+        <location filename="../sfos/qml/Translator.qml" line="331"/>
+        <location filename="../desktop/qml/Translator.qml" line="224"/>
+        <location filename="../desktop/qml/Translator.qml" line="460"/>
+        <source>No Text to Speech model</source>
+        <translation>Brez modela besedila v govor</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/Translator.qml" line="248"/>
+        <location filename="../sfos/qml/Translator.qml" line="335"/>
         <source>Text to Speech</source>
         <translation>Besedilo v govor</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="203"/>
-        <location filename="../sfos/qml/Translator.qml" line="290"/>
-        <location filename="../desktop/qml/Translator.qml" line="244"/>
-        <location filename="../desktop/qml/Translator.qml" line="430"/>
-        <location filename="../desktop/qml/Translator.qml" line="439"/>
+        <location filename="../sfos/qml/Translator.qml" line="258"/>
+        <location filename="../sfos/qml/Translator.qml" line="350"/>
+        <location filename="../sfos/qml/Translator.qml" line="393"/>
+        <location filename="../desktop/qml/Translator.qml" line="255"/>
+        <location filename="../desktop/qml/Translator.qml" line="283"/>
+        <location filename="../desktop/qml/Translator.qml" line="291"/>
+        <location filename="../desktop/qml/Translator.qml" line="296"/>
+        <location filename="../desktop/qml/Translator.qml" line="496"/>
+        <location filename="../desktop/qml/Translator.qml" line="505"/>
         <source>Read</source>
         <translation>Preberi</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="259"/>
+        <location filename="../sfos/qml/Translator.qml" line="319"/>
         <source>Translate to</source>
         <translation>Prevedi v</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="315"/>
+        <location filename="../sfos/qml/Translator.qml" line="375"/>
         <source>Cancel</source>
         <translation>Prekliči</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="315"/>
-        <location filename="../desktop/qml/Translator.qml" line="257"/>
-        <location filename="../desktop/qml/Translator.qml" line="262"/>
-        <location filename="../desktop/qml/Translator.qml" line="267"/>
+        <location filename="../sfos/qml/Translator.qml" line="375"/>
+        <location filename="../desktop/qml/Translator.qml" line="319"/>
+        <location filename="../desktop/qml/Translator.qml" line="324"/>
+        <location filename="../desktop/qml/Translator.qml" line="329"/>
         <source>Translate</source>
         <translation>Prevedi</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="315"/>
+        <location filename="../sfos/qml/Translator.qml" line="392"/>
+        <source>Click to show %1 and %2 options.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/Translator.qml" line="301"/>
+        <location filename="../sfos/qml/Translator.qml" line="375"/>
         <source>Cancelling...</source>
         <translation>Preklic...</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="468"/>
+        <location filename="../desktop/qml/Translator.qml" line="534"/>
         <source>Translate as you type</source>
         <translation>Prevajaj med tipkanjem</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="178"/>
+        <location filename="../desktop/qml/Translator.qml" line="199"/>
         <source>Pick the language to translate from.</source>
         <translation>Izberi jezik, iz katerega želite prevajati.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="287"/>
+        <location filename="../desktop/qml/Translator.qml" line="349"/>
         <source>Switch languages</source>
         <translation>Preklopi med jeziki</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="390"/>
+        <location filename="../desktop/qml/Translator.qml" line="458"/>
         <source>Create one in %1 menu</source>
         <translation>Ustvarite ga v meniju %1</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="101"/>
+        <location filename="../desktop/qml/Translator.qml" line="114"/>
         <source>Text to translate from</source>
         <translation>Besedilo za prevajanje</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="197"/>
-        <location filename="../desktop/qml/Translator.qml" line="389"/>
+        <location filename="../desktop/qml/Translator.qml" line="219"/>
+        <source>Speech to Text model for language to translate from.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="221"/>
+        <location filename="../desktop/qml/Translator.qml" line="457"/>
         <source>This model requires a voice profile.</source>
         <translation>Ta model zahteva glasovni profil.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="198"/>
+        <location filename="../desktop/qml/Translator.qml" line="222"/>
         <source>Create one in %1.</source>
         <translation>Ustvarite ga v %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="198"/>
-        <location filename="../desktop/qml/Translator.qml" line="390"/>
+        <location filename="../desktop/qml/Translator.qml" line="222"/>
+        <location filename="../desktop/qml/Translator.qml" line="458"/>
         <source>Voice profiles</source>
         <translation>Glasovni profili</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="199"/>
+        <location filename="../desktop/qml/Translator.qml" line="223"/>
         <source>Text to Speech model for language to translate from.</source>
         <translation>Model besedila v govor za jezik, iz katerega se prevaja.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="201"/>
-        <location filename="../desktop/qml/Translator.qml" line="393"/>
+        <location filename="../desktop/qml/Translator.qml" line="225"/>
+        <location filename="../desktop/qml/Translator.qml" line="461"/>
         <source>No voice profile</source>
         <translation>Ni glasovnega profila</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="202"/>
-        <location filename="../desktop/qml/Translator.qml" line="394"/>
+        <location filename="../desktop/qml/Translator.qml" line="226"/>
+        <location filename="../desktop/qml/Translator.qml" line="462"/>
         <source>Voice profile</source>
         <translation>Glasovni profil</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="282"/>
+        <location filename="../desktop/qml/Translator.qml" line="291"/>
+        <location filename="../desktop/qml/Translator.qml" line="296"/>
+        <source>Toggle %1/%2</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="344"/>
         <source>Replace the note with translated text and switch languages.</source>
         <translation>Zamenjaj opombo s prevedenim besedilom in zamenjaj jezik.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="294"/>
+        <location filename="../desktop/qml/Translator.qml" line="356"/>
         <source>Add</source>
         <translation>Dodaj</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="301"/>
+        <location filename="../desktop/qml/Translator.qml" line="363"/>
         <source>Add the translated text to the note.</source>
         <translation>Opombi dodaj prevedeno besedilo.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="329"/>
+        <location filename="../desktop/qml/Translator.qml" line="391"/>
         <source>Translated text</source>
         <translation>Prevedeno besedilo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="370"/>
+        <location filename="../desktop/qml/Translator.qml" line="437"/>
         <source>Pick the language to translate into.</source>
         <translation>Izberi jezik za prevod.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="391"/>
+        <location filename="../desktop/qml/Translator.qml" line="459"/>
         <source>Text to Speech model for language to translate into.</source>
         <translation>Model besedila v govor za jezik, v katerega se prevaja.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="148"/>
-        <location filename="../desktop/qml/Translator.qml" line="134"/>
+        <location filename="../sfos/qml/Translator.qml" line="164"/>
+        <location filename="../desktop/qml/Translator.qml" line="149"/>
         <source>Plain text</source>
         <translation>Navadno besedilo</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="154"/>
-        <location filename="../desktop/qml/Translator.qml" line="137"/>
+        <location filename="../sfos/qml/Translator.qml" line="170"/>
+        <location filename="../desktop/qml/Translator.qml" line="152"/>
         <source>SRT Subtitles</source>
         <translation>Podnapisi SRT</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="481"/>
+        <location filename="../desktop/qml/Translator.qml" line="547"/>
         <source>Clean up the text</source>
         <translation>Očisti besedilo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="489"/>
+        <location filename="../desktop/qml/Translator.qml" line="555"/>
         <source>Remove duplicate whitespaces and extra line breaks in the text before translation.</source>
         <translation>Pred prevajanjem odstrani podvojene presledke in odvečne prelome vrstic v besedilu.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="490"/>
+        <location filename="../desktop/qml/Translator.qml" line="556"/>
         <source>If the input text is incorrectly formatted, this option may improve the translation quality.</source>
         <translation>Če je vneseno besedilo nepravilno oblikovano, lahko ta možnost izboljša kakovost prevoda.</translation>
     </message>
@@ -4324,7 +4924,7 @@ izraz)</translation>
     <message>
         <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="102"/>
         <source>Stop</source>
-        <translation>Stop</translation>
+        <translation>Ustavi</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="102"/>
@@ -4342,22 +4942,40 @@ izraz)</translation>
         <translation>Prekliči</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="171"/>
+        <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="175"/>
+        <source>Speech to Text model</source>
+        <translation type="unfinished">Model govora v besedilo</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="176"/>
+        <source>No Speech to Text model</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="188"/>
+        <source>Transcribe audio to text using Speech to Text.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="193"/>
+        <source>Transcribe audio</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>Decode text from audio sample</source>
-        <translation>Dekodiraj besedilo iz vzorca zvoka</translation>
+        <translation type="vanished">Dekodiraj besedilo iz vzorca zvoka</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="174"/>
         <source>Use the current active Speech to Text model to decode text from an audio sample.</source>
-        <translation>Za dekodiranje besedila iz vzorca zvoka uporabite trenutno aktivni model Pretvorbe govora v besedilo.</translation>
+        <translation type="vanished">Za dekodiranje besedila iz vzorca zvoka uporabite trenutno aktivni model Pretvorbe govora v besedilo.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="183"/>
+        <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="205"/>
         <source>Name</source>
         <translation>Ime</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="185"/>
+        <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="207"/>
         <source>This name is already taken</source>
         <translation>To ime je že zasedeno</translation>
     </message>
@@ -4370,12 +4988,12 @@ izraz)</translation>
 <context>
     <name>VoiceImportPage</name>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="154"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="155"/>
         <source>Cancel</source>
         <translation>Prekliči</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="144"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="145"/>
         <source>Create</source>
         <translation>Ustvari</translation>
     </message>
@@ -4400,73 +5018,72 @@ izraz)</translation>
         <translation>Trenutno se kloniranje glasu lahko uporablja v naslednjih modelih:</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="131"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="132"/>
         <source>Help</source>
         <translation>Pomoč</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="180"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="181"/>
         <source>Text decoding has completed!</source>
         <translation>Dekodiranje besedila je končano!</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="196"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="197"/>
         <source>Use a microphone</source>
         <translation>Uporabi mikrofon</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="201"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="202"/>
         <source>Use a voice sample recorded from a microphone.</source>
         <translation>Uporabi glasovni vzorec, posnet z mikrofonom.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="210"/>
         <source>Import from a file</source>
-        <translation>Uvoz iz datoteke</translation>
+        <translation type="vanished">Uvoz iz datoteke</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="215"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="216"/>
         <source>Use a voice sample from an audio file.</source>
         <translation>Uporabi glasovni vzorec iz zvočne datoteke.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="223"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="224"/>
         <source>Clean up audio</source>
         <translation>Očisti zvok</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="230"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="231"/>
         <source>Automatically normalize volume and remove non-speech noise in a microphone recording or imported audio file.</source>
         <translation>Samodejno normaliziraj glasnost in odstrani negovorni šum v posnetku mikrofona ali uvoženi zvočni datoteki.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="347"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="348"/>
         <source>Text spoken in audio sample</source>
         <translation>Besedilo izgovorjeno v vzorcu zvoka</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="370"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="372"/>
         <source>Decode text from audio sample</source>
         <translation>Dekodiraj besedilo iz vzorca zvoka</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="373"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="375"/>
         <source>Use the current active Speech to Text model to decode text from an audio sample.</source>
         <translation>Za dekodiranje besedila iz vzorca zvoka uporabite trenutno aktivni model Pretvorbe govora v besedilo.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="383"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="385"/>
         <source>Name</source>
         <translation>Ime</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="385"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="387"/>
         <source>This name is already taken</source>
         <translation>To ime je že zasedeno</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="95"/>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="241"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="242"/>
         <source>Use the range slider to clip the audio sample to the part containing speech.</source>
         <translation>Uporabi drsnik obsega, da izreže zvočni vzorec na del, ki vsebuje govor.</translation>
     </message>
@@ -4491,12 +5108,12 @@ izraz)</translation>
         <translation>Ustvarite ga lahko s snemanjem vzorca zvoka neposredno iz mikrofona ali z zagotavljanjem zvočne datoteke.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="323"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="324"/>
         <source>Stop</source>
-        <translation>Stop</translation>
+        <translation>Ustavi</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="314"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="315"/>
         <source>Play</source>
         <translation>Predvajaj</translation>
     </message>
@@ -4516,32 +5133,37 @@ izraz)</translation>
         <translation>Podrobnejša navodila o zahtevah za vzorec zvoka najdete v dokumentaciji za določen stroj za pretvorbo besedila v govor.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="333"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="211"/>
+        <source>Import from file</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="334"/>
         <source>Duration: %1 seconds</source>
         <translation>Trajanje: %1 sekund</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="408"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="410"/>
         <source>Open File</source>
         <translation>Odpri datoteko</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="410"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="412"/>
         <source>Audio and video files</source>
         <translation>Avdio in video datoteke</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="411"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="413"/>
         <source>Audio files</source>
         <translation>Avdio datoteke</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="412"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="414"/>
         <source>Video files</source>
         <translation>Video datoteke</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="413"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="415"/>
         <source>All files</source>
         <translation>Vse datoteke</translation>
     </message>
@@ -4549,120 +5171,120 @@ izraz)</translation>
 <context>
     <name>VoiceMgmtPage</name>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="27"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="28"/>
         <source>Voice profiles</source>
         <translation>Glasovni profili</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="86"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="87"/>
         <source>Voice profile</source>
         <translation>Glasovni profil</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="91"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="92"/>
         <source>Voice profile can be defined with an audio sample or text description.</source>
         <translation>Glasovni profil je mogoče definirati z vzorcem zvoka ali besedilnim opisom.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="100"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="101"/>
         <source>Voice Cloning</source>
         <translation>Kloniranje glasu</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="110"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="111"/>
         <source>Allows you to define different speaker characteristics, such as gender, mood or pace.</source>
         <translation>Omogoča vam, da določite različne značilnosti govorca, kot so spol, razpoloženje ali tempo.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="111"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="112"/>
         <source>Voice Text Description</source>
         <translation>Opis glasovnega besedila</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="97"/>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="165"/>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="209"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="98"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="166"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="210"/>
         <source>Audio sample</source>
         <translation>Vzorec zvoka</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="99"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="100"/>
         <source>Allows you to clone someone&apos;s voice.</source>
         <translation>Dovoljuje vam kloniranje glasu osebe.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="100"/>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="111"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="101"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="112"/>
         <source>Can be used in models that support %1.</source>
         <translation>Uporablja se lahko v modelih, ki podpirajo %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="108"/>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="166"/>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="222"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="109"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="167"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="223"/>
         <source>Text voice profile</source>
         <translation>Profil glasovnega sporočila</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="239"/>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="243"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="240"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="244"/>
         <source>Create a new audio sample</source>
         <translation>Ustvari nov vzorec zvoka</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="245"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="246"/>
         <source>Create a new text voice profile</source>
         <translation>Ustvari nov profil za besedilni glas</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="258"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="259"/>
         <source>Help</source>
         <translation>Pomoč</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="280"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="281"/>
         <source>Close</source>
         <translation>Zapri</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="334"/>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="436"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="335"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="437"/>
         <source>Edit</source>
         <translation>Uredi</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="345"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="346"/>
         <source>Clone</source>
         <translation>Kloniraj</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="360"/>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="452"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="361"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="453"/>
         <source>Delete</source>
         <translation>Izbriši</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="403"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="404"/>
         <source>Edit the audio sample and set the missing text.</source>
         <translation>Uredi vzorec zvoka in nastavi manjkajoče besedilo.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="421"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="422"/>
         <source>Stop</source>
-        <translation>Stop</translation>
+        <translation>Ustavi</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="421"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="422"/>
         <source>Play</source>
         <translation>Predvajaj</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="469"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="470"/>
         <source>You haven&apos;t created any voice profile yet.</source>
         <translation>Niste še ustvarili nobenega glasovnega profila.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="470"/>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="471"/>
         <source>Use %1 to make a new one.</source>
         <translation>Uporabi %1, da ustvarite novo.</translation>
     </message>
@@ -4688,6 +5310,11 @@ izraz)</translation>
         <location filename="../desktop/qml/VoicePromptEditPage.qml" line="80"/>
         <source>Use emotions: %1, %2, %3, %4</source>
         <translation>Uporabite čustvenčke: %1, %2, %3, %4</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="89"/>
+        <source>Currently, text voice profiles can be used only in %1 and %2 models.</source>
+        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoicePromptEditPage.qml" line="90"/>
@@ -4720,37 +5347,36 @@ izraz)</translation>
         <translation>Za zagotovitev doslednosti govorcev med generacijami vključite ime govorca.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="89"/>
         <source>Currently, text voice profiles can be used only in %1 models.</source>
-        <translation>Trenutno je mogoče profile za besedilni glas uporabljati samo v %1 modelih.</translation>
+        <translation type="vanished">Trenutno je mogoče profile za besedilni glas uporabljati samo v %1 modelih.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="118"/>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="119"/>
         <source>Help</source>
         <translation>Pomoč</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="131"/>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="132"/>
         <source>Save</source>
         <translation>Shrani</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="141"/>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="142"/>
         <source>Cancel</source>
         <translation>Prekliči</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="159"/>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="160"/>
         <source>Description</source>
         <translation>Opis</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="174"/>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="176"/>
         <source>Name</source>
         <translation>Ime</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="176"/>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="178"/>
         <source>This name is already taken</source>
         <translation>To ime je že zasedeno</translation>
     </message>
@@ -4776,7 +5402,7 @@ izraz)</translation>
     <message>
         <location filename="../desktop/qml/VoiceRecordPage.qml" line="54"/>
         <source>Stop</source>
-        <translation>Stop</translation>
+        <translation>Ustavi</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceRecordPage.qml" line="73"/>
@@ -4787,550 +5413,550 @@ izraz)</translation>
 <context>
     <name>dsnote_app</name>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="4610"/>
+        <location filename="../src/dsnote_app.cpp" line="5408"/>
         <source>Audio</source>
         <translation>Avdio</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="4613"/>
+        <location filename="../src/dsnote_app.cpp" line="5411"/>
         <source>Video</source>
         <translation>Video</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="4616"/>
+        <location filename="../src/dsnote_app.cpp" line="5414"/>
         <source>Subtitles</source>
         <translation>Podnapisi</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="4625"/>
+        <location filename="../src/dsnote_app.cpp" line="5423"/>
         <source>Unnamed stream</source>
         <translation>Neimenovan tok</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="4866"/>
+        <location filename="../src/dsnote_app.cpp" line="5680"/>
         <source>Show</source>
         <translation>Prikaži</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="5052"/>
-        <location filename="../src/dsnote_app.cpp" line="5099"/>
+        <location filename="../src/dsnote_app.cpp" line="5906"/>
+        <location filename="../src/dsnote_app.cpp" line="5969"/>
         <source>Global keyboard shortcuts</source>
         <translation>Globalne bližnjice na tipkovnici</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="5037"/>
-        <location filename="../src/dsnote_app.cpp" line="5103"/>
+        <location filename="../src/dsnote_app.cpp" line="5891"/>
+        <location filename="../src/dsnote_app.cpp" line="5975"/>
         <source>Insert text to active window</source>
         <translation>Vstavi besedilo v aktivno okno</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="5715"/>
+        <location filename="../src/dsnote_app.cpp" line="6655"/>
         <source>Voice</source>
         <translation>Glas</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6011"/>
-        <location filename="../src/dsnote_app.cpp" line="6036"/>
+        <location filename="../src/dsnote_app.cpp" line="6959"/>
+        <location filename="../src/dsnote_app.cpp" line="6984"/>
         <source>Auto</source>
-        <translation>Avto</translation>
+        <translation>Samodejno</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6095"/>
+        <location filename="../src/dsnote_app.cpp" line="7043"/>
         <source>English</source>
         <translation>angleščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6096"/>
+        <location filename="../src/dsnote_app.cpp" line="7044"/>
         <source>Chinese</source>
         <translation>kitajščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6097"/>
+        <location filename="../src/dsnote_app.cpp" line="7045"/>
         <source>German</source>
         <translation>nemščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6098"/>
+        <location filename="../src/dsnote_app.cpp" line="7046"/>
         <source>Spanish</source>
         <translation>španščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6099"/>
+        <location filename="../src/dsnote_app.cpp" line="7047"/>
         <source>Russian</source>
         <translation>ruščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6100"/>
+        <location filename="../src/dsnote_app.cpp" line="7048"/>
         <source>Korean</source>
         <translation>korejščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6101"/>
+        <location filename="../src/dsnote_app.cpp" line="7049"/>
         <source>French</source>
         <translation>francoščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6102"/>
+        <location filename="../src/dsnote_app.cpp" line="7050"/>
         <source>Japanese</source>
         <translation>japonščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6103"/>
+        <location filename="../src/dsnote_app.cpp" line="7051"/>
         <source>Portuguese</source>
         <translation>portugalščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6104"/>
+        <location filename="../src/dsnote_app.cpp" line="7052"/>
         <source>Turkish</source>
         <translation>turščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6105"/>
+        <location filename="../src/dsnote_app.cpp" line="7053"/>
         <source>Polish</source>
         <translation>poljščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6106"/>
+        <location filename="../src/dsnote_app.cpp" line="7054"/>
         <source>Catalan</source>
         <translation>katalonščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6107"/>
+        <location filename="../src/dsnote_app.cpp" line="7055"/>
         <source>Dutch</source>
         <translation>nizozemščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6108"/>
+        <location filename="../src/dsnote_app.cpp" line="7056"/>
         <source>Arabic</source>
         <translation>arabščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6109"/>
+        <location filename="../src/dsnote_app.cpp" line="7057"/>
         <source>Swedish</source>
         <translation>švedščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6110"/>
+        <location filename="../src/dsnote_app.cpp" line="7058"/>
         <source>Italian</source>
         <translation>italijanščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6111"/>
+        <location filename="../src/dsnote_app.cpp" line="7059"/>
         <source>Indonesian</source>
         <translation>indonezijščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6112"/>
+        <location filename="../src/dsnote_app.cpp" line="7060"/>
         <source>Hindi</source>
-        <translation>Hindi</translation>
+        <translation>hindi</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6113"/>
+        <location filename="../src/dsnote_app.cpp" line="7061"/>
         <source>Finnish</source>
         <translation>finščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6114"/>
+        <location filename="../src/dsnote_app.cpp" line="7062"/>
         <source>Vietnamese</source>
         <translation>vietnamščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6115"/>
+        <location filename="../src/dsnote_app.cpp" line="7063"/>
         <source>Hebrew</source>
         <translation>hebrejščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6116"/>
+        <location filename="../src/dsnote_app.cpp" line="7064"/>
         <source>Ukrainian</source>
         <translation>ukrajinščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6117"/>
+        <location filename="../src/dsnote_app.cpp" line="7065"/>
         <source>Greek</source>
         <translation>grščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6118"/>
+        <location filename="../src/dsnote_app.cpp" line="7066"/>
         <source>Malay</source>
         <translation>malajščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6119"/>
+        <location filename="../src/dsnote_app.cpp" line="7067"/>
         <source>Czech</source>
         <translation>češčina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6120"/>
+        <location filename="../src/dsnote_app.cpp" line="7068"/>
         <source>Romanian</source>
         <translation>romunščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6121"/>
+        <location filename="../src/dsnote_app.cpp" line="7069"/>
         <source>Danish</source>
         <translation>danščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6122"/>
+        <location filename="../src/dsnote_app.cpp" line="7070"/>
         <source>Hungarian</source>
         <translation>madžarščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6123"/>
+        <location filename="../src/dsnote_app.cpp" line="7071"/>
         <source>Tamil</source>
         <translation>tamilščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6124"/>
+        <location filename="../src/dsnote_app.cpp" line="7072"/>
         <source>Norwegian</source>
         <translation>norveščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6125"/>
+        <location filename="../src/dsnote_app.cpp" line="7073"/>
         <source>Thai</source>
         <translation>tajščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6126"/>
+        <location filename="../src/dsnote_app.cpp" line="7074"/>
         <source>Urdu</source>
         <translation>urdu</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6127"/>
+        <location filename="../src/dsnote_app.cpp" line="7075"/>
         <source>Croatian</source>
         <translation>hrvaščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6128"/>
+        <location filename="../src/dsnote_app.cpp" line="7076"/>
         <source>Bulgarian</source>
         <translation>bolgarščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6129"/>
+        <location filename="../src/dsnote_app.cpp" line="7077"/>
         <source>Lithuanian</source>
         <translation>litovščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6130"/>
+        <location filename="../src/dsnote_app.cpp" line="7078"/>
         <source>Latin</source>
         <translation>latinščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6131"/>
+        <location filename="../src/dsnote_app.cpp" line="7079"/>
         <source>Maori</source>
         <translation>maorščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6132"/>
+        <location filename="../src/dsnote_app.cpp" line="7080"/>
         <source>Malayalam</source>
         <translation>malajalamščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6133"/>
+        <location filename="../src/dsnote_app.cpp" line="7081"/>
         <source>Welsh</source>
         <translation>valižanščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6134"/>
+        <location filename="../src/dsnote_app.cpp" line="7082"/>
         <source>Slovak</source>
         <translation>slovaščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6135"/>
+        <location filename="../src/dsnote_app.cpp" line="7083"/>
         <source>Telugu</source>
         <translation>telugu</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6136"/>
+        <location filename="../src/dsnote_app.cpp" line="7084"/>
         <source>Persian</source>
         <translation>perzijščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6137"/>
+        <location filename="../src/dsnote_app.cpp" line="7085"/>
         <source>Latvian</source>
         <translation>latvijščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6138"/>
+        <location filename="../src/dsnote_app.cpp" line="7086"/>
         <source>Bengali</source>
         <translation>bengalščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6139"/>
+        <location filename="../src/dsnote_app.cpp" line="7087"/>
         <source>Serbian</source>
         <translation>srbščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6140"/>
+        <location filename="../src/dsnote_app.cpp" line="7088"/>
         <source>Azerbaijani</source>
         <translation>azerbajdžanski</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6141"/>
+        <location filename="../src/dsnote_app.cpp" line="7089"/>
         <source>Slovenian</source>
         <translation>slovenščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6142"/>
+        <location filename="../src/dsnote_app.cpp" line="7090"/>
         <source>Kannada</source>
         <translation>Kannada</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6143"/>
+        <location filename="../src/dsnote_app.cpp" line="7091"/>
         <source>Estonian</source>
         <translation>estonščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6144"/>
+        <location filename="../src/dsnote_app.cpp" line="7092"/>
         <source>Macedonian</source>
         <translation>makedonščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6145"/>
+        <location filename="../src/dsnote_app.cpp" line="7093"/>
         <source>Breton</source>
         <translation>bretonščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6146"/>
+        <location filename="../src/dsnote_app.cpp" line="7094"/>
         <source>Basque</source>
         <translation>baskovščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6147"/>
+        <location filename="../src/dsnote_app.cpp" line="7095"/>
         <source>Icelandic</source>
         <translation>islandščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6148"/>
+        <location filename="../src/dsnote_app.cpp" line="7096"/>
         <source>Armenian</source>
         <translation>armenščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6149"/>
+        <location filename="../src/dsnote_app.cpp" line="7097"/>
         <source>Nepali</source>
         <translation>nepalščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6150"/>
+        <location filename="../src/dsnote_app.cpp" line="7098"/>
         <source>Mongolian</source>
         <translation>mongolščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6151"/>
+        <location filename="../src/dsnote_app.cpp" line="7099"/>
         <source>Bosnian</source>
         <translation>bosanščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6152"/>
+        <location filename="../src/dsnote_app.cpp" line="7100"/>
         <source>Kazakh</source>
         <translation>Kazahstan</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6153"/>
+        <location filename="../src/dsnote_app.cpp" line="7101"/>
         <source>Albanian</source>
         <translation>albanščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6154"/>
+        <location filename="../src/dsnote_app.cpp" line="7102"/>
         <source>Swahili</source>
         <translation>Svahili</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6155"/>
+        <location filename="../src/dsnote_app.cpp" line="7103"/>
         <source>Galician</source>
         <translation>galicijščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6156"/>
+        <location filename="../src/dsnote_app.cpp" line="7104"/>
         <source>Marathi</source>
         <translation>maratščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6157"/>
+        <location filename="../src/dsnote_app.cpp" line="7105"/>
         <source>Punjabi</source>
         <translation>pandžabščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6158"/>
+        <location filename="../src/dsnote_app.cpp" line="7106"/>
         <source>Sinhala</source>
         <translation>singalščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6159"/>
+        <location filename="../src/dsnote_app.cpp" line="7107"/>
         <source>Khmer</source>
         <translation>kmerščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6160"/>
+        <location filename="../src/dsnote_app.cpp" line="7108"/>
         <source>Shona</source>
         <translation>Shona</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6161"/>
+        <location filename="../src/dsnote_app.cpp" line="7109"/>
         <source>Yoruba</source>
         <translation>Joruba</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6162"/>
+        <location filename="../src/dsnote_app.cpp" line="7110"/>
         <source>Somali</source>
         <translation>Somali</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6163"/>
+        <location filename="../src/dsnote_app.cpp" line="7111"/>
         <source>Afrikaans</source>
         <translation>afrikanščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6164"/>
+        <location filename="../src/dsnote_app.cpp" line="7112"/>
         <source>Occitan</source>
         <translation>okcitanščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6165"/>
+        <location filename="../src/dsnote_app.cpp" line="7113"/>
         <source>Georgian</source>
         <translation>gruzijščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6166"/>
+        <location filename="../src/dsnote_app.cpp" line="7114"/>
         <source>Belarusian</source>
         <translation>beloruščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6167"/>
+        <location filename="../src/dsnote_app.cpp" line="7115"/>
         <source>Tajik</source>
         <translation>tadžikistanski</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6168"/>
+        <location filename="../src/dsnote_app.cpp" line="7116"/>
         <source>Sindhi</source>
         <translation>Sindhi</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6169"/>
+        <location filename="../src/dsnote_app.cpp" line="7117"/>
         <source>Gujarati</source>
         <translation>gudžaratščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6170"/>
+        <location filename="../src/dsnote_app.cpp" line="7118"/>
         <source>Amharic</source>
         <translation>amharščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6171"/>
+        <location filename="../src/dsnote_app.cpp" line="7119"/>
         <source>Yiddish</source>
         <translation>Jidiš</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6172"/>
+        <location filename="../src/dsnote_app.cpp" line="7120"/>
         <source>Lao</source>
         <translation>Lao</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6173"/>
+        <location filename="../src/dsnote_app.cpp" line="7121"/>
         <source>Uzbek</source>
         <translation>uzbeščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6174"/>
+        <location filename="../src/dsnote_app.cpp" line="7122"/>
         <source>Faroese</source>
         <translation>ferščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6175"/>
+        <location filename="../src/dsnote_app.cpp" line="7123"/>
         <source>Haitian creole</source>
         <translation>Haitijska kreolščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6176"/>
+        <location filename="../src/dsnote_app.cpp" line="7124"/>
         <source>Pashto</source>
         <translation>Pašto</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6177"/>
+        <location filename="../src/dsnote_app.cpp" line="7125"/>
         <source>Turkmen</source>
         <translation>turkmenščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6178"/>
+        <location filename="../src/dsnote_app.cpp" line="7126"/>
         <source>Nynorsk</source>
         <translation>Nynorsk</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6179"/>
+        <location filename="../src/dsnote_app.cpp" line="7127"/>
         <source>Maltese</source>
         <translation>malteščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6180"/>
+        <location filename="../src/dsnote_app.cpp" line="7128"/>
         <source>Sanskrit</source>
         <translation>Sanskrt</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6181"/>
+        <location filename="../src/dsnote_app.cpp" line="7129"/>
         <source>Luxembourgish</source>
         <translation>luksemburščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6182"/>
+        <location filename="../src/dsnote_app.cpp" line="7130"/>
         <source>Myanmar</source>
         <translation>mjanmarščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6183"/>
+        <location filename="../src/dsnote_app.cpp" line="7131"/>
         <source>Tibetan</source>
         <translation>tibetanščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6184"/>
+        <location filename="../src/dsnote_app.cpp" line="7132"/>
         <source>Tagalog</source>
         <translation>Tagalog</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6185"/>
+        <location filename="../src/dsnote_app.cpp" line="7133"/>
         <source>Malagasy</source>
         <translation>malgaščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6186"/>
+        <location filename="../src/dsnote_app.cpp" line="7134"/>
         <source>Assamese</source>
         <translation>asamščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6187"/>
+        <location filename="../src/dsnote_app.cpp" line="7135"/>
         <source>Tatar</source>
         <translation>tatarščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6188"/>
+        <location filename="../src/dsnote_app.cpp" line="7136"/>
         <source>Hawaiian</source>
         <translation>havajščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6189"/>
+        <location filename="../src/dsnote_app.cpp" line="7137"/>
         <source>Lingala</source>
         <translation>Lingala</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6190"/>
+        <location filename="../src/dsnote_app.cpp" line="7138"/>
         <source>Hausa</source>
         <translation>Hausa</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6191"/>
+        <location filename="../src/dsnote_app.cpp" line="7139"/>
         <source>Bashkir</source>
         <translation>Baškir</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6192"/>
+        <location filename="../src/dsnote_app.cpp" line="7140"/>
         <source>Javanese</source>
         <translation>javanščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6193"/>
+        <location filename="../src/dsnote_app.cpp" line="7141"/>
         <source>Sundanese</source>
         <translation>sundanščina</translation>
     </message>
     <message>
-        <location filename="../src/dsnote_app.cpp" line="6194"/>
+        <location filename="../src/dsnote_app.cpp" line="7142"/>
         <source>Cantonese</source>
         <translation>kantonščina</translation>
     </message>
@@ -5338,334 +5964,357 @@ izraz)</translation>
 <context>
     <name>main</name>
     <message>
-        <location filename="../sfos/qml/main.qml" line="412"/>
-        <location filename="../desktop/qml/main.qml" line="642"/>
+        <location filename="../sfos/qml/main.qml" line="455"/>
+        <location filename="../desktop/qml/main.qml" line="670"/>
         <source>Error: Translator model has not been set up yet.</source>
         <translation>Napaka: model prevajalnika še ni nastavljen.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="349"/>
-        <location filename="../desktop/qml/main.qml" line="541"/>
+        <location filename="../sfos/qml/main.qml" line="389"/>
+        <location filename="../desktop/qml/main.qml" line="566"/>
         <source>The model download is complete!</source>
         <translation>Prenos modela je končan!</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="301"/>
         <source>To switch between %1 and %2 modes use option in pull-down menu.</source>
-        <translation>Za preklop med načinoma %1 in %2 uporabite možnost v spustnem meniju.</translation>
+        <translation type="vanished">Za preklop med načinoma %1 in %2 uporabite možnost v spustnem meniju.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="197"/>
-        <location filename="../sfos/qml/main.qml" line="302"/>
+        <location filename="../sfos/qml/main.qml" line="194"/>
+        <location filename="../sfos/qml/main.qml" line="327"/>
         <source>Notepad</source>
         <translation>Beležnica</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="222"/>
-        <location filename="../sfos/qml/main.qml" line="302"/>
+        <location filename="../sfos/qml/main.qml" line="219"/>
+        <location filename="../sfos/qml/main.qml" line="327"/>
         <source>Translator</source>
         <translation>Prevajalec</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="350"/>
-        <location filename="../desktop/qml/main.qml" line="542"/>
+        <location filename="../sfos/qml/main.qml" line="302"/>
+        <source>Go to the %1 to download models for the languages you intend to use.</source>
+        <translation type="unfinished">Pojdite na %1, da prenesete modele za jezike, ki jih nameravate uporabljati.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/main.qml" line="303"/>
+        <source>Languages and Models</source>
+        <translation type="unfinished">Jeziki in modeli</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/main.qml" line="326"/>
+        <source>Swipe left or right to switch between %1 and %2.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/main.qml" line="390"/>
+        <location filename="../desktop/qml/main.qml" line="567"/>
         <source>Error: Couldn&apos;t download the model file.</source>
         <translation>Napaka: ni bilo mogoče prenesti datoteke modela.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="355"/>
-        <location filename="../desktop/qml/main.qml" line="563"/>
+        <location filename="../sfos/qml/main.qml" line="395"/>
+        <location filename="../desktop/qml/main.qml" line="588"/>
         <source>Copied!</source>
         <translation>Kopirano!</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="356"/>
-        <location filename="../desktop/qml/main.qml" line="564"/>
+        <location filename="../sfos/qml/main.qml" line="396"/>
+        <location filename="../sfos/qml/main.qml" line="397"/>
+        <location filename="../desktop/qml/main.qml" line="589"/>
+        <location filename="../desktop/qml/main.qml" line="590"/>
         <source>Import from the file is complete!</source>
         <translation>Uvoz iz datoteke je končan!</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="357"/>
-        <location filename="../desktop/qml/main.qml" line="565"/>
+        <location filename="../sfos/qml/main.qml" line="398"/>
+        <location filename="../sfos/qml/main.qml" line="399"/>
+        <location filename="../desktop/qml/main.qml" line="591"/>
+        <location filename="../desktop/qml/main.qml" line="592"/>
         <source>Export to file is complete!</source>
         <translation>Izvoz v datoteko je končan!</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="370"/>
-        <location filename="../desktop/qml/main.qml" line="597"/>
+        <location filename="../sfos/qml/main.qml" line="400"/>
+        <location filename="../desktop/qml/main.qml" line="593"/>
+        <source>The text conversion is complete!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/main.qml" line="413"/>
+        <location filename="../desktop/qml/main.qml" line="625"/>
         <source>Error: Audio file processing has failed.</source>
         <translation>Napaka: obdelava zvočne datoteke ni uspela.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="373"/>
-        <location filename="../desktop/qml/main.qml" line="600"/>
+        <location filename="../sfos/qml/main.qml" line="416"/>
+        <location filename="../desktop/qml/main.qml" line="628"/>
         <source>Error: Couldn&apos;t access Microphone.</source>
         <translation>Napaka: ni bilo mogoče dostopati do mikrofona.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="376"/>
-        <location filename="../desktop/qml/main.qml" line="603"/>
+        <location filename="../sfos/qml/main.qml" line="419"/>
+        <location filename="../desktop/qml/main.qml" line="631"/>
         <source>Error: Speech to Text engine initialization has failed.</source>
         <translation>Napaka: Inicializacija mehanizma govora v besedilo ni uspela.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="379"/>
-        <location filename="../desktop/qml/main.qml" line="606"/>
+        <location filename="../sfos/qml/main.qml" line="422"/>
+        <location filename="../desktop/qml/main.qml" line="634"/>
         <source>Error: Text to Speech engine initialization has failed.</source>
         <translation>Napaka: Inicializacija mehanizma za pretvorbo besedila v govor ni uspela.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="382"/>
-        <location filename="../desktop/qml/main.qml" line="609"/>
+        <location filename="../sfos/qml/main.qml" line="425"/>
+        <location filename="../desktop/qml/main.qml" line="637"/>
         <source>Error: Translation engine initialization has failed.</source>
         <translation>Napaka: Inicializacija mehanizma za prevajanje ni uspela.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="397"/>
-        <location filename="../desktop/qml/main.qml" line="627"/>
+        <location filename="../sfos/qml/main.qml" line="440"/>
+        <location filename="../desktop/qml/main.qml" line="655"/>
         <source>Error: Couldn&apos;t import. Failed to download the URL.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="400"/>
-        <location filename="../desktop/qml/main.qml" line="630"/>
+        <location filename="../sfos/qml/main.qml" line="443"/>
+        <location filename="../desktop/qml/main.qml" line="658"/>
         <source>Error: Couldn&apos;t import. The URL has no text content.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="403"/>
-        <location filename="../desktop/qml/main.qml" line="633"/>
+        <location filename="../sfos/qml/main.qml" line="446"/>
+        <location filename="../desktop/qml/main.qml" line="661"/>
         <source>Error: Couldn&apos;t import the URL.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="406"/>
-        <location filename="../desktop/qml/main.qml" line="636"/>
+        <location filename="../sfos/qml/main.qml" line="449"/>
+        <location filename="../desktop/qml/main.qml" line="664"/>
         <source>Error: Speech to Text model has not been set up yet.</source>
         <translation>Napaka: Model govora v besedilo še ni bil nastavljen.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="409"/>
-        <location filename="../desktop/qml/main.qml" line="639"/>
+        <location filename="../sfos/qml/main.qml" line="452"/>
+        <location filename="../desktop/qml/main.qml" line="667"/>
         <source>Error: Text to Speech model has not been set up yet.</source>
         <translation>Napaka: model Besedila v govor še ni nastavljen.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="418"/>
-        <location filename="../desktop/qml/main.qml" line="648"/>
+        <location filename="../sfos/qml/main.qml" line="461"/>
+        <location filename="../desktop/qml/main.qml" line="676"/>
         <source>Error: An unknown problem has occurred.</source>
         <translation>Napaka: Prišlo je do neznane težave.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="385"/>
-        <location filename="../desktop/qml/main.qml" line="612"/>
+        <location filename="../sfos/qml/main.qml" line="428"/>
+        <location filename="../desktop/qml/main.qml" line="640"/>
         <source>Error: Not all text has been translated.</source>
         <translation>Napaka: Vse besedilo ni bilo prevedeno.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="388"/>
-        <location filename="../desktop/qml/main.qml" line="618"/>
+        <location filename="../sfos/qml/main.qml" line="431"/>
+        <location filename="../desktop/qml/main.qml" line="646"/>
         <source>Error: Couldn&apos;t export to the file.</source>
         <translation>Napaka: Ni bilo mogoče izvoziti v datoteko.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="391"/>
-        <location filename="../desktop/qml/main.qml" line="621"/>
+        <location filename="../sfos/qml/main.qml" line="434"/>
+        <location filename="../desktop/qml/main.qml" line="649"/>
         <source>Error: Couldn&apos;t import the file.</source>
         <translation>Napaka: Datoteke ni bilo mogoče uvoziti.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="394"/>
-        <location filename="../desktop/qml/main.qml" line="624"/>
+        <location filename="../sfos/qml/main.qml" line="437"/>
+        <location filename="../desktop/qml/main.qml" line="652"/>
         <source>Error: Couldn&apos;t import. The file does not contain audio or subtitles.</source>
         <translation>Napaka: Ni bilo mogoče uvoziti. Datoteka ne vsebuje zvoka ali podnapisov.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/main.qml" line="415"/>
-        <location filename="../desktop/qml/main.qml" line="645"/>
+        <location filename="../sfos/qml/main.qml" line="458"/>
+        <location filename="../desktop/qml/main.qml" line="673"/>
         <source>Error: Couldn&apos;t download a licence.</source>
         <translation>Napaka: Ni bilo mogoče prenesti licence.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="144"/>
+        <location filename="../desktop/qml/main.qml" line="147"/>
         <source>Getting ready, please wait...</source>
-        <translation>Priprava, počakajte...</translation>
+        <translation>Priprava, počakajte ...</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="146"/>
+        <location filename="../desktop/qml/main.qml" line="149"/>
         <source>Processing, please wait...</source>
-        <translation>Obdelava, počakajte...</translation>
+        <translation>Obdelava, počakajte ...</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="148"/>
+        <location filename="../desktop/qml/main.qml" line="151"/>
         <source>Reading a note...</source>
-        <translation>Branje opombe...</translation>
+        <translation>Branje opombe ...</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="150"/>
+        <location filename="../desktop/qml/main.qml" line="153"/>
         <source>Reading is paused.</source>
         <translation>Branje je zaustavljeno.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="153"/>
-        <location filename="../desktop/qml/main.qml" line="155"/>
+        <location filename="../desktop/qml/main.qml" line="156"/>
+        <location filename="../desktop/qml/main.qml" line="158"/>
         <source>Say something...</source>
-        <translation>Povejte nekaj...</translation>
+        <translation>Povejte nekaj ...</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="216"/>
-        <location filename="../desktop/qml/main.qml" line="221"/>
-        <location filename="../desktop/qml/main.qml" line="227"/>
+        <location filename="../desktop/qml/main.qml" line="239"/>
+        <location filename="../desktop/qml/main.qml" line="244"/>
+        <location filename="../desktop/qml/main.qml" line="250"/>
         <source>Audio sample</source>
         <translation>Vzorec zvoka</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="221"/>
+        <location filename="../desktop/qml/main.qml" line="244"/>
         <source>The selected model supports voice cloning. Create an %1 to clone someone&apos;s voice.</source>
         <translation>Izbrani model podpira kloniranje glasu. Ustvarite %1 za kloniranje glasu nekoga.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="227"/>
-        <location filename="../desktop/qml/main.qml" line="247"/>
+        <location filename="../desktop/qml/main.qml" line="250"/>
+        <location filename="../desktop/qml/main.qml" line="270"/>
         <source>You can make a new %1 in the %2 menu.</source>
         <translation>Nov %1 lahko ustvarite v meniju %2.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="227"/>
-        <location filename="../desktop/qml/main.qml" line="247"/>
+        <location filename="../desktop/qml/main.qml" line="250"/>
+        <location filename="../desktop/qml/main.qml" line="270"/>
         <source>Voice profiles</source>
         <translation>Glasovni profili</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="236"/>
-        <location filename="../desktop/qml/main.qml" line="247"/>
+        <location filename="../desktop/qml/main.qml" line="259"/>
+        <location filename="../desktop/qml/main.qml" line="270"/>
         <source>Text voice profile</source>
         <translation>Besedilni profil glasu</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="241"/>
+        <location filename="../desktop/qml/main.qml" line="264"/>
         <source>The selected model supports the voice characteristics defined in the text description.</source>
         <translation>Izbrani model podpira glasovne značilnosti, opredeljene v besedilnem opisu.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="269"/>
+        <location filename="../desktop/qml/main.qml" line="293"/>
         <source>Cancel</source>
         <translation>Prekliči</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="270"/>
+        <location filename="../desktop/qml/main.qml" line="294"/>
         <source>Delete</source>
         <translation>Izbriši</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="271"/>
+        <location filename="../desktop/qml/main.qml" line="295"/>
         <source>Download</source>
         <translation>Prenesi</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="272"/>
+        <location filename="../desktop/qml/main.qml" line="296"/>
         <source>Read</source>
         <translation>Preberi</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="273"/>
+        <location filename="../desktop/qml/main.qml" line="297"/>
         <source>Listen</source>
         <translation>Poslušaj</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="274"/>
+        <location filename="../desktop/qml/main.qml" line="298"/>
         <source>Enable</source>
         <translation>Omogoči</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="275"/>
+        <location filename="../desktop/qml/main.qml" line="299"/>
         <source>Disable</source>
         <translation>Onemogoči</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="276"/>
+        <location filename="../desktop/qml/main.qml" line="300"/>
         <source>Stop</source>
-        <translation>Stop</translation>
+        <translation>Ustavi</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="277"/>
+        <location filename="../desktop/qml/main.qml" line="301"/>
         <source>Start</source>
         <translation>Začetek</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="315"/>
+        <location filename="../desktop/qml/main.qml" line="339"/>
         <source>Both %1 and %2 GPU acceleration add-ons are installed, which is not optimal. Uninstall one of them.</source>
         <translation>Nameščena sta oba dodatka za pospeševanje grafične kartice %1 in %2, kar ni optimalno. Odnamestite enega od njiju.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="325"/>
-        <location filename="../desktop/qml/main.qml" line="336"/>
+        <location filename="../desktop/qml/main.qml" line="349"/>
+        <location filename="../desktop/qml/main.qml" line="360"/>
         <source>This version of %1 is not compatible with the installed %2 GPU acceleration add-on.</source>
         <translation>Ta različica %1 ni združljiva z nameščenim dodatkom za pospeševanje GPE %2.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="328"/>
-        <location filename="../desktop/qml/main.qml" line="339"/>
+        <location filename="../desktop/qml/main.qml" line="352"/>
+        <location filename="../desktop/qml/main.qml" line="363"/>
         <source>The required version of the add-on is %1.</source>
         <translation>Zahtevana različica dodatka je %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="357"/>
+        <location filename="../desktop/qml/main.qml" line="381"/>
         <source>Both %1 and %2 graphics cards have been detected.</source>
         <translation>Zaznani sta bili grafični kartici %1 in %2.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="359"/>
+        <location filename="../desktop/qml/main.qml" line="383"/>
         <source>%1 graphics card has been detected.</source>
         <translation>Zaznana je bila grafična kartica %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="361"/>
+        <location filename="../desktop/qml/main.qml" line="385"/>
         <source>To add GPU acceleration support, install the additional Flatpak add-on.</source>
         <translation>Če želite dodati podporo za pospeševanje GPE-ja, namestite dodatek v Flatpaku.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="364"/>
+        <location filename="../desktop/qml/main.qml" line="388"/>
         <source>Click to see instructions for installing the add-on.</source>
         <translation>Kliknite za ogled navodil za namestitev dodatka.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="366"/>
+        <location filename="../desktop/qml/main.qml" line="390"/>
         <source>Install</source>
         <translation>Namesti</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="386"/>
+        <location filename="../desktop/qml/main.qml" line="410"/>
         <source>To speed up processing, enable hardware acceleration in the settings.</source>
         <translation>Za pospešitev obdelave omogočite strojno pospeševanje v nastavitvah.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="397"/>
+        <location filename="../desktop/qml/main.qml" line="422"/>
         <source>Most likely, %1 kernel module has not been fully initialized.</source>
         <translation>Najverjetneje modul jedra %1 ni bil v celoti inicializiran.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="398"/>
+        <location filename="../desktop/qml/main.qml" line="423"/>
         <source>Try executing %1 before running Speech Note.</source>
         <translation>Poskusite izvesti %1, preden zaženete Speech Note.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="523"/>
+        <location filename="../desktop/qml/main.qml" line="548"/>
         <source>Restart the application to apply changes.</source>
         <translation>Znova zaženite aplikacijo, da uveljavite spremembe.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="566"/>
         <source>Text repair is complete!</source>
-        <translation>Popravilo besedila je končano!</translation>
+        <translation type="vanished">Popravilo besedila je končano!</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="576"/>
+        <location filename="../desktop/qml/main.qml" line="603"/>
         <source>Text copied to clipboard!</source>
         <translation>Besedilo kopirano v odložišče!</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/main.qml" line="615"/>
+        <location filename="../desktop/qml/main.qml" line="643"/>
         <source>Error: Couldn&apos;t repair the text.</source>
         <translation>Napaka: Besedila ni bilo mogoče popraviti.</translation>
     </message>
@@ -5675,7 +6324,7 @@ izraz)</translation>
     <message>
         <location filename="../src/models_manager.cpp" line="1414"/>
         <location filename="../src/models_manager.cpp" line="1423"/>
-        <location filename="../src/models_manager.cpp" line="2166"/>
+        <location filename="../src/models_manager.cpp" line="2171"/>
         <source>Auto detected</source>
         <translation>Samodejno zaznano</translation>
     </message>
@@ -5683,44 +6332,44 @@ izraz)</translation>
 <context>
     <name>settings</name>
     <message>
-        <location filename="../src/settings.cpp" line="863"/>
+        <location filename="../src/settings.cpp" line="1039"/>
         <source>Speech notes</source>
         <translation>Govorni zapiski</translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1330"/>
+        <location filename="../src/settings.cpp" line="1494"/>
         <source>Don&apos;t force any style</source>
         <translation>Ne vsiljuj nobenega sloga</translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="1601"/>
+        <location filename="../src/settings.cpp" line="1888"/>
         <source>Auto</source>
-        <translation>Avto</translation>
+        <translation>Samodejno</translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="2580"/>
+        <location filename="../src/settings.cpp" line="2916"/>
         <source>Example: Replace &quot;%1&quot; with &quot;%2&quot; and start the next word with a capital letter</source>
         <translation>Primer: Zamenjaj &quot;%1&quot; z &quot;%2&quot; in začni naslednjo besedo z veliko začetnico</translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="2594"/>
+        <location filename="../src/settings.cpp" line="2931"/>
         <source>Example: Replace &quot;%1&quot; with &quot;%2&quot; and start the next word with a lowercase letter</source>
         <translation>Primer: Zamenjaj &quot;%1&quot; z &quot;%2&quot; in začni naslednjo besedo z malo črko</translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="2608"/>
+        <location filename="../src/settings.cpp" line="2946"/>
         <source>Example: Insert newline instead of the word &quot;%1&quot;</source>
         <translation>Primer: Vstavi novo vrstico namesto besede &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="2633"/>
+        <location filename="../src/settings.cpp" line="2973"/>
         <source>Example: Correct pronunciation of the Polish name &quot;%1&quot;</source>
         <translation>Primer: Pravilna izgovorjava poljskega imena &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../src/settings.cpp" line="2714"/>
-        <location filename="../src/settings.cpp" line="2716"/>
-        <location filename="../src/settings.cpp" line="2887"/>
+        <location filename="../src/settings.cpp" line="3063"/>
+        <location filename="../src/settings.cpp" line="3065"/>
+        <location filename="../src/settings.cpp" line="3236"/>
         <source>Clone of &quot;%1&quot;</source>
         <translation>Klon od &quot;%1&quot;</translation>
     </message>
@@ -5728,231 +6377,289 @@ izraz)</translation>
 <context>
     <name>speech_service</name>
     <message>
-        <location filename="../src/speech_service.cpp" line="3165"/>
+        <location filename="../src/speech_service.cpp" line="3589"/>
         <source>Punctuation restoration</source>
         <translation>Obnova ločil</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="2994"/>
-        <location filename="../src/speech_service.cpp" line="3096"/>
+        <location filename="../src/speech_service.cpp" line="3376"/>
+        <location filename="../src/speech_service.cpp" line="3499"/>
         <source>Japanese</source>
         <translation>japonska</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="2998"/>
+        <location filename="../src/speech_service.cpp" line="3380"/>
         <source>Chinese</source>
         <translation>kitajščina</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3011"/>
-        <location filename="../src/speech_service.cpp" line="3014"/>
-        <location filename="../src/speech_service.cpp" line="3029"/>
-        <location filename="../src/speech_service.cpp" line="3033"/>
-        <location filename="../src/speech_service.cpp" line="3048"/>
-        <location filename="../src/speech_service.cpp" line="3052"/>
-        <location filename="../src/speech_service.cpp" line="3064"/>
-        <location filename="../src/speech_service.cpp" line="3067"/>
-        <location filename="../src/speech_service.cpp" line="3081"/>
-        <location filename="../src/speech_service.cpp" line="3085"/>
-        <location filename="../src/speech_service.cpp" line="3148"/>
-        <location filename="../src/speech_service.cpp" line="3207"/>
-        <location filename="../src/speech_service.cpp" line="3217"/>
-        <location filename="../src/speech_service.cpp" line="3226"/>
-        <location filename="../src/speech_service.cpp" line="3235"/>
-        <location filename="../src/speech_service.cpp" line="3244"/>
+        <location filename="../src/speech_service.cpp" line="3395"/>
+        <location filename="../src/speech_service.cpp" line="3398"/>
+        <location filename="../src/speech_service.cpp" line="3413"/>
+        <location filename="../src/speech_service.cpp" line="3417"/>
+        <location filename="../src/speech_service.cpp" line="3432"/>
+        <location filename="../src/speech_service.cpp" line="3436"/>
+        <location filename="../src/speech_service.cpp" line="3448"/>
+        <location filename="../src/speech_service.cpp" line="3451"/>
+        <location filename="../src/speech_service.cpp" line="3465"/>
+        <location filename="../src/speech_service.cpp" line="3469"/>
+        <location filename="../src/speech_service.cpp" line="3484"/>
+        <location filename="../src/speech_service.cpp" line="3488"/>
+        <location filename="../src/speech_service.cpp" line="3550"/>
+        <location filename="../src/speech_service.cpp" line="3554"/>
+        <location filename="../src/speech_service.cpp" line="3575"/>
+        <location filename="../src/speech_service.cpp" line="3579"/>
+        <location filename="../src/speech_service.cpp" line="3643"/>
+        <location filename="../src/speech_service.cpp" line="3661"/>
+        <location filename="../src/speech_service.cpp" line="3675"/>
+        <location filename="../src/speech_service.cpp" line="3686"/>
+        <location filename="../src/speech_service.cpp" line="3697"/>
+        <location filename="../src/speech_service.cpp" line="3709"/>
+        <location filename="../src/speech_service.cpp" line="3719"/>
+        <location filename="../src/speech_service.cpp" line="3730"/>
         <source>HW acceleration</source>
-        <translation>Strojni pospešek</translation>
+        <translation>Strojno pospeševanje</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3100"/>
+        <location filename="../src/speech_service.cpp" line="3503"/>
         <source>Korean</source>
         <translation>korejščina</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3106"/>
+        <location filename="../src/speech_service.cpp" line="3509"/>
         <source>German</source>
         <translation>nemščina</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3110"/>
+        <location filename="../src/speech_service.cpp" line="3513"/>
         <source>Spanish</source>
         <translation>španščina</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3114"/>
+        <location filename="../src/speech_service.cpp" line="3517"/>
         <source>French</source>
         <translation>francoščina</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3118"/>
+        <location filename="../src/speech_service.cpp" line="3521"/>
         <source>Italian</source>
         <translation>italijanščina</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3122"/>
+        <location filename="../src/speech_service.cpp" line="3525"/>
         <source>Russian</source>
         <translation>ruščina</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3126"/>
+        <location filename="../src/speech_service.cpp" line="3529"/>
         <source>Swahili</source>
         <translation>Svahili</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3130"/>
+        <location filename="../src/speech_service.cpp" line="3533"/>
         <source>Persian</source>
         <translation>perzijščina</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3134"/>
+        <location filename="../src/speech_service.cpp" line="3537"/>
         <source>Dutch</source>
         <translation>nizozemščina</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3169"/>
+        <location filename="../src/speech_service.cpp" line="3593"/>
         <source>Diacritics restoration for Hebrew</source>
-        <translation>Obnova diakritike za hebrejščino</translation>
+        <translation>Obnova diakritičnih znakov za hebrejščino</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4420"/>
+        <location filename="../src/speech_service.cpp" line="4976"/>
         <source>No language has been set.</source>
         <translation>Jezik ni nastavljen.</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4422"/>
+        <location filename="../src/speech_service.cpp" line="4978"/>
         <source>No translator model has been set.</source>
         <translation>Nastavljen ni bil noben model prevajalca.</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4423"/>
+        <location filename="../src/speech_service.cpp" line="4979"/>
         <source>Say something...</source>
-        <translation>Povejte nekaj...</translation>
+        <translation>Povejte nekaj ...</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4425"/>
+        <location filename="../src/speech_service.cpp" line="4981"/>
         <source>Press and say something...</source>
-        <translation>Pritisnite in povejte nekaj...</translation>
+        <translation>Pritisnite in povejte nekaj ...</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4427"/>
+        <location filename="../src/speech_service.cpp" line="4983"/>
         <source>Click and say something...</source>
-        <translation>Kliknite in povejte nekaj...</translation>
+        <translation>Kliknite in povejte nekaj ...</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4428"/>
+        <location filename="../src/speech_service.cpp" line="4984"/>
         <source>Busy...</source>
-        <translation>Zaseden...</translation>
+        <translation>Obdelujem ...</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4429"/>
+        <location filename="../src/speech_service.cpp" line="4985"/>
         <source>Processing, please wait...</source>
         <translation>Obdelava, počakajte...</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4431"/>
+        <location filename="../src/speech_service.cpp" line="4987"/>
         <source>Getting ready, please wait...</source>
-        <translation>Priprava, počakajte...</translation>
+        <translation>Priprava, počakajte ...</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4432"/>
+        <location filename="../src/speech_service.cpp" line="4988"/>
         <source>Translating...</source>
-        <translation>Prevajanje...</translation>
+        <translation>Prevajanje ...</translation>
     </message>
 </context>
 <context>
     <name>tray_icon</name>
     <message>
-        <location filename="../src/tray_icon.cpp" line="199"/>
+        <location filename="../src/tray_icon.cpp" line="99"/>
+        <source>Reading is paused.</source>
+        <translation type="unfinished">Branje je zaustavljeno.</translation>
+    </message>
+    <message>
+        <location filename="../src/tray_icon.cpp" line="110"/>
+        <source>Keep talking... (processing your last sentence while you talk)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/tray_icon.cpp" line="118"/>
+        <source>Processing, please wait...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/tray_icon.cpp" line="123"/>
+        <source>Getting ready, please wait...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/tray_icon.cpp" line="126"/>
+        <source>Cancelling, please wait...</source>
+        <translation type="unfinished">Preklic, počakajte...</translation>
+    </message>
+    <message>
+        <location filename="../src/tray_icon.cpp" line="135"/>
+        <source>Busy...</source>
+        <translation type="unfinished">Obdelujem ...</translation>
+    </message>
+    <message>
+        <location filename="../src/tray_icon.cpp" line="138"/>
+        <source>Say something...</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/tray_icon.cpp" line="141"/>
+        <source>Transcribing audio file...</source>
+        <translation type="unfinished">Transkripcija zvočne datoteke...</translation>
+    </message>
+    <message>
+        <location filename="../src/tray_icon.cpp" line="145"/>
+        <source>Reading a note...</source>
+        <translation type="unfinished">Branje opombe ...</translation>
+    </message>
+    <message>
+        <location filename="../src/tray_icon.cpp" line="148"/>
+        <source>Translating...</source>
+        <translation type="unfinished">Prevajanje ...</translation>
+    </message>
+    <message>
+        <location filename="../src/tray_icon.cpp" line="324"/>
         <source>Resume reading</source>
         <translation>Nadaljuj z branjem</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="200"/>
+        <location filename="../src/tray_icon.cpp" line="325"/>
         <source>Pause reading</source>
         <translation>Premor pri branju</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="212"/>
+        <location filename="../src/tray_icon.cpp" line="337"/>
         <source>No Speech to Text model</source>
         <translation>Brez modela Govor v besedilo</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="232"/>
+        <location filename="../src/tray_icon.cpp" line="357"/>
         <source>No Text to Speech model</source>
         <translation>Brez modela Besedilo v govor</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="275"/>
-        <location filename="../src/tray_icon.cpp" line="278"/>
+        <location filename="../src/tray_icon.cpp" line="400"/>
+        <location filename="../src/tray_icon.cpp" line="403"/>
         <source>Start listening</source>
         <translation>Začni poslušati</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="282"/>
+        <location filename="../src/tray_icon.cpp" line="407"/>
         <source>Start listening, always translate</source>
         <translation>Začni poslušanje, vedno prevajaj</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="285"/>
-        <location filename="../src/tray_icon.cpp" line="288"/>
+        <location filename="../src/tray_icon.cpp" line="410"/>
+        <location filename="../src/tray_icon.cpp" line="413"/>
         <source>Start listening, text to active window</source>
         <translation>Začnite poslušati, besedilo v aktivno okno</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="293"/>
+        <location filename="../src/tray_icon.cpp" line="418"/>
         <source>Start listening, always translate, text to active window</source>
         <translation>Začni poslušanje, vedno prevajaj besedilo v dejavno okno</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="297"/>
-        <location filename="../src/tray_icon.cpp" line="300"/>
+        <location filename="../src/tray_icon.cpp" line="422"/>
+        <location filename="../src/tray_icon.cpp" line="425"/>
         <source>Start listening, text to clipboard</source>
         <translation>Začni poslušati, besedilo na odložišče</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="304"/>
+        <location filename="../src/tray_icon.cpp" line="429"/>
         <source>Start listening, always translate, text to clipboard</source>
         <translation>Začni poslušanje, vedno prevajaj besedilo na odložišče</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="307"/>
-        <location filename="../src/tray_icon.cpp" line="309"/>
+        <location filename="../src/tray_icon.cpp" line="432"/>
+        <location filename="../src/tray_icon.cpp" line="434"/>
         <source>Stop listening</source>
-        <translation>Nehaj poslušati</translation>
+        <translation>Prenehaj poslušati</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="317"/>
-        <location filename="../src/tray_icon.cpp" line="319"/>
+        <location filename="../src/tray_icon.cpp" line="442"/>
+        <location filename="../src/tray_icon.cpp" line="444"/>
         <source>Start reading</source>
         <translation>Začni brati</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="322"/>
-        <location filename="../src/tray_icon.cpp" line="325"/>
+        <location filename="../src/tray_icon.cpp" line="446"/>
+        <location filename="../src/tray_icon.cpp" line="448"/>
         <source>Start reading text from clipboard</source>
         <translation>Začni brati besedilo iz odložišča</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="328"/>
-        <location filename="../src/tray_icon.cpp" line="331"/>
+        <location filename="../src/tray_icon.cpp" line="452"/>
+        <location filename="../src/tray_icon.cpp" line="455"/>
         <source>Pause/Resume reading</source>
         <translation>Premor/nadaljuj branje</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="339"/>
-        <location filename="../src/tray_icon.cpp" line="341"/>
+        <location filename="../src/tray_icon.cpp" line="462"/>
+        <location filename="../src/tray_icon.cpp" line="464"/>
         <source>Cancel</source>
         <translation>Prekliči</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="345"/>
-        <location filename="../src/tray_icon.cpp" line="347"/>
+        <location filename="../src/tray_icon.cpp" line="468"/>
+        <location filename="../src/tray_icon.cpp" line="470"/>
         <source>Show/Hide</source>
         <translation>Prikaži/skrij</translation>
     </message>
     <message>
-        <location filename="../src/tray_icon.cpp" line="348"/>
-        <location filename="../src/tray_icon.cpp" line="350"/>
+        <location filename="../src/tray_icon.cpp" line="471"/>
+        <location filename="../src/tray_icon.cpp" line="473"/>
         <source>Quit</source>
         <translation>Zapusti</translation>
     </message>

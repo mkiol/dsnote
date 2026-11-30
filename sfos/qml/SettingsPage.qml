@@ -593,7 +593,7 @@ Page {
                                 _settings.tts_trim_trailing_silence = !_settings.tts_trim_trailing_silence
                             }
                             description: qsTr("Override default TTS engine sentence pauses with a custom silence duration.") + " " +
-                                         qsTr("This option has no effect when %1 is disabled.").arg("<i>" + qsTr("Split text into sentences" + "</i>"))
+                                         qsTr("This option has no effect when %1 is disabled.").arg("<i>" + qsTr("Split text into sentences") + "</i>")
                         }
 
                         Slider {

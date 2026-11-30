@@ -76,7 +76,7 @@ ColumnLayout {
         optionName: "tts_trim_trailing_silence"
         text: qsTranslate("SettingsPage", "Insert custom pause between sentences")
         toolTipText: qsTranslate("SettingsPage", "Override default TTS engine sentence pauses with a custom silence duration.") + " " +
-                     qsTranslate("SettingsPage", "This option has no effect when %1 is disabled.").arg("<i>" + qsTranslate("SettingsPage", "Split text into sentences" + "</i>"))
+                     qsTranslate("SettingsPage", "This option has no effect when %1 is disabled.").arg("<i>" + qsTranslate("SettingsPage", "Split text into sentences") + "</i>")
     }
 
     SpinBoxFormSetting {
