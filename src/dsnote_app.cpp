@@ -3701,7 +3701,7 @@ bool dsnote_app::play_speech_internal(QString text, const QString &input_file,
     add_if_new(options, "inline_timestamp_template",
                settings::instance()->inline_timestamp_template());
     add_if_new(options, "volume",
-               static_cast<float>(settings::instance()->tts_volume()) / 100.0F);
+               static_cast<double>(settings::instance()->tts_volume()) / 100.0);
 
     if (m_available_tts_ref_voices_map.contains(ref_voice)) {
         auto l = m_available_tts_ref_voices_map.value(ref_voice).toStringList();

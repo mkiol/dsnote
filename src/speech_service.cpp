@@ -1992,7 +1992,7 @@ QString speech_service::restart_tts_engine(const QString &model_id,
             get_value_from_options("trim_trailing_silence", true, options);
         config.trailing_silence_dur_msec =
             get_value_from_options("trailing_silence_dur", 100, options);
-        config.volume = get_value_from_options("volume", 1.0F, options);
+        config.volume = get_value_from_options("volume", 1.0, options);
 
         // clang-format off
 #define X(_name, _role, _gpu, ...) X ## _gpu(_name, _role)
