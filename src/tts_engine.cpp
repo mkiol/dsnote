@@ -682,6 +682,62 @@ bool tts_engine::convert_wav_to_16bits(const std::string& wav_file) {
     return true;
 }
 
+size_t tts_engine::detect_silence(std::ifstream& is, size_t audio_size,
+                                  const wav_header& header,
+                                  std::ifstream::pos_type data_start_pos,
+                                  bool trailing) {
+    const int16_t gate = 10;
+    const auto silence_window_ms = 2000U;
+    const auto silence_window_size = std::min<size_t>(
+        (header.num_channels * silence_window_ms * header.sample_rate) / 500U,
+        audio_size);
+
+    if (trailing) {
+        is.seekg(audio_size - silence_window_size, std::ios::beg);
+    } else {
+        is.seekg(data_start_pos, std::ios::beg);
+    }
+
+    std::string buf(silence_window_size, '\0');
+    is.read(buf.data(), silence_window_size);
+
+    unsigned int i_last = 0;
+    bool silence_detected = false;
+    unsigned int sample_size = sizeof(int16_t) * header.num_channels;
+    auto silence_window_sample_count = silence_window_size / sample_size;
+
+    for (auto i = 0U; i < silence_window_sample_count; ++i) {
+        auto* buf16 = reinterpret_cast<int16_t*>(
+            buf.data() + (static_cast<size_t>(i * sample_size)));
+
+        if (sample_size > sizeof(int16_t)) {
+            // stereo
+            silence_detected =
+                std::abs(buf16[0]) < gate && std::abs(buf16[1]) < gate;
+        } else {
+            // mono
+            silence_detected = std::abs(buf16[0]) < gate;
+        }
+
+        if (silence_detected) {
+            if (!trailing) {
+                i_last = i;
+            }
+        } else {
+            if (!trailing) {
+                break;
+            }
+            i_last = i;
+        }
+    }
+
+    if (trailing) {
+        return (silence_detected ? (silence_window_sample_count - i_last) : 0) *
+               sample_size;
+    }
+    return static_cast<int64_t>(i_last) * sample_size;
+}
+
 void tts_engine::post_process_wav(const std::string& wav_file,
                                   bool remove_t_silence,
                                   size_t silence_duration_msec) const {
@@ -711,48 +767,14 @@ void tts_engine::post_process_wav(const std::string& wav_file,
     auto header_size = is.tellg();
     size -= header_size;
 
-    auto t_silence_size = [&]() -> size_t {
-        if (!remove_t_silence) {
-            return 0;
-        }
-
-        // detect trailing silence in input stream
-        auto t_silence_window_ms = 2000U;
-        auto t_silence_window_size = std::min<size_t>(
-            (header.num_channels * t_silence_window_ms * header.sample_rate) /
-                500U,
-            size);
-        is.seekg(size - t_silence_window_size, std::ios::beg);
-        unsigned int i_last_no_silence = 0;
-        bool silence_detected = false;
-
-        std::string buf(t_silence_window_size, '\0');
-        is.read(buf.data(), t_silence_window_size);
-
-        auto t_silence_window_sample_count =
-            t_silence_window_size / sample_size;
-
-        for (auto i = 0U; i < t_silence_window_sample_count; ++i) {
-            auto* buf16 = reinterpret_cast<int16_t*>(
-                buf.data() + (static_cast<size_t>(i * sample_size)));
-            if (sample_size > sizeof(int16_t)) {
-                // stereo
-                silence_detected =
-                    std::abs(buf16[0]) < 10 && std::abs(buf16[1]) < 10;
-            } else {
-                // mono
-                silence_detected = std::abs(buf16[0]) < 10;
-            }
-
-            if (!silence_detected) {
-                i_last_no_silence = i;
-            }
-        }
-        return (silence_detected
-                    ? (t_silence_window_sample_count - i_last_no_silence)
-                    : 0) *
-               sample_size;
-    }();
+    auto t_silence_size =
+        remove_t_silence
+            ? detect_silence(is, size, header, header_size, /*trailing=*/true)
+            : 0;
+    auto f_silence_size =
+        remove_t_silence
+            ? detect_silence(is, size, header, header_size, /*trailing=*/false)
+            : 0;
 
     auto silence_to_add_size =
         (header.num_channels * silence_duration_msec * header.sample_rate) /
@@ -763,11 +785,12 @@ void tts_engine::post_process_wav(const std::string& wav_file,
          << ", bits=" << header.bits_per_sample
          << ", sample-size=" << sample_size << ", data-size=" << size
          << ", trailing-silence-size=" << t_silence_size
+         << ", front-silence-size=" << f_silence_size
          << ", silence-to-add-size=" << silence_to_add_size);
 
-    is.seekg(header_size, std::ios::beg);
+    is.seekg(f_silence_size + header_size, std::ios::beg);
 
-    size -= t_silence_size;
+    size -= (f_silence_size + t_silence_size);
 
     os.seekp(0);
     write_wav_header(header.sample_rate, sizeof(int16_t), header.num_channels,
@@ -794,7 +817,7 @@ void tts_engine::post_process_wav(const std::string& wav_file,
             tmp_size -= size_to_read;
         }
 
-        is.seekg(header_size);
+        is.seekg(f_silence_size + header_size, std::ios::beg);
         tmp_size = size;
 
         while (is && tmp_size > 0) {

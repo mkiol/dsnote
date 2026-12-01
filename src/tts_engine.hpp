@@ -270,6 +270,10 @@ class tts_engine {
     }
     void post_process_wav(const std::string& wav_file, bool remove_t_silence,
                           size_t silence_duration_msec) const;
+    static size_t detect_silence(std::ifstream& is, size_t audio_size,
+                                 const wav_header& header,
+                                 std::ifstream::pos_type data_start_pos,
+                                 bool trailing);
     static bool file_exists(const std::string& file_path);
     static int64_t file_size(const std::string& file_path);
     static bool convert_wav_to_16bits(const std::string& wav_file);
