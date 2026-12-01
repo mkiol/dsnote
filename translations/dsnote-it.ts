@@ -6,7 +6,7 @@
     <message>
         <location filename="../sfos/qml/AboutPage.qml" line="28"/>
         <source>About %1</source>
-        <translation>Informazioni %1</translation>
+        <translation>Informazioni su %1</translation>
     </message>
     <message>
         <location filename="../sfos/qml/AboutPage.qml" line="46"/>
@@ -49,15 +49,15 @@
         <translation>Librerie in uso</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/AboutPage.qml" line="51"/>
-        <source>Note taking, reading and translating with Speech to Text, Text to Speech and Machine Translation</source>
-        <translation>Prendere appunti, leggere e tradurre con Speech to Text, Text to Speech e Traduzione automatica</translation>
-    </message>
-    <message>
         <location filename="../desktop/qml/AboutPage.qml" line="17"/>
         <location filename="../desktop/qml/AboutPage.qml" line="63"/>
         <source>About</source>
         <translation>Informazioni</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/AboutPage.qml" line="51"/>
+        <source>Note taking, reading and translating with Speech to Text, Text to Speech and Machine Translation</source>
+        <translation>Prendere appunti, leggere e tradurre con Speech to Text, Text to Speech e Traduzione automatica</translation>
     </message>
     <message>
         <location filename="../desktop/qml/AboutPage.qml" line="67"/>
@@ -127,7 +127,7 @@
     <message>
         <location filename="../desktop/qml/AddonInstallDialog.qml" line="107"/>
         <source>If you&apos;re interested in fast and accurate Speech to Text processing, consider using %1 with Vulkan hardware acceleration, which works without installing an add-on.</source>
-        <translation>Se sei interessato a un&apos;elaborazione rapida e precisa della conversione da voce a testo, prendi in considerazione l&apos;utilizzo di %1 con accelerazione hardware Vulkan, che funziona senza dover installare alcun componente aggiuntivo.</translation>
+        <translation>Se sei interessato a un&apos;elaborazione rapida e precisa con Speech to Text, prendi in considerazione l&apos;utilizzo di %1 con accelerazione hardware Vulkan, che funziona senza dover installare alcun componente aggiuntivo.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/AddonInstallDialog.qml" line="116"/>
@@ -206,7 +206,7 @@
     <message>
         <location filename="../sfos/qml/ChangelogPage.qml" line="93"/>
         <source>Libraries</source>
-        <translation type="unfinished">Librerie</translation>
+        <translation>Librerie</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ChangelogPage.qml" line="68"/>
@@ -248,16 +248,6 @@
         <translation>Generale</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="37"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="310"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="413"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="455"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="613"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="739"/>
-        <source>Accessibility</source>
-        <translation>Accessibilità</translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/ChangelogPage.qml" line="53"/>
         <location filename="../sfos/qml/ChangelogPage.qml" line="109"/>
         <location filename="../sfos/qml/ChangelogPage.qml" line="155"/>
@@ -285,12 +275,6 @@
         <translation>Speech to Text</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="720"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="813"/>
-        <source>Other</source>
-        <translation>Altro</translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/ChangelogPage.qml" line="45"/>
         <location filename="../sfos/qml/ChangelogPage.qml" line="123"/>
         <location filename="../sfos/qml/ChangelogPage.qml" line="176"/>
@@ -314,6 +298,22 @@
         <location filename="../desktop/qml/ChangelogPage.qml" line="985"/>
         <source>User Interface</source>
         <translation>Interfaccia utente</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="37"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="310"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="413"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="455"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="613"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="739"/>
+        <source>Accessibility</source>
+        <translation>Accessibilità</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="720"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="813"/>
+        <source>Other</source>
+        <translation>Altro</translation>
     </message>
 </context>
 <context>
@@ -345,14 +345,10 @@
 <context>
     <name>ExportFilePage</name>
     <message>
-        <source>Export to a file</source>
-        <translation type="vanished">Esporta in un file</translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="55"/>
         <location filename="../desktop/qml/ExportFilePage.qml" line="36"/>
         <source>Export to file</source>
-        <translation type="unfinished"></translation>
+        <translation>Esporta in file</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ExportFilePage.qml" line="62"/>
@@ -556,7 +552,7 @@
         <location filename="../sfos/qml/ExportFilePage.qml" line="438"/>
         <location filename="../desktop/qml/ExportFilePage.qml" line="381"/>
         <source>Text to Speech model has not been set up yet.</source>
-        <translation>Il modello di sintesi vocale non è stato ancora configurato.</translation>
+        <translation>Il modello Text to Speech non è stato ancora configurato.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ExportFilePage.qml" line="50"/>
@@ -707,11 +703,7 @@
     <message>
         <location filename="../desktop/qml/GpuComboBox.qml" line="71"/>
         <source>Advanced</source>
-        <translation type="unfinished">Avanzato</translation>
-    </message>
-    <message>
-        <source>Other</source>
-        <translation type="vanished">Altro</translation>
+        <translation>Avanzato</translation>
     </message>
     <message>
         <location filename="../desktop/qml/GpuComboBox.qml" line="72"/>
@@ -719,17 +711,9 @@
         <translation>Sostituisci la versione della GPU</translation>
     </message>
     <message>
-        <source>Tip: %1 acceleration is most effective when processing long sentences with large models.</source>
-        <translation type="vanished">Suggerimento: l&apos;accelerazione %1 è più efficace quando si elaborano frasi lunghe con modelli di grandi dimensioni.</translation>
-    </message>
-    <message>
-        <source>For short sentences, better results can be obtained with %1 or without hardware acceleration enabled.</source>
-        <translation type="vanished">Per frasi brevi, è possibile ottenere risultati migliori con %1 o senza l&apos;accelerazione hardware abilitata.</translation>
-    </message>
-    <message>
         <location filename="../desktop/qml/GpuComboBox.qml" line="80"/>
         <source>This engine can be slow when using %1.</source>
-        <translation>Questo motore può essere lento quando si utilizza %1</translation>
+        <translation>Questo motore può essere lento quando si usa %1.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/GpuComboBox.qml" line="81"/>
@@ -809,15 +793,11 @@
 <context>
     <name>ImportUrlDialog</name>
     <message>
-        <source>Import from a URL</source>
-        <translation type="vanished">Importa da un URL</translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/ImportUrlDialog.qml" line="40"/>
         <location filename="../desktop/qml/ImportUrlDialog.qml" line="18"/>
         <location filename="../desktop/qml/ImportUrlDialog.qml" line="44"/>
         <source>Import from URL</source>
-        <translation type="unfinished"></translation>
+        <translation>Importa da URL</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ImportUrlDialog.qml" line="47"/>
@@ -840,12 +820,12 @@
         <location filename="../sfos/qml/ImportUrlDialog.qml" line="75"/>
         <location filename="../desktop/qml/ImportUrlDialog.qml" line="90"/>
         <source>When importing an HTML, extract only the readable text</source>
-        <translation type="unfinished">Quando si importa un file HTML, estrarre solo il testo leggibile.</translation>
+        <translation>Durante l&apos;importazione di un HTML, estrai solo il testo leggibile</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ImportUrlDialog.qml" line="57"/>
         <source>Cancel</source>
-        <translation type="unfinished">Anulla</translation>
+        <translation>Annulla</translation>
     </message>
 </context>
 <context>
@@ -942,6 +922,11 @@
         <translation>Tipo di modello</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/LangsPage.qml" line="326"/>
+        <source>Go back</source>
+        <translation>Torna indietro</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/LangsPage.qml" line="350"/>
         <source>Close</source>
         <translation>Chiudi</translation>
@@ -968,14 +953,29 @@
         <translation>Sperimentale</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/LangsPage.qml" line="568"/>
+        <source>This model is experimental and may not work well.</source>
+        <translation>Questo modello è sperimentale e potrebbe non funzionare bene.</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/LangsPage.qml" line="607"/>
         <source>Show model details</source>
         <translation>Mostra i dettagli del modello</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/LangsPage.qml" line="630"/>
+        <source>Download</source>
+        <translation>Scarica</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/LangsPage.qml" line="638"/>
         <source>Enable</source>
         <translation>Abilita</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/LangsPage.qml" line="646"/>
+        <source>Delete</source>
+        <translation>Elimina</translation>
     </message>
     <message>
         <location filename="../desktop/qml/LangsPage.qml" line="654"/>
@@ -985,27 +985,7 @@
     <message>
         <location filename="../desktop/qml/LangsPage.qml" line="662"/>
         <source>Cancel</source>
-        <translation>Cancella</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="646"/>
-        <source>Delete</source>
-        <translation>Cancella</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="326"/>
-        <source>Go back</source>
-        <translation>Torna indietro</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="568"/>
-        <source>This model is experimental and may not work well.</source>
-        <translation>Questo modello è sperimentale e potrebbe non funzionare bene.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/LangsPage.qml" line="630"/>
-        <source>Download</source>
-        <translation>Scarica</translation>
+        <translation>Annulla</translation>
     </message>
     <message>
         <location filename="../sfos/qml/LangsPage.qml" line="147"/>
@@ -1043,97 +1023,65 @@
         <translation>Lingue e Modelli</translation>
     </message>
     <message>
-        <source>Import from a file</source>
-        <translation type="vanished">Importa da un file</translation>
-    </message>
-    <message>
-        <source>Import from a URL</source>
-        <translation type="obsolete">Importa da un URL</translation>
-    </message>
-    <message>
-        <source>Export to a file</source>
-        <translation type="vanished">Esporta in un file</translation>
-    </message>
-    <message>
-        <source>Export the translation to a file</source>
-        <translation type="vanished">Esporta la traduzione in un file</translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="38"/>
         <location filename="../desktop/qml/MainToolBar.qml" line="133"/>
         <location filename="../desktop/qml/MainToolBar.qml" line="382"/>
         <source>Import from file</source>
-        <translation type="unfinished"></translation>
+        <translation>Importa da file</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="47"/>
         <location filename="../desktop/qml/MainToolBar.qml" line="149"/>
         <source>Import from URL</source>
-        <translation type="unfinished"></translation>
+        <translation>Importa da URL</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="55"/>
         <location filename="../desktop/qml/MainToolBar.qml" line="161"/>
         <source>Export to file</source>
-        <translation type="unfinished"></translation>
+        <translation>Esporta in file</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="63"/>
         <source>Share</source>
-        <translation type="unfinished"></translation>
+        <translation>Condividi</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="64"/>
         <source>Share note</source>
-        <translation type="unfinished"></translation>
+        <translation>Condividi nota</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="70"/>
         <location filename="../desktop/qml/MainToolBar.qml" line="177"/>
         <source>Export translation to file</source>
-        <translation type="unfinished"></translation>
+        <translation>Esporta la traduzione in file</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="79"/>
         <location filename="../sfos/qml/MainToolBar.qml" line="80"/>
         <source>Share translation</source>
-        <translation type="unfinished"></translation>
+        <translation>Condividi traduzione</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="87"/>
         <source>Switch languages</source>
-        <translation type="unfinished">Cambia lingua</translation>
+        <translation>Cambia lingua</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="101"/>
         <source>Toggle Hanzi/Pinyin</source>
-        <translation type="unfinished"></translation>
+        <translation>Passa da Hanzi a Pinyin e viceversa</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="119"/>
         <source>Cancelling...</source>
-        <translation type="unfinished">Annullamento in corso...</translation>
+        <translation>Annullamento in corso...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="119"/>
         <source>Cancel</source>
-        <translation type="unfinished">Annulla</translation>
-    </message>
-    <message>
-        <source>Mode: %1</source>
-        <translation type="vanished">Modalità: %1</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="356"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="365"/>
-        <source>Translator</source>
-        <translation>Traduttore</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="339"/>
-        <location filename="../desktop/qml/MainToolBar.qml" line="348"/>
-        <source>Notepad</source>
-        <translation>Blocco note</translation>
+        <translation>Annulla</translation>
     </message>
     <message>
         <location filename="../sfos/qml/MainToolBar.qml" line="26"/>
@@ -1145,7 +1093,17 @@
         <location filename="../sfos/qml/MainToolBar.qml" line="21"/>
         <location filename="../desktop/qml/MainToolBar.qml" line="85"/>
         <source>About %1</source>
-        <translation>Impostazioni %1</translation>
+        <translation>Informazioni su %1</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/MainToolBar.qml" line="50"/>
+        <source>Open Menu</source>
+        <translation>Apri il menu</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/MainToolBar.qml" line="55"/>
+        <source>Menu</source>
+        <translation>Menu</translation>
     </message>
     <message>
         <location filename="../desktop/qml/MainToolBar.qml" line="93"/>
@@ -1157,16 +1115,6 @@
         <location filename="../desktop/qml/MainToolBar.qml" line="120"/>
         <source>File</source>
         <translation>File</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="50"/>
-        <source>Open Menu</source>
-        <translation>Apri il menu</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/MainToolBar.qml" line="55"/>
-        <source>Menu</source>
-        <translation>Menu</translation>
     </message>
     <message>
         <location filename="../desktop/qml/MainToolBar.qml" line="140"/>
@@ -1227,6 +1175,18 @@
         <translation>Regole</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/MainToolBar.qml" line="339"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="348"/>
+        <source>Notepad</source>
+        <translation>Blocco note</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/MainToolBar.qml" line="356"/>
+        <location filename="../desktop/qml/MainToolBar.qml" line="365"/>
+        <source>Translator</source>
+        <translation>Traduttore</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/MainToolBar.qml" line="384"/>
         <source>All supported files</source>
         <translation>Tutti i file supportati</translation>
@@ -1240,6 +1200,39 @@
 <context>
     <name>ModelFilteringWidget</name>
     <message>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="117"/>
+        <source>Type to search</source>
+        <translation>Digita per cercare</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="133"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="139"/>
+        <source>Clear text</source>
+        <translation>Cancella testo</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="164"/>
+        <source>Filter options for models</source>
+        <translation>Opzioni di filtro per i modelli</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="170"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="175"/>
+        <source>Hide filter options</source>
+        <translation>Nascondi le opzioni di filtro</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="170"/>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="175"/>
+        <source>Show filter options</source>
+        <translation>Mostra le opzioni di filtro</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="215"/>
+        <source>Filtering by model type</source>
+        <translation>Filtraggio per tipo di modello</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/ModelFilteringWidget.qml" line="219"/>
         <source>Model type</source>
         <translation>Tipo di modello</translation>
@@ -1252,7 +1245,7 @@
     <message>
         <location filename="../desktop/qml/ModelFilteringWidget.qml" line="233"/>
         <source>Text to Speech</source>
-        <translation>Da testo in sintesi vocale</translation>
+        <translation>Text to Speech</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ModelFilteringWidget.qml" line="234"/>
@@ -1264,28 +1257,6 @@
         <location filename="../desktop/qml/ModelFilteringWidget.qml" line="311"/>
         <source>Other</source>
         <translation>Altro</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="170"/>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="175"/>
-        <source>Hide filter options</source>
-        <translation>Nascondi le opzioni di filtro</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="164"/>
-        <source>Filter options for models</source>
-        <translation>Opzioni di filtro per i modelli</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="170"/>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="175"/>
-        <source>Show filter options</source>
-        <translation>Mostra le opzioni di filtro</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="215"/>
-        <source>Filtering by model type</source>
-        <translation>Filtraggio per tipo di modello</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ModelFilteringWidget.qml" line="240"/>
@@ -1444,17 +1415,6 @@
         <source>Select to show only models with selected capabilities.</source>
         <translation>Seleziona per mostrare solo i modelli con le funzionalità selezionate.</translation>
     </message>
-    <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="117"/>
-        <source>Type to search</source>
-        <translation>Digita per cercare</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="133"/>
-        <location filename="../desktop/qml/ModelFilteringWidget.qml" line="139"/>
-        <source>Clear text</source>
-        <translation>Cancella testo</translation>
-    </message>
 </context>
 <context>
     <name>ModelInfoPage</name>
@@ -1486,7 +1446,7 @@
     <message>
         <location filename="../desktop/qml/ModelInfoPage.qml" line="99"/>
         <source>Text to Speech</source>
-        <translation>Da testo in sintesi vocale</translation>
+        <translation>Text to Speech</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ModelInfoPage.qml" line="101"/>
@@ -1576,6 +1536,11 @@
         <translation>Modello scheda</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/ModelInfoPage.qml" line="289"/>
+        <source>Total download size</source>
+        <translation>Dimensione totale del download</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/ModelInfoPage.qml" line="302"/>
         <source>License</source>
         <translation>Licenza</translation>
@@ -1584,11 +1549,6 @@
         <location filename="../desktop/qml/ModelInfoPage.qml" line="320"/>
         <source>Show license</source>
         <translation>Mostra licenza</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ModelInfoPage.qml" line="289"/>
-        <source>Total download size</source>
-        <translation>Dimensione totale del download</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ModelInfoPage.qml" line="329"/>
@@ -1621,7 +1581,7 @@
     <message>
         <location filename="../sfos/qml/ModelItem.qml" line="71"/>
         <source>Delete</source>
-        <translation>Cancella</translation>
+        <translation>Elimina</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ModelItem.qml" line="87"/>
@@ -1631,7 +1591,7 @@
     <message>
         <location filename="../sfos/qml/ModelItem.qml" line="65"/>
         <source>Download</source>
-        <translation>Download</translation>
+        <translation>Scarica</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ModelItem.qml" line="71"/>
@@ -1641,7 +1601,7 @@
     <message>
         <location filename="../sfos/qml/ModelItem.qml" line="77"/>
         <source>Cancel</source>
-        <translation>Cancella</translation>
+        <translation>Annulla</translation>
     </message>
 </context>
 <context>
@@ -1677,13 +1637,13 @@
         <location filename="../desktop/qml/Notepad.qml" line="161"/>
         <location filename="../desktop/qml/Notepad.qml" line="182"/>
         <source>Listen</source>
-        <translation>Ascoltare</translation>
+        <translation>Ascolta</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="121"/>
         <location filename="../desktop/qml/Notepad.qml" line="107"/>
         <source>Inline timestamps</source>
-        <translation type="unfinished">Timestamp in linea</translation>
+        <translation>Timestamp inline</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="127"/>
@@ -1712,7 +1672,7 @@
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="147"/>
         <source>Speech to Text</source>
-        <translation>Discorso in testo</translation>
+        <translation>Speech to Text</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="177"/>
@@ -1723,14 +1683,14 @@
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="181"/>
         <source>Text to Speech</source>
-        <translation>Da testo a voce</translation>
+        <translation>Text to Speech</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="191"/>
         <location filename="../desktop/qml/Notepad.qml" line="261"/>
         <location filename="../desktop/qml/Notepad.qml" line="269"/>
         <source>Read</source>
-        <translation>Leggere</translation>
+        <translation>Leggi</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="117"/>
@@ -1752,7 +1712,7 @@
     <message>
         <location filename="../desktop/qml/Notepad.qml" line="146"/>
         <source>Speech to Text model</source>
-        <translation>Modello da discorso a testo</translation>
+        <translation>Modello Speech to Text</translation>
     </message>
     <message>
         <location filename="../desktop/qml/Notepad.qml" line="148"/>
@@ -1766,8 +1726,18 @@
     </message>
     <message>
         <location filename="../desktop/qml/Notepad.qml" line="194"/>
+        <source>Create one in %1.</source>
+        <translation>Creane uno in %1.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Notepad.qml" line="194"/>
         <source>Voice profiles</source>
         <translation>Profili delle voci</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Notepad.qml" line="194"/>
+        <source>Text to Speech model</source>
+        <translation>Modello Text to Speech</translation>
     </message>
     <message>
         <location filename="../desktop/qml/Notepad.qml" line="195"/>
@@ -1775,24 +1745,14 @@
         <translation>Profilo della voce</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="198"/>
-        <source>No voice profile</source>
-        <translation>Nessun profilo voce</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Notepad.qml" line="194"/>
-        <source>Text to Speech model</source>
-        <translation>Modello di sintesi vocale</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Notepad.qml" line="194"/>
-        <source>Create one in %1.</source>
-        <translation>Creane uno in %1.</translation>
-    </message>
-    <message>
         <location filename="../desktop/qml/Notepad.qml" line="196"/>
         <source>Speech speed</source>
         <translation>Velocità del parlato</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Notepad.qml" line="198"/>
+        <source>No voice profile</source>
+        <translation>Nessun profilo voce</translation>
     </message>
 </context>
 <context>
@@ -1805,34 +1765,7 @@
     <message>
         <location filename="../desktop/qml/PackFilteringWidget.qml" line="51"/>
         <source>Clear text</source>
-        <translation>Pulisci testo</translation>
-    </message>
-</context>
-<context>
-    <name>PackItem</name>
-    <message>
-        <source>Set as default for this language</source>
-        <translation type="vanished">Impostare come predefinito per questa lingua</translation>
-    </message>
-    <message>
-        <source>Enable</source>
-        <translation type="vanished">Abilita</translation>
-    </message>
-    <message>
-        <source>Download</source>
-        <translation type="vanished">Download</translation>
-    </message>
-    <message>
-        <source>Disable</source>
-        <translation type="vanished">Disabilita</translation>
-    </message>
-    <message>
-        <source>Delete</source>
-        <translation type="vanished">Elimina</translation>
-    </message>
-    <message>
-        <source>Cancel</source>
-        <translation type="vanished">Annulla</translation>
+        <translation>Cancella testo</translation>
     </message>
 </context>
 <context>
@@ -1841,6 +1774,11 @@
         <location filename="../desktop/qml/RuleEditPage.qml" line="35"/>
         <source>Edit rule</source>
         <translation>Modifica regola</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="35"/>
+        <source>Create a new rule</source>
+        <translation>Crea una nuova regola</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="44"/>
@@ -1859,6 +1797,11 @@
         <translation>Un modello viene utilizzato per trovare una corrispondenza nel testo e sostituirla con un altro testo.</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="186"/>
+        <source>A simple pattern is just plain text.</source>
+        <translation>Un modello semplice è semplicemente del testo.</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="187"/>
         <source>To define a more advanced pattern, you can use a regular expression.</source>
         <translation>Per definire un modello più avanzato, puoi utilizzare un&apos;espressione regolare.</translation>
@@ -1867,49 +1810,6 @@
         <location filename="../desktop/qml/RuleEditPage.qml" line="194"/>
         <source>When defining a regular expression pattern, you can use tags for the following character classes:</source>
         <translation>Quando si definisce un modello di espressione regolare, è possibile utilizzare tag per le seguenti classi di caratteri:</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="224"/>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="406"/>
-        <source>Replacement text</source>
-        <translation>Testo sostitutivo</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="314"/>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="316"/>
-        <source>Type here to see how the rule changes the text.</source>
-        <translation>Digita qui per vedere come la regola modifica il testo.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="324"/>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="326"/>
-        <source>Text after applying the rule.</source>
-        <translation>Testo dopo l&apos;applicazione della regola.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="324"/>
-        <source>Red color means that pattern doesn&apos;t match the text.</source>
-        <translation>Il colore rosso indica che il motivo non corrisponde al testo.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="365"/>
-        <source>Pattern type</source>
-        <translation>Tipo di modello</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="367"/>
-        <source>Type of a pattern.</source>
-        <translation>Tipo di un modello.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="380"/>
-        <source>Replace</source>
-        <translation>Sostituire</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="35"/>
-        <source>Create a new rule</source>
-        <translation>Crea una nuova regola</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="196"/>
@@ -1947,6 +1847,11 @@
         <translation>Corrisponde a un carattere non-parola.</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="210"/>
+        <source>Here are some examples of regular expression patterns:</source>
+        <translation>Ecco alcuni esempi di modelli di espressioni regolari:</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="212"/>
         <source>Matches %1, %2 and %3.</source>
         <translation>Corrisponde a %1, %2 e %3.</translation>
@@ -1962,19 +1867,15 @@
         <translation>Cattura qualsiasi parola che termina con un punto.</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="224"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="406"/>
+        <source>Replacement text</source>
+        <translation>Testo sostitutivo</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="229"/>
         <source>A replacement text is inserted instead of the text matched by the pattern.</source>
         <translation>Cattura qualsiasi parola che termina con un punto.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="186"/>
-        <source>A simple pattern is just plain text.</source>
-        <translation>Un modello semplice è semplicemente del testo.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/RuleEditPage.qml" line="210"/>
-        <source>Here are some examples of regular expression patterns:</source>
-        <translation>Ecco alcuni esempi di modelli di espressioni regolari:</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="230"/>
@@ -2014,7 +1915,7 @@
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="269"/>
         <source>Switch to the JSON representation of the rule.</source>
-        <translation type="unfinished"></translation>
+        <translation>Passa alla rappresentazione JSON della regola.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="278"/>
@@ -2027,14 +1928,46 @@
         <translation>Annulla</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="314"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="316"/>
+        <source>Type here to see how the rule changes the text.</source>
+        <translation>Digita qui per vedere come la regola modifica il testo.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="324"/>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="326"/>
+        <source>Text after applying the rule.</source>
+        <translation>Testo dopo l&apos;applicazione della regola.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="324"/>
+        <source>Red color means that pattern doesn&apos;t match the text.</source>
+        <translation>Il colore rosso indica che il motivo non corrisponde al testo.</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="345"/>
         <source>Case sensitive</source>
         <translation>Maiuscole e minuscole</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="365"/>
+        <source>Pattern type</source>
+        <translation>Tipo di modello</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="367"/>
+        <source>Type of a pattern.</source>
+        <translation>Tipo di un modello.</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="368"/>
         <source>You can simply replace the found text or replace the text with a regular expression.</source>
         <translation>Puoi semplicemente sostituire il testo trovato oppure sostituirlo con un&apos;espressione regolare.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/RuleEditPage.qml" line="380"/>
+        <source>Replace</source>
+        <translation>Sostituisci</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="381"/>
@@ -2084,12 +2017,12 @@
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="462"/>
         <source>Speech to Text</source>
-        <translation>Da sintesi vocale a testo</translation>
+        <translation>Speech to Text</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="472"/>
         <source>Text to Speech</source>
-        <translation>Testo in sintesi vocale</translation>
+        <translation>Text to Speech</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleEditPage.qml" line="482"/>
@@ -2102,12 +2035,12 @@
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="33"/>
         <source>Select rules to export</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleziona le regole da esportare</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="34"/>
         <source>Select rules to delete</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleziona le regole da eliminare</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="36"/>
@@ -2125,7 +2058,7 @@
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="139"/>
         <source>%1 allows you to create text transformations that can be applied after Speech to Text or before Text to Speech.</source>
-        <translation>%1 consente di creare trasformazioni di testo che possono essere applicate dopo la conversione da voce a testo o prima della conversione da testo a voce.</translation>
+        <translation>%1 consente di creare trasformazioni di testo che possono essere applicate dopo Speech to Text o prima di Text to Speech.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="140"/>
@@ -2140,7 +2073,7 @@
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="148"/>
         <source>Text transformation is performed automatically in the background when text is received from the Speech to Text engine (%1) or before text is sent to the Text to Speech engine (%2).</source>
-        <translation>La trasformazione del testo viene eseguita automaticamente in background quando il testo viene ricevuto dal motore di conversione da voce a testo (%1) o prima che il testo venga inviato al motore di conversione da testo a voce (%2).</translation>
+        <translation>La trasformazione del testo viene eseguita automaticamente in background quando il testo viene ricevuto dal motore Speech to Text (%1) o prima che il testo venga inviato al motore Text to Speech (%2).</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="149"/>
@@ -2175,7 +2108,7 @@
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="161"/>
         <source>Removing special characters from text that cause mispronunciation by Text to Speech engine</source>
-        <translation>Rimozione dei caratteri speciali dal testo che causano errori di pronuncia tramite il motore di conversione testo-voce</translation>
+        <translation>Rimozione dei caratteri speciali dal testo che causano errori di pronuncia da parte del motore Text to Speech</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="182"/>
@@ -2185,53 +2118,53 @@
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="192"/>
         <source>Export</source>
-        <translation type="unfinished">Esporta</translation>
+        <translation>Esporta</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="198"/>
         <source>Select rules and export to file</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleziona le regole ed esportale in un file</translation>
     </message>
     <message numerus="yes">
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="207"/>
         <source>Export %n selected rule(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Esporta %n regola selezionata</numerusform>
+            <numerusform>Esporta %n regole selezionate</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="216"/>
         <source>Import</source>
-        <translation type="unfinished"></translation>
+        <translation>Importa</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="222"/>
         <source>Import rules from file</source>
-        <translation type="unfinished"></translation>
+        <translation>Importa regole da file</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="230"/>
         <source>Delete multiple</source>
-        <translation type="unfinished"></translation>
+        <translation>Elimina più regole</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="236"/>
         <source>Select and delete multiple rules at once</source>
-        <translation type="unfinished"></translation>
+        <translation>Seleziona ed elimina più regole contemporaneamente</translation>
     </message>
     <message numerus="yes">
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="245"/>
         <source>Delete %n selected rule(s)</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>Elimina %n regola selezionata</numerusform>
+            <numerusform>Elimina %n regole selezionate</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="254"/>
         <source>Cancel</source>
-        <translation type="unfinished"></translation>
+        <translation>Annulla</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="264"/>
@@ -2257,13 +2190,13 @@
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="392"/>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="395"/>
         <source>Speech to Text</source>
-        <translation>Da sintesi vocale a testo</translation>
+        <translation>Speech to Text</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="409"/>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="412"/>
         <source>Text to Speech</source>
-        <translation>Testo in sintesi vocale</translation>
+        <translation>Text to Speech</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="419"/>
@@ -2288,33 +2221,38 @@
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="466"/>
         <source>Use %1 to make a new one.</source>
-        <translation>Usa %1 per crearne uno nuova.</translation>
+        <translation>Usa %1 per crearne una nuova.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="495"/>
         <source>Save File</source>
-        <translation type="unfinished">Salva file</translation>
+        <translation>Salva file</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="497"/>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="511"/>
         <source>All supported files</source>
-        <translation type="unfinished">Tutti i file supportati</translation>
+        <translation>Tutti i file supportati</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="498"/>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="512"/>
         <source>All files</source>
-        <translation type="unfinished">Tutti i file</translation>
+        <translation>Tutti i file</translation>
     </message>
     <message>
         <location filename="../desktop/qml/RuleMgmtPage.qml" line="509"/>
         <source>Open file</source>
-        <translation type="unfinished">Apri file</translation>
+        <translation>Apri file</translation>
     </message>
 </context>
 <context>
     <name>ScrollTextArea</name>
+    <message>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="116"/>
+        <source>Insert control tag</source>
+        <translation>Inserisci il tag di controllo</translation>
+    </message>
     <message>
         <location filename="../desktop/qml/ScrollTextArea.qml" line="148"/>
         <source>Read selection</source>
@@ -2328,12 +2266,12 @@
     <message>
         <location filename="../desktop/qml/ScrollTextArea.qml" line="162"/>
         <source>Read from cursor position</source>
-        <translation>Leggere dalla posizione del cursore</translation>
+        <translation>Leggi dalla posizione del cursore</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ScrollTextArea.qml" line="175"/>
         <source>Read to cursor position</source>
-        <translation>Leggi nella posizione del cursore</translation>
+        <translation>Leggi fino alla posizione del cursore</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ScrollTextArea.qml" line="193"/>
@@ -2356,19 +2294,14 @@
         <translation>Traduci nella posizione del cursore</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="116"/>
-        <source>Insert control tag</source>
-        <translation>Inserisci il tag di controllo</translation>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="258"/>
+        <source>The text format may be incorrect!</source>
+        <translation>Il formato del testo potrebbe essere errato!</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ScrollTextArea.qml" line="258"/>
         <source>Text format</source>
         <translation>Formato testo</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="258"/>
-        <source>The text format may be incorrect!</source>
-        <translation>Il formato del testo potrebbe essere errato!</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ScrollTextArea.qml" line="272"/>
@@ -2379,7 +2312,7 @@
         <location filename="../desktop/qml/ScrollTextArea.qml" line="284"/>
         <location filename="../desktop/qml/ScrollTextArea.qml" line="291"/>
         <source>Toggle Hanzi/Pinyin</source>
-        <translation type="unfinished"></translation>
+        <translation>Passa da Hanzi a Pinyin e viceversa</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ScrollTextArea.qml" line="299"/>
@@ -2409,7 +2342,7 @@
         <location filename="../desktop/qml/ScrollTextArea.qml" line="364"/>
         <location filename="../desktop/qml/ScrollTextArea.qml" line="371"/>
         <source>Redo</source>
-        <translation>Rifare</translation>
+        <translation>Ripeti</translation>
     </message>
 </context>
 <context>
@@ -2436,13 +2369,13 @@
         <location filename="../sfos/qml/SettingsPage.qml" line="49"/>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="49"/>
         <source>Language</source>
-        <translation type="unfinished">Lingua</translation>
+        <translation>Lingua</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="53"/>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="54"/>
         <source>English</source>
-        <translation type="unfinished">Inglese</translation>
+        <translation>Inglese</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="61"/>
@@ -2507,18 +2440,6 @@
         <translation>Specifica dove aggiungere nuovo testo a una nota.</translation>
     </message>
     <message>
-        <source>Subtitles support</source>
-        <translation type="vanished">Supporto per i sottotitoli</translation>
-    </message>
-    <message>
-        <source>Enable support for subtitles.</source>
-        <translation type="vanished">Abilita il supporto per i sottotitoli.</translation>
-    </message>
-    <message>
-        <source>When this option is enabled, options related to subtitles are visible in the user interface.</source>
-        <translation type="vanished">Quando questa opzione è abilitata, le opzioni relative ai sottotitoli sono visibili nell&apos;interfaccia utente.</translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="161"/>
         <location filename="../sfos/qml/SettingsPage.qml" line="261"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="47"/>
@@ -2560,7 +2481,7 @@
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="222"/>
         <source>Speech will be automatically translated into English.</source>
-        <translation>Il discorso verrà tradotto automaticamente in inglese.</translation>
+        <translation>Il parlato verrà tradotto automaticamente in inglese.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="215"/>
@@ -2585,42 +2506,22 @@
         <location filename="../sfos/qml/SettingsPage.qml" line="756"/>
         <location filename="../desktop/qml/SettingsGeneralPage.qml" line="127"/>
         <source>When importing an HTML, extract only the readable text</source>
-        <translation type="unfinished">Quando si importa un file HTML, estrarre solo il testo leggibile.</translation>
+        <translation>Durante l&apos;importazione di un HTML, estrai solo il testo leggibile</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="119"/>
         <source>Subtitles and inline timestamps support</source>
-        <translation type="unfinished">Supporto per sottotitoli e timestamp in linea</translation>
+        <translation>Supporto per sottotitoli e timestamp inline</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="120"/>
         <source>Enable support for subtitles and inline timestamps.</source>
-        <translation type="unfinished">Abilita il supporto per i sottotitoli e i timestamp in linea.</translation>
+        <translation>Abilita il supporto per sottotitoli e timestamp inline.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="121"/>
         <source>When this option is enabled, options related to subtitles and inline timestamps are visible in the user interface.</source>
-        <translation type="unfinished">Quando questa opzione è abilitata, le opzioni relative ai sottotitoli e ai timestamp in linea sono visibili nell&apos;interfaccia utente.</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="128"/>
-        <source>Keep content below camera cutout</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="139"/>
-        <source>Don&apos;t add extra padding</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="140"/>
-        <source>Add extra padding</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="151"/>
-        <source>Controls whether extra padding is added to keep content below the camera cutout (the notch at the top of the screen).</source>
-        <translation type="unfinished"></translation>
+        <translation>Quando questa opzione è abilitata, le opzioni relative a sottotitoli e timestamp inline sono visibili nell&apos;interfaccia utente.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="181"/>
@@ -2636,13 +2537,13 @@
         <location filename="../sfos/qml/SettingsPage.qml" line="720"/>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="99"/>
         <location filename="../desktop/qml/SettingsMntPage.qml" line="37"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="65"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="66"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="49"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="51"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="53"/>
         <location filename="../desktop/qml/Translator.qml" line="574"/>
         <source>Listen</source>
-        <translation>Ascoltare</translation>
+        <translation>Ascolta</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="183"/>
@@ -2655,33 +2556,6 @@
         <location filename="../desktop/qml/SettingsSttPage.qml" line="52"/>
         <source>After clicking on the %1 button, listening is always turn on.</source>
         <translation>Dopo aver fatto clic sul pulsante %1, l&apos;ascolto è sempre attivo.</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="237"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="103"/>
-        <source>To read translated text, enable the %1 option in Translator settings.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="237"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="238"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="697"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="705"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="35"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="40"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="103"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="104"/>
-        <location filename="../desktop/qml/Translator.qml" line="565"/>
-        <source>Echo translation</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="238"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="705"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="40"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="104"/>
-        <source>When both options are on, %1 takes precedence.</source>
-        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="244"/>
@@ -2702,135 +2576,6 @@
         <translation>Mettere temporaneamente in pausa l&apos;ascolto per la durata dell&apos;elaborazione audio.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="290"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="142"/>
-        <source>Use Pinyin</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="294"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="143"/>
-        <source>When transcribing Chinese, use Pinyin instead of Chinese characters.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="557"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="62"/>
-        <source>Normalized volume</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="574"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="64"/>
-        <source>Adjusts final playback volume after normalization.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="575"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="65"/>
-        <source>Set below 100% to reduce loudness.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="591"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="77"/>
-        <source>Insert custom pause between sentences</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="595"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="78"/>
-        <source>Override default TTS engine sentence pauses with a custom silence duration.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="596"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="79"/>
-        <source>This option has no effect when %1 is disabled.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="609"/>
-        <location filename="../desktop/qml/SettingsTtsPage.qml" line="86"/>
-        <source>Sentence pause duration</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="686"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="28"/>
-        <source>Clean up the text</source>
-        <translation type="unfinished">Pulisci il testo</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="690"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="29"/>
-        <source>Remove duplicate whitespaces and extra line breaks in the text before translation.</source>
-        <translation type="unfinished">Rimuovi gli spazi bianchi duplicati e le interruzioni di riga extra nel testo prima della traduzione.</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="691"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="30"/>
-        <source>If the input text is incorrectly formatted, this option may improve the translation quality.</source>
-        <translation type="unfinished">Se il testo immesso è formattato in modo errato, questa opzione potrebbe migliorare la qualità della traduzione.</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="701"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="36"/>
-        <location filename="../desktop/qml/Translator.qml" line="573"/>
-        <source>When text is inserted using Speech to Text (%1 button), it is translated to the chosen language and immediately read aloud using the selected Text to Speech model.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="703"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="38"/>
-        <source>This option works in Translator only. To echo text before translation, enable the %1 option in Speech to Text settings.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="709"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="52"/>
-        <source>Voice options in translator mode</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="719"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="720"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="64"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="65"/>
-        <source>Show %1 option</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="719"/>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="107"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="64"/>
-        <source>Read</source>
-        <translation type="unfinished">Leggere</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="721"/>
-        <source>Show both options</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="734"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="53"/>
-        <source>Choose which voice options appear in translator mode.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="740"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="45"/>
-        <source>Translate to Pinyin</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="744"/>
-        <location filename="../desktop/qml/SettingsMntPage.qml" line="46"/>
-        <source>When translating into Chinese, use Pinyin instead of Chinese characters.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="750"/>
         <source>Other</source>
         <translation>Altro</translation>
@@ -2839,31 +2584,31 @@
         <location filename="../sfos/qml/SettingsPage.qml" line="776"/>
         <location filename="../desktop/qml/SettingsGeneralPage.qml" line="170"/>
         <source>Clear cache</source>
-        <translation type="unfinished"></translation>
+        <translation>Svuota la cache</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="783"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="86"/>
         <source>Unload model after inactivity</source>
-        <translation type="unfinished"></translation>
+        <translation>Rimuovi il modello dalla memoria dopo inattività</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="784"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="87"/>
         <source>Automatically unload the model from memory after a period of inactivity.</source>
-        <translation type="unfinished"></translation>
+        <translation>Rimuove automaticamente il modello dalla memoria dopo un periodo di inattività.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="785"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="88"/>
         <source>This frees up memory, but the model will need to reload the next time it&apos;s used.</source>
-        <translation type="unfinished"></translation>
+        <translation>Questo libera memoria, ma il modello dovrà essere ricaricato al successivo utilizzo.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="793"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="103"/>
         <source>Unload all models</source>
-        <translation type="unfinished"></translation>
+        <translation>Rimuovi tutti i modelli dalla memoria</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="798"/>
@@ -2890,41 +2635,6 @@
         <translation>Imposta predefinito</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="832"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="197"/>
-        <source>Log to file</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="833"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="198"/>
-        <source>Writes diagnostic logs to a file.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="834"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="199"/>
-        <source>Helps with troubleshooting.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="835"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="200"/>
-        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="206"/>
-        <source>Logs are saved to: %1</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="823"/>
-        <source>Reset tips and hints</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="825"/>
-        <source>Resetting tips and hints</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="477"/>
         <location filename="../desktop/qml/SettingsPage.qml" line="78"/>
         <location filename="../desktop/qml/SettingsPage.qml" line="114"/>
@@ -2937,28 +2647,11 @@
         <translation>Velocità del parlato</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsPage.qml" line="27"/>
-        <source>Restart the application to apply changes.</source>
-        <translation>Riavviare l&apos;applicazione per applicare le modifiche.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsPage.qml" line="81"/>
-        <location filename="../desktop/qml/SettingsPage.qml" line="129"/>
-        <source>Advanced</source>
-        <translation>Avanzato</translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="35"/>
         <location filename="../desktop/qml/SettingsPage.qml" line="76"/>
         <location filename="../desktop/qml/SettingsPage.qml" line="104"/>
         <source>User Interface</source>
         <translation>Interfaccia utente</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsPage.qml" line="80"/>
-        <location filename="../desktop/qml/SettingsPage.qml" line="124"/>
-        <source>Accessibility</source>
-        <translation>Accessibilità</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="505"/>
@@ -3072,16 +2765,69 @@
         <translation>Modalità eco</translation>
     </message>
     <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="128"/>
+        <source>Keep content below camera cutout</source>
+        <translation>Mantieni il contenuto sotto il foro della fotocamera</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="139"/>
+        <source>Don&apos;t add extra padding</source>
+        <translation>Non aggiungere spaziatura extra</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="140"/>
+        <source>Add extra padding</source>
+        <translation>Aggiungi spaziatura extra</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="151"/>
+        <source>Controls whether extra padding is added to keep content below the camera cutout (the notch at the top of the screen).</source>
+        <translation>Controlla se aggiungere spaziatura extra per mantenere il contenuto sotto il foro della fotocamera (la tacca nella parte superiore dello schermo).</translation>
+    </message>
+    <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="236"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="102"/>
         <source>After processing, the decoded text will be immediately read out using the currently set Text to Speech model.</source>
-        <translation>Dopo l&apos;elaborazione, il testo decodificato verrà immediatamente letto utilizzando il modello di conversione da testo a voce attualmente impostato.</translation>
+        <translation>Dopo l&apos;elaborazione, il testo decodificato verrà immediatamente letto utilizzando il modello Text to Speech attualmente impostato.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsPage.qml" line="75"/>
-        <location filename="../desktop/qml/SettingsPage.qml" line="99"/>
-        <source>General</source>
-        <translation>Generale</translation>
+        <location filename="../sfos/qml/SettingsPage.qml" line="237"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="103"/>
+        <source>To read translated text, enable the %1 option in Translator settings.</source>
+        <translation>Per leggere il testo tradotto, abilita l&apos;opzione %1 nelle impostazioni del Traduttore.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="237"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="238"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="697"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="705"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="35"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="40"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="103"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="104"/>
+        <location filename="../desktop/qml/Translator.qml" line="565"/>
+        <source>Echo translation</source>
+        <translation>Eco della traduzione</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="238"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="705"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="40"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="104"/>
+        <source>When both options are on, %1 takes precedence.</source>
+        <translation>Quando entrambe le opzioni sono attive, %1 ha la precedenza.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="290"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="142"/>
+        <source>Use Pinyin</source>
+        <translation>Usa il Pinyin</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="294"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="143"/>
+        <source>When transcribing Chinese, use Pinyin instead of Chinese characters.</source>
+        <translation>Quando si trascrive il cinese, usa il Pinyin al posto dei caratteri cinesi.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="348"/>
@@ -3130,13 +2876,13 @@
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="447"/>
         <source>Inline timestamp</source>
-        <translation type="unfinished">Timestamp in linea</translation>
+        <translation>Timestamp inline</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="454"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="225"/>
         <source>Timestamp interval</source>
-        <translation type="unfinished">Intervallo di timestamp</translation>
+        <translation>Intervallo dei timestamp</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="515"/>
@@ -3207,17 +2953,134 @@
         <translation>Se riscontri questo problema, disattiva questa opzione.</translation>
     </message>
     <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="557"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="62"/>
+        <source>Normalized volume</source>
+        <translation>Volume normalizzato</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="574"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="64"/>
+        <source>Adjusts final playback volume after normalization.</source>
+        <translation>Regola il volume finale di riproduzione dopo la normalizzazione.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="575"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="65"/>
+        <source>Set below 100% to reduce loudness.</source>
+        <translation>Imposta un valore inferiore al 100% per ridurre il volume.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="591"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="77"/>
+        <source>Insert custom pause between sentences</source>
+        <translation>Inserisci una pausa personalizzata tra le frasi</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="595"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="78"/>
+        <source>Override default TTS engine sentence pauses with a custom silence duration.</source>
+        <translation>Sostituisce le pause tra le frasi predefinite del motore TTS con una durata di silenzio personalizzata.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="596"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="79"/>
+        <source>This option has no effect when %1 is disabled.</source>
+        <translation>Questa opzione non ha effetto quando %1 è disattivata.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="609"/>
+        <location filename="../desktop/qml/SettingsTtsPage.qml" line="86"/>
+        <source>Sentence pause duration</source>
+        <translation>Durata della pausa tra le frasi</translation>
+    </message>
+    <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="671"/>
         <location filename="../desktop/qml/SettingsPage.qml" line="79"/>
         <location filename="../desktop/qml/SettingsPage.qml" line="119"/>
         <source>Translator</source>
-        <translation type="unfinished">Traduttore</translation>
+        <translation>Traduttore</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="677"/>
         <location filename="../desktop/qml/SettingsMntPage.qml" line="23"/>
         <source>Translate as you type</source>
-        <translation type="unfinished">Tradurre durante la digitazione</translation>
+        <translation>Tradurre durante la digitazione</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="686"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="28"/>
+        <source>Clean up the text</source>
+        <translation>Pulisci il testo</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="690"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="29"/>
+        <source>Remove duplicate whitespaces and extra line breaks in the text before translation.</source>
+        <translation>Rimuovi gli spazi bianchi duplicati e le interruzioni di riga extra nel testo prima della traduzione.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="691"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="30"/>
+        <source>If the input text is incorrectly formatted, this option may improve the translation quality.</source>
+        <translation>Se il testo immesso è formattato in modo errato, questa opzione potrebbe migliorare la qualità della traduzione.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="701"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="36"/>
+        <location filename="../desktop/qml/Translator.qml" line="573"/>
+        <source>When text is inserted using Speech to Text (%1 button), it is translated to the chosen language and immediately read aloud using the selected Text to Speech model.</source>
+        <translation>Quando il testo viene inserito tramite Speech to Text (pulsante %1), viene tradotto nella lingua scelta e subito letto ad alta voce usando il modello Text to Speech selezionato.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="703"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="38"/>
+        <source>This option works in Translator only. To echo text before translation, enable the %1 option in Speech to Text settings.</source>
+        <translation>Questa opzione funziona solo nel Traduttore. Per riprodurre il testo prima della traduzione, abilita l&apos;opzione %1 nelle impostazioni di Speech to Text.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="709"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="53"/>
+        <source>Voice options in translator mode</source>
+        <translation>Opzioni vocali in modalità traduttore</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="719"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="720"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="65"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="66"/>
+        <source>Show %1 option</source>
+        <translation>Mostra l&apos;opzione %1</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="719"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="107"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="65"/>
+        <source>Read</source>
+        <translation>Leggi</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="721"/>
+        <source>Show both options</source>
+        <translation>Mostra entrambe le opzioni</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="734"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="54"/>
+        <source>Choose which voice options appear in translator mode.</source>
+        <translation>Scegli quali opzioni vocali appaiono in modalità traduttore.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="740"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="46"/>
+        <source>Translate to Pinyin</source>
+        <translation>Traduci in Pinyin</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="744"/>
+        <location filename="../desktop/qml/SettingsMntPage.qml" line="47"/>
+        <source>When translating into Chinese, use Pinyin instead of Chinese characters.</source>
+        <translation>Quando si traduce in cinese, usa il Pinyin al posto dei caratteri cinesi.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="765"/>
@@ -3226,49 +3089,39 @@
         <translation>Svuota la cache alla chiusura</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="33"/>
-        <source>Use global keyboard shortcuts</source>
-        <translation>Utilizza i tasti di scelta rapida globali</translation>
+        <location filename="../sfos/qml/SettingsPage.qml" line="832"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="197"/>
+        <source>Log to file</source>
+        <translation>Registra su file</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="40"/>
-        <source>Shortcuts allow you to start or stop listening and reading using keyboard.</source>
-        <translation>Le scorciatoie ti consentono di avviare o interrompere l&apos;ascolto e la lettura utilizzando la tastiera.</translation>
+        <location filename="../sfos/qml/SettingsPage.qml" line="833"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="198"/>
+        <source>Writes diagnostic logs to a file.</source>
+        <translation>Scrive i log diagnostici in un file.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="41"/>
-        <source>Speech to Text result can be appended to the current note, inserted into any active window (currently in focus) or copied to the clipboard.</source>
-        <translation>Il risultato della sintesi vocale in testo può essere aggiunto alla nota corrente, inserito in qualsiasi finestra attiva (attualmente in primo piano) o copiato negli appunti.</translation>
+        <location filename="../sfos/qml/SettingsPage.qml" line="834"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="199"/>
+        <source>Helps with troubleshooting.</source>
+        <translation>Utile per la risoluzione dei problemi.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="42"/>
-        <source>Text to Speech reading can be from current note or from text in the clipboard.</source>
-        <translation>La lettura della sintesi vocale può avvenire dalla nota corrente o dal testo negli appunti.</translation>
+        <location filename="../sfos/qml/SettingsPage.qml" line="835"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="200"/>
+        <location filename="../desktop/qml/SettingsGeneralPage.qml" line="206"/>
+        <source>Logs are saved to: %1</source>
+        <translation>I log vengono salvati in: %1</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="43"/>
-        <source>Keyboard shortcuts function even when the application is not active (e.g. minimized or in the background).</source>
-        <translation>Le scorciatoie da tastiera funzionano anche quando l&apos;applicazione non è attiva (ad esempio ridotta a icona o in background).</translation>
+        <location filename="../sfos/qml/SettingsPage.qml" line="823"/>
+        <source>Reset tips and hints</source>
+        <translation>Reimposta suggerimenti e consigli</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="51"/>
-        <source>Configure global keyboard shortcuts</source>
-        <translation>Configurare le scorciatoie da tastiera globale</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="68"/>
-        <source>Global keyboard shortcuts are managed through the %1.</source>
-        <translation>Le scorciatoie da tastiera globale vengono gestite tramite %1.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="69"/>
-        <source>Use your desktop environment configuration tool to change key bindings.</source>
-        <translation>Per modificare le associazioni dei tasti, utilizzare lo strumento di configurazione dell&apos;ambiente desktop.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="76"/>
-        <source>Global keyboard shortcuts</source>
-        <translation>Tasti di scelta rapida globali</translation>
+        <location filename="../sfos/qml/SettingsPage.qml" line="825"/>
+        <source>Resetting tips and hints</source>
+        <translation>Reimpostazione di suggerimenti e consigli</translation>
     </message>
     <message>
         <location filename="../src/settings.h" line="123"/>
@@ -3318,7 +3171,7 @@
     <message>
         <location filename="../src/settings.h" line="160"/>
         <source>Start reading text selected in active window</source>
-        <translation type="unfinished">Avvia lettura del testo selezionato nella finestra attiva</translation>
+        <translation>Avvia la lettura del testo selezionato nella finestra attiva</translation>
     </message>
     <message>
         <location filename="../src/settings.h" line="164"/>
@@ -3349,6 +3202,149 @@
         <location filename="../src/settings.h" line="179"/>
         <source>Switch to previous TTS model</source>
         <translation>Passa al modello TTS precedente</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="52"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="138"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="72"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="75"/>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="53"/>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="134"/>
+        <source>Auto</source>
+        <translation>Automatico</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="255"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="119"/>
+        <source>Pause listening while processing</source>
+        <translation>Metti in pausa l&apos;ascolto durante l&apos;elaborazione</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="260"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="121"/>
+        <source>This option can be useful when %1 is %2.</source>
+        <translation>Questa opzione può essere utile quando %1 è %2.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="190"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="444"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="692"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="878"/>
+        <source>Profile</source>
+        <translation>Profilo</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="211"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="445"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="693"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="879"/>
+        <source>Profiles allow you to change the processing parameters in the engine.</source>
+        <translation>I profili consentono di modificare i parametri di elaborazione nel motore.</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="212"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="446"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="694"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="880"/>
+        <source>You can set the parameters to get the fastest processing (%1) or the highest accuracy (%2).</source>
+        <translation>È possibile impostare i parametri per ottenere l&apos;elaborazione più rapida (%1) o la massima precisione (%2).</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="199"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="213"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="447"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="461"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="695"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="709"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="881"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="895"/>
+        <source>Best performance</source>
+        <translation>Prestazione migliore</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="200"/>
+        <location filename="../sfos/qml/SettingsPage.qml" line="214"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="448"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="462"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="696"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="710"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="882"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="896"/>
+        <source>Best quality</source>
+        <translation>Qualità migliore</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="268"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="128"/>
+        <source>Play tone when starting and stopping listening</source>
+        <translation>Riproduci il tono all&apos;avvio e all&apos;interruzione dell&apos;ascolto</translation>
+    </message>
+    <message>
+        <location filename="../sfos/qml/SettingsPage.qml" line="272"/>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="129"/>
+        <source>Play an audible tone when starting and stopping listening.</source>
+        <translation>Riproduce un segnale acustico all&apos;avvio e all&apos;interruzione dell&apos;ascolto.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="33"/>
+        <source>Use global keyboard shortcuts</source>
+        <translation>Utilizza le scorciatoie da tastiera globali</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="40"/>
+        <source>Shortcuts allow you to start or stop listening and reading using keyboard.</source>
+        <translation>Le scorciatoie ti consentono di avviare o interrompere l&apos;ascolto e la lettura utilizzando la tastiera.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="41"/>
+        <source>Speech to Text result can be appended to the current note, inserted into any active window (currently in focus) or copied to the clipboard.</source>
+        <translation>Il risultato di Speech to Text può essere aggiunto alla nota corrente, inserito in qualsiasi finestra attiva (attualmente in primo piano) o copiato negli appunti.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="42"/>
+        <source>Text to Speech reading can be from current note or from text in the clipboard.</source>
+        <translation>La lettura con Text to Speech può avvenire dalla nota corrente o dal testo negli appunti.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="43"/>
+        <source>Keyboard shortcuts function even when the application is not active (e.g. minimized or in the background).</source>
+        <translation>Le scorciatoie da tastiera funzionano anche quando l&apos;applicazione non è attiva (ad esempio ridotta a icona o in background).</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="51"/>
+        <source>Configure global keyboard shortcuts</source>
+        <translation>Configurare le scorciatoie da tastiera globali</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="68"/>
+        <source>Global keyboard shortcuts are managed through the %1.</source>
+        <translation>Le scorciatoie da tastiera globali vengono gestite tramite %1.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="69"/>
+        <source>Use your desktop environment configuration tool to change key bindings.</source>
+        <translation>Per modificare le associazioni dei tasti, utilizzare lo strumento di configurazione dell&apos;ambiente desktop.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="76"/>
+        <source>Global keyboard shortcuts</source>
+        <translation>Scorciatoie da tastiera globali</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="99"/>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="107"/>
+        <source>Hold behavior for %1 shortcuts</source>
+        <translation>Comportamento di pressione prolungata per le scorciatoie %1</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="100"/>
+        <source>Hold the shortcut key to start listening, release it to stop.</source>
+        <translation>Tieni premuto il tasto di scelta rapida per iniziare l&apos;ascolto, rilascialo per interromperlo.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="108"/>
+        <source>Hold the shortcut key to start reading, release it to cancel.</source>
+        <translation>Tieni premuto il tasto di scelta rapida per iniziare la lettura, rilascialo per annullarla.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="113"/>
@@ -3408,7 +3404,12 @@
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="138"/>
         <source>Stops listening. The already captured voice is decoded into text.</source>
-        <translation>Ferma ascolto. La voce registrata viene convertita in testo.</translation>
+        <translation>Interrompe l&apos;ascolto. La voce già acquisita viene decodificata in testo.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="139"/>
+        <source>Transcribe a file specified by command-line %1 option.</source>
+        <translation>Trascrive un file specificato dall&apos;opzione %1 della riga di comando.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="140"/>
@@ -3421,49 +3422,24 @@
         <translation>Inizia a leggere il testo dagli appunti.</translation>
     </message>
     <message>
-        <source>Starts reading text from command-line option --text.</source>
-        <translation type="vanished">Avvia la lettura del testo dall&apos;opzione della riga di comando --text.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="99"/>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="107"/>
-        <source>Hold behavior for %1 shortcuts</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="100"/>
-        <source>Hold the shortcut key to start listening, release it to stop.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="108"/>
-        <source>Hold the shortcut key to start reading, release it to cancel.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="139"/>
-        <source>Transcribe a file specified by command-line %1 option.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="142"/>
         <source>Starts reading text from command-line %1 option.</source>
-        <translation type="unfinished">Avvia la lettura del testo dall&apos;opzione %1 della riga di comando.</translation>
+        <translation>Avvia la lettura del testo dall&apos;opzione %1 della riga di comando.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="143"/>
         <source>Starts reading text from a file specified by command-line %1 option.</source>
-        <translation type="unfinished">Avvia la lettura del testo da un file specificato dall&apos;opzione %1 della riga di comando.</translation>
+        <translation>Avvia la lettura del testo di un file specificato dall&apos;opzione %1 della riga di comando.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="144"/>
         <source>Starts reading text of a web page specified by command-line %1 option.</source>
-        <translation type="unfinished">Avvia la lettura del testo di una pagina web specificata dall&apos;opzione %1 della riga di comando.</translation>
+        <translation>Avvia la lettura del testo di una pagina web specificata dall&apos;opzione %1 della riga di comando.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="145"/>
         <source>Start reading text selected in the active window.</source>
-        <translation type="unfinished">Avvia la lettura del testo selezionato nella finestra attiva.</translation>
+        <translation>Avvia la lettura del testo selezionato nella finestra attiva.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAccessebilityPage.qml" line="146"/>
@@ -3544,8 +3520,9 @@
         <translation>Disponibilità di funzionalità opzionali</translation>
     </message>
     <message>
-        <source>CPU options</source>
-        <translation type="vanished">Opzioni della CPU</translation>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="60"/>
+        <source>CPU and memory options</source>
+        <translation>Opzioni di CPU e memoria</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="64"/>
@@ -3564,14 +3541,34 @@
         <translation>Imposta il numero massimo di thread CPU simultanei.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="52"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="138"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="72"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="75"/>
-        <location filename="../desktop/qml/SettingsUiPage.qml" line="53"/>
-        <location filename="../desktop/qml/SettingsUiPage.qml" line="134"/>
-        <source>Auto</source>
-        <translation>Automatico</translation>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="95"/>
+        <source>Inactivity timeout</source>
+        <translation>Timeout di inattività</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="97"/>
+        <source>After a specified number of seconds of inactivity, the model will be unloaded to free up memory.</source>
+        <translation>Dopo il numero di secondi di inattività specificato, il modello verrà rimosso dalla memoria per liberarla.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="98"/>
+        <source>Lower values save memory but slow down the next response, as model needs to be reloaded.</source>
+        <translation>Valori più bassi risparmiano memoria ma rallentano la risposta successiva, perché il modello deve essere ricaricato.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="99"/>
+        <source>Higher values keep responses fast but hold memory longer.</source>
+        <translation>Valori più alti mantengono rapide le risposte ma occupano la memoria più a lungo.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="108"/>
+        <source>Unloads all active models to free up memory.</source>
+        <translation>Rimuove dalla memoria tutti i modelli attivi per liberarla.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="109"/>
+        <source>Models will reload automatically when needed.</source>
+        <translation>I modelli verranno ricaricati automaticamente quando necessario.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="115"/>
@@ -3618,45 +3615,6 @@
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="175"/>
         <source>Try to find %1 compatible integrated graphic cards in the system.</source>
         <translation>Prova a trovare %1 schede grafiche integrate compatibili nel sistema.</translation>
-    </message>
-    <message>
-        <source>Try to find %1 compatible hardware in the system.</source>
-        <translation type="vanished">Prova a trovare l&apos;hardware compatibile con %1 nel sistema.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="60"/>
-        <source>CPU and memory options</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="95"/>
-        <source>Inactivity timeout</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="97"/>
-        <source>After a specified number of seconds of inactivity, the model will be unloaded to free up memory.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="98"/>
-        <source>Lower values save memory but slow down the next response, as model needs to be reloaded.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="99"/>
-        <source>Higher values keep responses fast but hold memory longer.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="108"/>
-        <source>Unloads all active models to free up memory.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="109"/>
-        <source>Models will reload automatically when needed.</source>
-        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="230"/>
@@ -3766,12 +3724,21 @@
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="316"/>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="324"/>
         <source>Disable detection of %1</source>
-        <translation type="unfinished">Disabilita il rilevamento di %1</translation>
+        <translation>Disattiva il rilevamento di %1</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="333"/>
         <source>Assume %1 is available</source>
-        <translation type="unfinished"></translation>
+        <translation>Considera %1 disponibile</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="339"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="348"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="381"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="388"/>
+        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="400"/>
+        <source>Insert into active window</source>
+        <translation>Inserisci nella finestra attiva</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="346"/>
@@ -3821,57 +3788,57 @@
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="419"/>
         <source>If %1 uses a non-standard location for the socket file, use %2 environment variable to set the location of that file.</source>
-        <translation type="unfinished"></translation>
+        <translation>Se %1 usa una posizione non standard per il file socket, usa la variabile d&apos;ambiente %2 per impostare la posizione di quel file.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="421"/>
         <source>Detailed error message: %1</source>
-        <translation type="unfinished"></translation>
+        <translation>Messaggio di errore dettagliato: %1</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="428"/>
         <source>Text to window method</source>
-        <translation type="unfinished">Metodo testo a finestra</translation>
+        <translation>Metodo di inserimento del testo nella finestra</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="429"/>
         <source>Method used to insert recognized text into the active window.</source>
-        <translation type="unfinished">Metodo utilizzato per inserire il testo riconosciuto nella finestra attiva.</translation>
+        <translation>Metodo usato per inserire il testo riconosciuto nella finestra attiva.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="440"/>
         <source>Simulate paste (%1)</source>
-        <translation type="unfinished">Simula incolla (%1)</translation>
+        <translation>Simula incolla (%1)</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="441"/>
         <source>Simulate paste in terminal (%1)</source>
-        <translation type="unfinished">Simula incolla nel terminale (%1)</translation>
+        <translation>Simula incolla nel terminale (%1)</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="442"/>
         <source>Simulate typing</source>
-        <translation type="unfinished">Simula digitazione</translation>
+        <translation>Simula digitazione</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="460"/>
         <source>Text from window method</source>
-        <translation type="unfinished">Metodo testo da finestra</translation>
+        <translation>Metodo di acquisizione del testo dalla finestra</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="461"/>
         <source>Method used to get selected text from the active window.</source>
-        <translation type="unfinished">Metodo utilizzato per ottenere il testo selezionato dalla finestra attiva.</translation>
+        <translation>Metodo usato per ottenere il testo selezionato dalla finestra attiva.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="471"/>
         <source>Simulate copy (%1)</source>
-        <translation type="unfinished">Simula copia (%1)</translation>
+        <translation>Simula copia (%1)</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="472"/>
         <source>Simulate copy in terminal (%1)</source>
-        <translation type="unfinished">Simula copia nel terminale (%1)</translation>
+        <translation>Simula copia nel terminale (%1)</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="486"/>
@@ -3881,21 +3848,12 @@
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="493"/>
         <source>Global keyboard shortcuts method</source>
-        <translation>Metodo delle scorciatoie da tastiera globale</translation>
+        <translation>Metodo delle scorciatoie da tastiera globali</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="494"/>
         <source>Method used to set global keyboard shortcuts.</source>
-        <translation>Metodo utilizzato per impostare le scorciatoie da tastiera globale.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="339"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="348"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="381"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="388"/>
-        <location filename="../desktop/qml/SettingsAdvancedPage.qml" line="400"/>
-        <source>Insert into active window</source>
-        <translation>Inserisci nella finestra attiva</translation>
+        <translation>Metodo utilizzato per impostare le scorciatoie da tastiera globali.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsGeneralPage.qml" line="35"/>
@@ -3914,7 +3872,7 @@
     <message>
         <location filename="../desktop/qml/SettingsGeneralPage.qml" line="42"/>
         <source>%1 allows you to create text transformations that can be applied after Speech to Text or before Text to Speech.</source>
-        <translation>%1 consente di creare trasformazioni di testo che possono essere applicate dopo la conversione da voce a testo o prima della conversione da testo a voce.</translation>
+        <translation>%1 consente di creare trasformazioni di testo che possono essere applicate dopo Speech to Text o prima di Text to Speech.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsGeneralPage.qml" line="43"/>
@@ -3949,7 +3907,30 @@
     <message>
         <location filename="../desktop/qml/SettingsGeneralPage.qml" line="175"/>
         <source>Delete all cached audio files.</source>
-        <translation type="unfinished"></translation>
+        <translation>Elimina tutti i file audio in cache.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsPage.qml" line="27"/>
+        <source>Restart the application to apply changes.</source>
+        <translation>Riavviare l&apos;applicazione per applicare le modifiche.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsPage.qml" line="75"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="99"/>
+        <source>General</source>
+        <translation>Generale</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsPage.qml" line="80"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="124"/>
+        <source>Accessibility</source>
+        <translation>Accessibilità</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsPage.qml" line="81"/>
+        <location filename="../desktop/qml/SettingsPage.qml" line="129"/>
+        <source>Advanced</source>
+        <translation>Avanzato</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="27"/>
@@ -3994,16 +3975,54 @@
         <translation>Per far funzionare %1, scarica il modello %2.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="255"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="119"/>
-        <source>Pause listening while processing</source>
-        <translation>Metti in pausa l&apos;ascolto durante l&apos;elaborazione</translation>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="111"/>
+        <source>This option only works with %1, %2 and %3 models.</source>
+        <translation>Questa opzione funziona solo con i modelli %1, %2 e %3.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="260"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="121"/>
-        <source>This option can be useful when %1 is %2.</source>
-        <translation>Questa opzione può essere utile quando %1 è %2.</translation>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="208"/>
+        <source>Inline timestamp settings</source>
+        <translation>Impostazioni dei timestamp inline</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="212"/>
+        <source>Template</source>
+        <translation>Modello</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="219"/>
+        <source>Edit</source>
+        <translation>Modifica</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="226"/>
+        <source>Minimum seconds between timestamps.</source>
+        <translation>Numero minimo di secondi tra i timestamp.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="245"/>
+        <source>Edit Timestamp Template</source>
+        <translation>Modifica il modello del timestamp</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="281"/>
+        <source>Available tokens:&lt;br&gt;&lt;b&gt;{hh}&lt;/b&gt; (hours), &lt;b&gt;{mm}&lt;/b&gt; (minutes), &lt;b&gt;{ss}&lt;/b&gt; (seconds), &lt;b&gt;{text}&lt;/b&gt; (transcribed text)</source>
+        <translation>Token disponibili:&lt;br&gt;&lt;b&gt;{hh}&lt;/b&gt; (ore), &lt;b&gt;{mm}&lt;/b&gt; (minuti), &lt;b&gt;{ss}&lt;/b&gt; (secondi), &lt;b&gt;{text}&lt;/b&gt; (testo trascritto)</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="296"/>
+        <source>Presets:</source>
+        <translation>Preimpostazioni:</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="301"/>
+        <source>Standard</source>
+        <translation>Standard</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsSttPage.qml" line="306"/>
+        <source>Short</source>
+        <translation>Breve</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="319"/>
@@ -4012,116 +4031,6 @@
         <location filename="../desktop/qml/SettingsTtsPage.qml" line="255"/>
         <source>Engine options</source>
         <translation>Opzioni del motore</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="190"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="444"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="692"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="878"/>
-        <source>Profile</source>
-        <translation>Profilo</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="211"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="445"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="693"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="879"/>
-        <source>Profiles allow you to change the processing parameters in the engine.</source>
-        <translation>I profili consentono di modificare i parametri di elaborazione nel motore.</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="212"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="446"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="694"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="880"/>
-        <source>You can set the parameters to get the fastest processing (%1) or the highest accuracy (%2).</source>
-        <translation>È possibile impostare i parametri per ottenere l&apos;elaborazione più rapida (%1) o la massima precisione (%2).</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="199"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="213"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="447"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="461"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="695"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="709"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="881"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="895"/>
-        <source>Best performance</source>
-        <translation>Prestazione migliore</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="200"/>
-        <location filename="../sfos/qml/SettingsPage.qml" line="214"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="448"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="462"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="696"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="710"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="882"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="896"/>
-        <source>Best quality</source>
-        <translation>Qualità migliore</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="268"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="128"/>
-        <source>Play tone when starting and stopping listening</source>
-        <translation>Riproduci il tono all&apos;avvio e all&apos;interruzione dell&apos;ascolto</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/SettingsPage.qml" line="272"/>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="129"/>
-        <source>Play an audible tone when starting and stopping listening.</source>
-        <translation>Riproduce un segnale acustico all&apos;avvio e all&apos;interruzione dell&apos;ascolto.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="111"/>
-        <source>This option only works with %1, %2 and %3 models.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="208"/>
-        <source>Inline timestamp settings</source>
-        <translation type="unfinished">Impostazioni timestamp in linea</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="212"/>
-        <source>Template</source>
-        <translation type="unfinished">Modello</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="219"/>
-        <source>Edit</source>
-        <translation type="unfinished">Modifica</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="226"/>
-        <source>Minimum seconds between timestamps.</source>
-        <translation type="unfinished">Minimo di secondi tra i timestamp.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="245"/>
-        <source>Edit Timestamp Template</source>
-        <translation type="unfinished">Modifica modello di timestamp</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="281"/>
-        <source>Available tokens:&lt;br&gt;&lt;b&gt;{hh}&lt;/b&gt; (hours), &lt;b&gt;{mm}&lt;/b&gt; (minutes), &lt;b&gt;{ss}&lt;/b&gt; (seconds), &lt;b&gt;{text}&lt;/b&gt; (transcribed text)</source>
-        <translation type="unfinished">Token disponibili:&lt;br&gt;&lt;b&gt;{hh}&lt;/b&gt; (ore), &lt;b&gt;{mm}&lt;/b&gt; (minuti), &lt;b&gt;{ss}&lt;/b&gt; (secondi), &lt;b&gt;{text}&lt;/b&gt; (testo trascritto)</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="296"/>
-        <source>Presets:</source>
-        <translation type="unfinished">Predefiniti:</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="301"/>
-        <source>Standard</source>
-        <translation type="unfinished">Standard</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsSttPage.qml" line="306"/>
-        <source>Short</source>
-        <translation type="unfinished">Breve</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="449"/>
@@ -4209,13 +4118,13 @@
         <location filename="../desktop/qml/SettingsSttPage.qml" line="603"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="783"/>
         <source>Temperature</source>
-        <translation type="unfinished"></translation>
+        <translation>Temperatura</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="621"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="801"/>
         <source>With a higher value the model produces more diverse, creative, and sometimes unpredictable outputs.</source>
-        <translation type="unfinished"></translation>
+        <translation>Con un valore più alto il modello produce risultati più vari, creativi e talvolta imprevedibili.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="629"/>
@@ -4253,12 +4162,12 @@
     <message>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="809"/>
         <source>Repetition Penalty</source>
-        <translation type="unfinished"></translation>
+        <translation>Penalità di ripetizione</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="827"/>
         <source>A higher value makes model less likely to repeat the same content.</source>
-        <translation type="unfinished"></translation>
+        <translation>Un valore più alto rende il modello meno propenso a ripetere lo stesso contenuto.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsTtsPage.qml" line="23"/>
@@ -4374,27 +4283,33 @@
     <message>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="120"/>
         <source>User interface color appearance</source>
-        <translation type="unfinished"></translation>
+        <translation>Aspetto cromatico dell&apos;interfaccia utente</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="121"/>
         <source>Force dark or light color appearance.</source>
-        <translation type="unfinished"></translation>
+        <translation>Forza l&apos;aspetto scuro o chiaro.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="122"/>
+        <location filename="../desktop/qml/SettingsUiPage.qml" line="166"/>
+        <source>Change if you observe problems with incorrect colors under a dark theme.</source>
+        <translation>Modificare se si osservano problemi con colori errati in un tema scuro.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="135"/>
         <source>Don&apos;t force any appearance</source>
-        <translation type="unfinished"></translation>
+        <translation>Non forzare alcun aspetto</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="136"/>
         <source>Force dark appearance</source>
-        <translation type="unfinished"></translation>
+        <translation>Forza l&apos;aspetto scuro</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="137"/>
         <source>Force light appearance</source>
-        <translation type="unfinished"></translation>
+        <translation>Forza l&apos;aspetto chiaro</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SettingsUiPage.qml" line="155"/>
@@ -4410,12 +4325,6 @@
         <location filename="../desktop/qml/SettingsUiPage.qml" line="165"/>
         <source>Application graphical interface style.</source>
         <translation>Stile dell&apos;interfaccia grafica dell&apos;applicazione.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SettingsUiPage.qml" line="122"/>
-        <location filename="../desktop/qml/SettingsUiPage.qml" line="166"/>
-        <source>Change if you observe problems with incorrect colors under a dark theme.</source>
-        <translation>Modificare se si osservano problemi con colori errati in un tema scuro.</translation>
     </message>
 </context>
 <context>
@@ -4452,7 +4361,7 @@
         <location filename="../sfos/qml/SpeechWidget.qml" line="48"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="123"/>
         <source>Downloading content...</source>
-        <translation type="unfinished">Download dei contenuti in corso...</translation>
+        <translation>Download del contenuto in corso...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="49"/>
@@ -4469,7 +4378,7 @@
         <location filename="../sfos/qml/SpeechWidget.qml" line="52"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="127"/>
         <source>Getting ready, please wait...</source>
-        <translation>Quasi pronto, attendere prego...</translation>
+        <translation>Preparazione in corso, attendere...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="53"/>
@@ -4481,21 +4390,13 @@
         <location filename="../sfos/qml/SpeechWidget.qml" line="55"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="135"/>
         <source>Importing from file...</source>
-        <translation type="unfinished"></translation>
+        <translation>Importazione da file in corso...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="57"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="138"/>
         <source>Exporting to file...</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Importing from a file...</source>
-        <translation type="vanished">Importazione da un file...</translation>
-    </message>
-    <message>
-        <source>Exporting to a file...</source>
-        <translation type="vanished">Esportazione in un file...</translation>
+        <translation>Esportazione in file in corso...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="60"/>
@@ -4525,7 +4426,7 @@
         <location filename="../sfos/qml/SpeechWidget.qml" line="66"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="156"/>
         <source>Reading a note...</source>
-        <translation>Leggere una nota...</translation>
+        <translation>Sto leggendo la nota...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="59"/>
@@ -4540,8 +4441,14 @@
         <translation>Occupato...</translation>
     </message>
     <message>
-        <source>Repairing the text...</source>
-        <translation type="vanished">Riparazione del testo...</translation>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="129"/>
+        <source>Converting text...</source>
+        <translation>Conversione del testo in corso...</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="149"/>
+        <source>Keep talking... (processing your last sentence while you talk)</source>
+        <translation>Continua a parlare... (sto elaborando l&apos;ultima frase mentre parli)</translation>
     </message>
     <message>
         <location filename="../desktop/qml/SpeechWidget.qml" line="227"/>
@@ -4556,24 +4463,14 @@
         <translation>Metti in pausa la lettura</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="263"/>
+        <source>Stops listening. The already captured voice is decoded into text.</source>
+        <translation>Interrompe l&apos;ascolto. La voce già acquisita viene decodificata in testo.</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/SpeechWidget.qml" line="274"/>
         <source>Stop</source>
         <translation>Ferma</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="263"/>
-        <source>Stops listening. The already captured voice is decoded into text.</source>
-        <translation>Smette di ascoltare. La voce già catturata viene decodificata in testo.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="129"/>
-        <source>Converting text...</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="149"/>
-        <source>Keep talking... (processing your last sentence while you talk)</source>
-        <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../desktop/qml/SpeechWidget.qml" line="289"/>
@@ -4584,16 +4481,6 @@
 </context>
 <context>
     <name>StreamSelectionDialog</name>
-    <message>
-        <location filename="../desktop/qml/StreamSelectionDialog.qml" line="49"/>
-        <source>Import selected stream</source>
-        <translation>Importa il flusso selezionato</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/StreamSelectionDialog.qml" line="64"/>
-        <source>Cancel</source>
-        <translation>Annulla</translation>
-    </message>
     <message>
         <location filename="../sfos/qml/StreamSelectionDialog.qml" line="54"/>
         <location filename="../desktop/qml/StreamSelectionDialog.qml" line="81"/>
@@ -4609,7 +4496,17 @@
         <location filename="../sfos/qml/StreamSelectionDialog.qml" line="78"/>
         <location filename="../desktop/qml/StreamSelectionDialog.qml" line="100"/>
         <source>Speech to Text model has not been set up yet.</source>
-        <translation>Il modello di sintesi vocale non è stato ancora configurato.</translation>
+        <translation>Il modello Speech to Text non è stato ancora configurato.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/StreamSelectionDialog.qml" line="49"/>
+        <source>Import selected stream</source>
+        <translation>Importa il flusso selezionato</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/StreamSelectionDialog.qml" line="64"/>
+        <source>Cancel</source>
+        <translation>Annulla</translation>
     </message>
 </context>
 <context>
@@ -4688,7 +4585,7 @@
         <location filename="../sfos/qml/Translator.qml" line="172"/>
         <location filename="../desktop/qml/Translator.qml" line="153"/>
         <source>Inline timestamps</source>
-        <translation type="unfinished">Timestamp in linea</translation>
+        <translation>Timestamp inline</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Translator.qml" line="191"/>
@@ -4707,12 +4604,12 @@
         <location filename="../sfos/qml/Translator.qml" line="207"/>
         <location filename="../desktop/qml/Translator.qml" line="224"/>
         <source>No Speech to Text model</source>
-        <translation type="unfinished"></translation>
+        <translation>Nessun modello Speech to Text</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Translator.qml" line="211"/>
         <source>Speech to Text</source>
-        <translation type="unfinished"></translation>
+        <translation>Speech to Text</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Translator.qml" line="220"/>
@@ -4722,7 +4619,7 @@
         <location filename="../desktop/qml/Translator.qml" line="291"/>
         <location filename="../desktop/qml/Translator.qml" line="296"/>
         <source>Listen</source>
-        <translation type="unfinished">Ascoltare</translation>
+        <translation>Ascolta</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Translator.qml" line="244"/>
@@ -4736,7 +4633,7 @@
         <location filename="../sfos/qml/Translator.qml" line="248"/>
         <location filename="../sfos/qml/Translator.qml" line="335"/>
         <source>Text to Speech</source>
-        <translation>Da testo a voce</translation>
+        <translation>Text to Speech</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Translator.qml" line="258"/>
@@ -4749,7 +4646,7 @@
         <location filename="../desktop/qml/Translator.qml" line="496"/>
         <location filename="../desktop/qml/Translator.qml" line="505"/>
         <source>Read</source>
-        <translation>Leggere</translation>
+        <translation>Leggi</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Translator.qml" line="319"/>
@@ -4778,27 +4675,19 @@
     <message>
         <location filename="../sfos/qml/Translator.qml" line="392"/>
         <source>Click to show %1 and %2 options.</source>
-        <translation type="unfinished"></translation>
+        <translation>Fai clic per mostrare le opzioni %1 e %2.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="534"/>
-        <source>Translate as you type</source>
-        <translation>Tradurre durante la digitazione</translation>
+        <location filename="../sfos/qml/Translator.qml" line="164"/>
+        <location filename="../desktop/qml/Translator.qml" line="149"/>
+        <source>Plain text</source>
+        <translation>Testo semplice</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="199"/>
-        <source>Pick the language to translate from.</source>
-        <translation>Scegli la lingua da cui tradurre.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="349"/>
-        <source>Switch languages</source>
-        <translation>Cambia lingua</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/Translator.qml" line="458"/>
-        <source>Create one in %1 menu</source>
-        <translation>Creane uno nel menu %1</translation>
+        <location filename="../sfos/qml/Translator.qml" line="170"/>
+        <location filename="../desktop/qml/Translator.qml" line="152"/>
+        <source>SRT Subtitles</source>
+        <translation>Sottotitoli SRT</translation>
     </message>
     <message>
         <location filename="../desktop/qml/Translator.qml" line="114"/>
@@ -4806,9 +4695,14 @@
         <translation>Testo da tradurre da</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/Translator.qml" line="199"/>
+        <source>Pick the language to translate from.</source>
+        <translation>Scegli la lingua da cui tradurre.</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/Translator.qml" line="219"/>
         <source>Speech to Text model for language to translate from.</source>
-        <translation type="unfinished"></translation>
+        <translation>Modello Speech to Text per la lingua da cui tradurre.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/Translator.qml" line="221"/>
@@ -4830,7 +4724,7 @@
     <message>
         <location filename="../desktop/qml/Translator.qml" line="223"/>
         <source>Text to Speech model for language to translate from.</source>
-        <translation>Modello di sintesi vocale per la lingua da cui tradurre.</translation>
+        <translation>Modello Text to Speech per la lingua da cui tradurre.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/Translator.qml" line="225"/>
@@ -4848,12 +4742,17 @@
         <location filename="../desktop/qml/Translator.qml" line="291"/>
         <location filename="../desktop/qml/Translator.qml" line="296"/>
         <source>Toggle %1/%2</source>
-        <translation type="unfinished"></translation>
+        <translation>Alterna %1/%2</translation>
     </message>
     <message>
         <location filename="../desktop/qml/Translator.qml" line="344"/>
         <source>Replace the note with translated text and switch languages.</source>
         <translation>Sostituisci la nota con il testo tradotto e cambia lingua.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/Translator.qml" line="349"/>
+        <source>Switch languages</source>
+        <translation>Cambia lingua</translation>
     </message>
     <message>
         <location filename="../desktop/qml/Translator.qml" line="356"/>
@@ -4876,21 +4775,19 @@
         <translation>Scegli la lingua in cui tradurre.</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/Translator.qml" line="458"/>
+        <source>Create one in %1 menu</source>
+        <translation>Creane uno nel menu %1</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/Translator.qml" line="459"/>
         <source>Text to Speech model for language to translate into.</source>
-        <translation>Modello di sintesi vocale per la lingua in cui tradurre.</translation>
+        <translation>Modello Text to Speech per la lingua in cui tradurre.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/Translator.qml" line="164"/>
-        <location filename="../desktop/qml/Translator.qml" line="149"/>
-        <source>Plain text</source>
-        <translation>Testo semplice</translation>
-    </message>
-    <message>
-        <location filename="../sfos/qml/Translator.qml" line="170"/>
-        <location filename="../desktop/qml/Translator.qml" line="152"/>
-        <source>SRT Subtitles</source>
-        <translation>Sottotitoli SRT</translation>
+        <location filename="../desktop/qml/Translator.qml" line="534"/>
+        <source>Translate as you type</source>
+        <translation>Tradurre durante la digitazione</translation>
     </message>
     <message>
         <location filename="../desktop/qml/Translator.qml" line="547"/>
@@ -4941,32 +4838,29 @@
         <translation>Annulla</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="148"/>
+        <source>Text spoken in audio sample</source>
+        <translation>Testo pronunciato nel campione audio</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="175"/>
         <source>Speech to Text model</source>
-        <translation type="unfinished">Modello da discorso a testo</translation>
+        <translation>Modello Speech to Text</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="176"/>
         <source>No Speech to Text model</source>
-        <translation type="unfinished"></translation>
+        <translation>Nessun modello Speech to Text</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="188"/>
         <source>Transcribe audio to text using Speech to Text.</source>
-        <translation type="unfinished"></translation>
+        <translation>Trascrive l&apos;audio in testo usando Speech to Text.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="193"/>
         <source>Transcribe audio</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>Decode text from audio sample</source>
-        <translation type="vanished">Decodifica il testo dal campione audio</translation>
-    </message>
-    <message>
-        <source>Use the current active Speech to Text model to decode text from an audio sample.</source>
-        <translation type="vanished">Utilizzare il modello Speech to Text attualmente attivo per decodificare il testo da un campione audio.</translation>
+        <translation>Trascrivi audio</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="205"/>
@@ -4978,23 +4872,33 @@
         <source>This name is already taken</source>
         <translation>Questo nome è già stato usato</translation>
     </message>
-    <message>
-        <location filename="../desktop/qml/VoiceAudioSampleEditPage.qml" line="148"/>
-        <source>Text spoken in audio sample</source>
-        <translation>Testo pronunciato nel campione audio</translation>
-    </message>
 </context>
 <context>
     <name>VoiceImportPage</name>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="155"/>
-        <source>Cancel</source>
-        <translation>Annulla</translation>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="73"/>
+        <source>Create a new audio sample</source>
+        <translation>Crea un nuovo campione audio</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="145"/>
-        <source>Create</source>
-        <translation>Crea</translation>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="79"/>
+        <source>Audio sample</source>
+        <translation>Campione audio</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="84"/>
+        <source>Audio sample lets you clone someone&apos;s voice.</source>
+        <translation>Il campione audio consente di clonare la voce di qualcuno.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="85"/>
+        <source>It can be created by recording a audio sample directly from the microphone or by providing an audio file.</source>
+        <translation>Può essere creato registrando un campione audio direttamente dal microfono oppure fornendo un file audio.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="86"/>
+        <source>The text spoken in the audio sample should also be provided.</source>
+        <translation>È necessario fornire anche il testo pronunciato nel campione audio.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="92"/>
@@ -5007,9 +4911,25 @@
         <translation>Il campione audio non dovrebbe essere molto lungo.</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="94"/>
+        <source>The duration from 10 to 30 seconds is good enough.</source>
+        <translation>La durata è più che sufficiente, da 10 a 30 secondi.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="95"/>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="242"/>
+        <source>Use the range slider to clip the audio sample to the part containing speech.</source>
+        <translation>Utilizza il dispositivo di scorrimento dell&apos;intervallo per ritagliare il campione audio nella parte contenente il parlato.</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="96"/>
         <source>If you&apos;re not satisfied with voice cloning quality, try creating a few different audio samples and see which one gives you the best result.</source>
         <translation>Se non sei soddisfatto della qualità della clonazione vocale, prova a creare alcuni campioni audio diversi e vedi quale ti offre il risultato migliore.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="97"/>
+        <source>More detailed instructions on the requirements for the audio sample can be found in the documentation for the specific TTS engine.</source>
+        <translation>Istruzioni più dettagliate sui requisiti del campione audio sono reperibili nella documentazione del motore TTS specifico.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="104"/>
@@ -5020,6 +4940,16 @@
         <location filename="../desktop/qml/VoiceImportPage.qml" line="132"/>
         <source>Help</source>
         <translation>Aiuto</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="145"/>
+        <source>Create</source>
+        <translation>Crea</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="155"/>
+        <source>Cancel</source>
+        <translation>Annulla</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="181"/>
@@ -5037,8 +4967,9 @@
         <translation>Utilizza un campione vocale registrato da un microfono.</translation>
     </message>
     <message>
-        <source>Import from a file</source>
-        <translation type="vanished">Importa da un file</translation>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="211"/>
+        <source>Import from file</source>
+        <translation>Importa da file</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="216"/>
@@ -5054,6 +4985,21 @@
         <location filename="../desktop/qml/VoiceImportPage.qml" line="231"/>
         <source>Automatically normalize volume and remove non-speech noise in a microphone recording or imported audio file.</source>
         <translation>Normalizza automaticamente il volume e rimuovi i rumori non vocali in una registrazione del microfono o in un file audio importato.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="315"/>
+        <source>Play</source>
+        <translation>Avvia</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="324"/>
+        <source>Stop</source>
+        <translation>Ferma</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceImportPage.qml" line="334"/>
+        <source>Duration: %1 seconds</source>
+        <translation>Durata: %1 secondi</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="348"/>
@@ -5079,67 +5025,6 @@
         <location filename="../desktop/qml/VoiceImportPage.qml" line="387"/>
         <source>This name is already taken</source>
         <translation>Questo nome è già stato usato</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="95"/>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="242"/>
-        <source>Use the range slider to clip the audio sample to the part containing speech.</source>
-        <translation>Utilizza il dispositivo di scorrimento dell&apos;intervallo per ritagliare il campione audio nella parte contenente il parlato.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="73"/>
-        <source>Create a new audio sample</source>
-        <translation>Crea un nuovo campione audio</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="79"/>
-        <source>Audio sample</source>
-        <translation>Campione audio</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="84"/>
-        <source>Audio sample lets you clone someone&apos;s voice.</source>
-        <translation>Il campione audio consente di clonare la voce di qualcuno.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="85"/>
-        <source>It can be created by recording a audio sample directly from the microphone or by providing an audio file.</source>
-        <translation>Può essere creato registrando un campione audio direttamente dal microfono oppure fornendo un file audio.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="324"/>
-        <source>Stop</source>
-        <translation>Ferma</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="315"/>
-        <source>Play</source>
-        <translation>Avvia</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="86"/>
-        <source>The text spoken in the audio sample should also be provided.</source>
-        <translation>È necessario fornire anche il testo pronunciato nel campione audio.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="94"/>
-        <source>The duration from 10 to 30 seconds is good enough.</source>
-        <translation>La durata è più che sufficiente, da 10 a 30 secondi.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="97"/>
-        <source>More detailed instructions on the requirements for the audio sample can be found in the documentation for the specific TTS engine.</source>
-        <translation>Istruzioni più dettagliate sui requisiti del campione audio sono reperibili nella documentazione del motore TTS specifico.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="211"/>
-        <source>Import from file</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceImportPage.qml" line="334"/>
-        <source>Duration: %1 seconds</source>
-        <translation>Durata: %1 secondi</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceImportPage.qml" line="410"/>
@@ -5185,21 +5070,6 @@
         <translation>Il profilo vocale può essere definito con un campione audio o una descrizione testuale.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="101"/>
-        <source>Voice Cloning</source>
-        <translation>Clonazione della voce</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="111"/>
-        <source>Allows you to define different speaker characteristics, such as gender, mood or pace.</source>
-        <translation>Consente di definire diverse caratteristiche del parlante, come il genere, l&apos;umore o il ritmo.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="112"/>
-        <source>Voice Text Description</source>
-        <translation>Descrizione del testo vocale</translation>
-    </message>
-    <message>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="98"/>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="166"/>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="210"/>
@@ -5218,11 +5088,26 @@
         <translation>Può essere utilizzato nei modelli che supportano %1.</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="101"/>
+        <source>Voice Cloning</source>
+        <translation>Clonazione della voce</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="109"/>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="167"/>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="223"/>
         <source>Text voice profile</source>
         <translation>Profilo vocale del testo</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="111"/>
+        <source>Allows you to define different speaker characteristics, such as gender, mood or pace.</source>
+        <translation>Consente di definire diverse caratteristiche del parlante, come il genere, l&apos;umore o il ritmo.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoiceMgmtPage.qml" line="112"/>
+        <source>Voice Text Description</source>
+        <translation>Descrizione del testo vocale</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="240"/>
@@ -5233,7 +5118,7 @@
     <message>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="246"/>
         <source>Create a new text voice profile</source>
-        <translation>Crea un nuovo profilo vocale di testo</translation>
+        <translation>Crea un nuovo profilo vocale testuale</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="259"/>
@@ -5260,7 +5145,7 @@
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="361"/>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="453"/>
         <source>Delete</source>
-        <translation>Cancella</translation>
+        <translation>Elimina</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceMgmtPage.qml" line="404"/>
@@ -5291,36 +5176,6 @@
 <context>
     <name>VoicePromptEditPage</name>
     <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="68"/>
-        <source>Voice profile can be defined by text description.</source>
-        <translation>Il profilo vocale può essere definito tramite una descrizione testuale.</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="69"/>
-        <source>A simple description could be, for example: %1</source>
-        <translation>Una descrizione semplice potrebbe essere, ad esempio: %1</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="76"/>
-        <source>Tips:</source>
-        <translation>Suggerimenti:</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="80"/>
-        <source>Use emotions: %1, %2, %3, %4</source>
-        <translation>Usa emozioni: %1, %2, %3, %4</translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="89"/>
-        <source>Currently, text voice profiles can be used only in %1 and %2 models.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="90"/>
-        <source>To learn more about how to create a good text description, check out the specific model&apos;s website.</source>
-        <translation>Per saperne di più su come creare una buona descrizione testuale, consulta il sito web del modello specifico.</translation>
-    </message>
-    <message>
         <location filename="../desktop/qml/VoicePromptEditPage.qml" line="27"/>
         <source>Edit text voice profile</source>
         <translation>Modifica il profilo vocale del testo</translation>
@@ -5336,9 +5191,29 @@
         <translation>Profilo vocale del testo</translation>
     </message>
     <message>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="68"/>
+        <source>Voice profile can be defined by text description.</source>
+        <translation>Il profilo vocale può essere definito tramite una descrizione testuale.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="69"/>
+        <source>A simple description could be, for example: %1</source>
+        <translation>Una descrizione semplice potrebbe essere, ad esempio: %1</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="76"/>
+        <source>Tips:</source>
+        <translation>Suggerimenti:</translation>
+    </message>
+    <message>
         <location filename="../desktop/qml/VoicePromptEditPage.qml" line="78"/>
         <source>Include the term %1 to generate the highest quality audio, and %2 for high levels of background noise.</source>
         <translation>Includi il termine %1 per generare l&apos;audio di massima qualità e %2 per livelli elevati di rumore di fondo.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="80"/>
+        <source>Use emotions: %1, %2, %3, %4</source>
+        <translation>Usa emozioni: %1, %2, %3, %4</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoicePromptEditPage.qml" line="82"/>
@@ -5346,8 +5221,14 @@
         <translation>Per garantire la coerenza del parlante tra le generazioni, includere il nome di chi parla.</translation>
     </message>
     <message>
-        <source>Currently, text voice profiles can be used only in %1 models.</source>
-        <translation type="vanished">Attualmente, i profili vocali di testo possono essere utilizzati solo nei modelli %1.</translation>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="89"/>
+        <source>Currently, text voice profiles can be used only in %1 and %2 models.</source>
+        <translation>Attualmente i profili vocali testuali possono essere usati solo nei modelli %1 e %2.</translation>
+    </message>
+    <message>
+        <location filename="../desktop/qml/VoicePromptEditPage.qml" line="90"/>
+        <source>To learn more about how to create a good text description, check out the specific model&apos;s website.</source>
+        <translation>Per saperne di più su come creare una buona descrizione testuale, consulta il sito web del modello specifico.</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoicePromptEditPage.qml" line="119"/>
@@ -5396,12 +5277,12 @@
         <location filename="../desktop/qml/VoiceRecordPage.qml" line="32"/>
         <location filename="../desktop/qml/VoiceRecordPage.qml" line="65"/>
         <source>Start</source>
-        <translation>Inizia</translation>
+        <translation>Avvia</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceRecordPage.qml" line="54"/>
         <source>Stop</source>
-        <translation>Fema</translation>
+        <translation>Ferma</translation>
     </message>
     <message>
         <location filename="../desktop/qml/VoiceRecordPage.qml" line="73"/>
@@ -5440,7 +5321,7 @@
         <location filename="../src/dsnote_app.cpp" line="5906"/>
         <location filename="../src/dsnote_app.cpp" line="5969"/>
         <source>Global keyboard shortcuts</source>
-        <translation>Tasti di scelta rapida globali</translation>
+        <translation>Scorciatoie da tastiera globali</translation>
     </message>
     <message>
         <location filename="../src/dsnote_app.cpp" line="5891"/>
@@ -5975,10 +5856,6 @@
         <translation>Il download del modello è completo!</translation>
     </message>
     <message>
-        <source>To switch between %1 and %2 modes use option in pull-down menu.</source>
-        <translation type="vanished">Per passare tra le modalità %1 e %2 usa l&apos;opzione nel menu a tendina.</translation>
-    </message>
-    <message>
         <location filename="../sfos/qml/main.qml" line="194"/>
         <location filename="../sfos/qml/main.qml" line="327"/>
         <source>Notepad</source>
@@ -5993,17 +5870,17 @@
     <message>
         <location filename="../sfos/qml/main.qml" line="302"/>
         <source>Go to the %1 to download models for the languages you intend to use.</source>
-        <translation type="unfinished">Vai su %1 per scaricare i modelli per le lingue che intendi utilizzare.</translation>
+        <translation>Vai su %1 per scaricare i modelli per le lingue che intendi utilizzare.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="303"/>
         <source>Languages and Models</source>
-        <translation type="unfinished">Lingue e Modelli</translation>
+        <translation>Lingue e Modelli</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="326"/>
         <source>Swipe left or right to switch between %1 and %2.</source>
-        <translation type="unfinished"></translation>
+        <translation>Scorri a sinistra o a destra per passare tra %1 e %2.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="390"/>
@@ -6037,7 +5914,7 @@
         <location filename="../sfos/qml/main.qml" line="400"/>
         <location filename="../desktop/qml/main.qml" line="593"/>
         <source>The text conversion is complete!</source>
-        <translation type="unfinished"></translation>
+        <translation>La conversione del testo è completata!</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="413"/>
@@ -6055,13 +5932,13 @@
         <location filename="../sfos/qml/main.qml" line="419"/>
         <location filename="../desktop/qml/main.qml" line="631"/>
         <source>Error: Speech to Text engine initialization has failed.</source>
-        <translation>Errore: l&apos;inizializzazione del motore di sintesi vocale non è riuscita.</translation>
+        <translation>Errore: l&apos;inizializzazione del motore Speech to Text non è riuscita.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="422"/>
         <location filename="../desktop/qml/main.qml" line="634"/>
         <source>Error: Text to Speech engine initialization has failed.</source>
-        <translation>Errore: l&apos;inizializzazione del motore di sintesi vocale non è riuscita.</translation>
+        <translation>Errore: l&apos;inizializzazione del motore Text to Speech non è riuscita.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="425"/>
@@ -6073,31 +5950,31 @@
         <location filename="../sfos/qml/main.qml" line="440"/>
         <location filename="../desktop/qml/main.qml" line="655"/>
         <source>Error: Couldn&apos;t import. Failed to download the URL.</source>
-        <translation type="unfinished">Errore: impossibile importare. Download dell&apos;URL non riuscito.</translation>
+        <translation>Errore: impossibile importare. Download dell&apos;URL non riuscito.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="443"/>
         <location filename="../desktop/qml/main.qml" line="658"/>
         <source>Error: Couldn&apos;t import. The URL has no text content.</source>
-        <translation type="unfinished">Errore: Impossibile importare. L&apos;URL non contiene testo.</translation>
+        <translation>Errore: impossibile importare. L&apos;URL non ha contenuto testuale.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="446"/>
         <location filename="../desktop/qml/main.qml" line="661"/>
         <source>Error: Couldn&apos;t import the URL.</source>
-        <translation type="unfinished">Impossibile importare l&apos;URL.</translation>
+        <translation>Errore: impossibile importare l&apos;URL.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="449"/>
         <location filename="../desktop/qml/main.qml" line="664"/>
         <source>Error: Speech to Text model has not been set up yet.</source>
-        <translation>Errore: il modello di sintesi vocale non è stato ancora configurato.</translation>
+        <translation>Errore: il modello Speech to Text non è stato ancora configurato.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="452"/>
         <location filename="../desktop/qml/main.qml" line="667"/>
         <source>Error: Text to Speech model has not been set up yet.</source>
-        <translation>Errore: il modello di sintesi vocale da testo a parlato non è stato ancora configurato.</translation>
+        <translation>Errore: il modello Text to Speech non è stato ancora configurato.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/main.qml" line="461"/>
@@ -6138,7 +6015,7 @@
     <message>
         <location filename="../desktop/qml/main.qml" line="147"/>
         <source>Getting ready, please wait...</source>
-        <translation>Quasi pronto,si prega di attendere...</translation>
+        <translation>Preparazione in corso, attendere...</translation>
     </message>
     <message>
         <location filename="../desktop/qml/main.qml" line="149"/>
@@ -6204,7 +6081,7 @@
     <message>
         <location filename="../desktop/qml/main.qml" line="294"/>
         <source>Delete</source>
-        <translation>Cancella</translation>
+        <translation>Elimina</translation>
     </message>
     <message>
         <location filename="../desktop/qml/main.qml" line="295"/>
@@ -6214,12 +6091,12 @@
     <message>
         <location filename="../desktop/qml/main.qml" line="296"/>
         <source>Read</source>
-        <translation>Leggere</translation>
+        <translation>Leggi</translation>
     </message>
     <message>
         <location filename="../desktop/qml/main.qml" line="297"/>
         <source>Listen</source>
-        <translation>Ascoltare</translation>
+        <translation>Ascolta</translation>
     </message>
     <message>
         <location filename="../desktop/qml/main.qml" line="298"/>
@@ -6302,10 +6179,6 @@
         <location filename="../desktop/qml/main.qml" line="548"/>
         <source>Restart the application to apply changes.</source>
         <translation>Riavviare l&apos;applicazione per applicare le modifiche.</translation>
-    </message>
-    <message>
-        <source>Text repair is complete!</source>
-        <translation type="vanished">La riparazione del testo è completa!</translation>
     </message>
     <message>
         <location filename="../desktop/qml/main.qml" line="603"/>
@@ -6422,7 +6295,7 @@
     <message>
         <location filename="../src/speech_service.cpp" line="3503"/>
         <source>Korean</source>
-        <translation>Koreano</translation>
+        <translation>Coreano</translation>
     </message>
     <message>
         <location filename="../src/speech_service.cpp" line="3509"/>
@@ -6507,7 +6380,7 @@
     <message>
         <location filename="../src/speech_service.cpp" line="4987"/>
         <source>Getting ready, please wait...</source>
-        <translation>Quasi pronto, attendere prego...</translation>
+        <translation>Preparazione in corso, attendere...</translation>
     </message>
     <message>
         <location filename="../src/speech_service.cpp" line="4988"/>
@@ -6520,52 +6393,52 @@
     <message>
         <location filename="../src/tray_icon.cpp" line="99"/>
         <source>Reading is paused.</source>
-        <translation type="unfinished">La lettura è in pausa.</translation>
+        <translation>La lettura è in pausa.</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="110"/>
         <source>Keep talking... (processing your last sentence while you talk)</source>
-        <translation type="unfinished"></translation>
+        <translation>Continua a parlare... (sto elaborando l&apos;ultima frase mentre parli)</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="118"/>
         <source>Processing, please wait...</source>
-        <translation type="unfinished">Elaborazione in corso, attendere...</translation>
+        <translation>Elaborazione in corso, attendere...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="123"/>
         <source>Getting ready, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Preparazione in corso, attendere...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="126"/>
         <source>Cancelling, please wait...</source>
-        <translation type="unfinished">Annullamento in corso, attendere...</translation>
+        <translation>Annullamento in corso, attendere...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="135"/>
         <source>Busy...</source>
-        <translation type="unfinished">Occupato...</translation>
+        <translation>Occupato...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="138"/>
         <source>Say something...</source>
-        <translation type="unfinished">Dire qualcosa...</translation>
+        <translation>Dire qualcosa...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="141"/>
         <source>Transcribing audio file...</source>
-        <translation type="unfinished">Trascrizione file audio...</translation>
+        <translation>Trascrizione file audio...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="145"/>
         <source>Reading a note...</source>
-        <translation type="unfinished"></translation>
+        <translation>Sto leggendo la nota...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="148"/>
         <source>Translating...</source>
-        <translation type="unfinished">Traduzione in corso...</translation>
+        <translation>Traduzione in corso...</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="324"/>
@@ -6580,12 +6453,12 @@
     <message>
         <location filename="../src/tray_icon.cpp" line="337"/>
         <source>No Speech to Text model</source>
-        <translation>Nessun modello di sintesi vocale</translation>
+        <translation>Nessun modello Speech to Text</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="357"/>
         <source>No Text to Speech model</source>
-        <translation>Nessun modello di sintesi vocale da testo a parlato</translation>
+        <translation>Nessun modello Text to Speech</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="400"/>
@@ -6624,7 +6497,7 @@
         <location filename="../src/tray_icon.cpp" line="432"/>
         <location filename="../src/tray_icon.cpp" line="434"/>
         <source>Stop listening</source>
-        <translation>Inizia ad ascoltare</translation>
+        <translation>Ferma ascolto</translation>
     </message>
     <message>
         <location filename="../src/tray_icon.cpp" line="442"/>
