@@ -1,4 +1,4 @@
-/* Copyright (C) 2024 Michal Kosciesza <michal@mkiol.net>
+/* Copyright (C) 2024-2026 Michal Kosciesza <michal@mkiol.net>
  *
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this
@@ -149,10 +149,11 @@ void audio_device_manager::subscription_pa_callback(
         case PA_SUBSCRIPTION_EVENT_SOURCE:
             if (type == PA_SUBSCRIPTION_EVENT_NEW ||
                 type == PA_SUBSCRIPTION_EVENT_CHANGE) {
-                if (type == PA_SUBSCRIPTION_EVENT_NEW)
+                if (type == PA_SUBSCRIPTION_EVENT_NEW) {
                     LOGD("pa source created: " << idx);
-                else
-                    LOGD("pa source changed: " << idx);
+                } else {
+                    LOGT("pa source changed: " << idx);
+                }
                 pa_operation_unref(pa_context_get_source_info_by_index(
                     ctx, idx, source_info_pa_callback, userdata));
             } else if (type == PA_SUBSCRIPTION_EVENT_REMOVE) {
@@ -168,13 +169,13 @@ void audio_device_manager::subscription_pa_callback(
 
 bool audio_device_manager::has_source_name(const std::string &name) {
     std::lock_guard guard{m_mtx};
-    return m_sources.count(name) > 0;
+    return m_sources.contains(name);
 }
 
 std::optional<audio_device_manager::device_t>
 audio_device_manager::source_by_name(const std::string &name) {
     std::lock_guard guard{m_mtx};
-    if (m_sources.count(name) == 0) return std::nullopt;
+    if (!m_sources.contains(name)) return std::nullopt;
 
     return m_sources.at(name);
 }
@@ -203,7 +204,7 @@ void audio_device_manager::source_info_pa_callback(
         return;
     }
 
-    LOGD("pa source: " << info->name << " " << info->description);
+    LOGT("pa source: " << info->name << " " << info->description);
 
     std::lock_guard guard{dm->m_mtx};
 
