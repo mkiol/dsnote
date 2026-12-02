@@ -3227,6 +3227,7 @@ void speech_service::handle_audio_available() {
                   task_flags_stt_clear_mic_audio_when_decoding)) ||
                 status == stt_engine::speech_detection_status_t::initializing) {
                 m_source->clear();
+                LOGT("listening state off: clear mic");
                 set_listening_state(false);
                 return;
             }
@@ -3244,16 +3245,18 @@ void speech_service::handle_audio_available() {
                                      audio_data.eof);
             set_progress(m_source->progress());
 
-            if (audio_data.eof)
+            if (audio_data.eof) {
                 m_source->slowdown();
-            else
+            } else {
                 m_source->speedup();
+            }
         } else {
             m_source->slowdown();
         }
     }
 
     if (!m_source->stopped()) {
+        LOGT("listening state on: audio available");
         set_listening_state(true);
     }
 }
@@ -4423,6 +4426,7 @@ void speech_service::stop_stt_engine_gracefully() {
 
     if (m_source && !m_source->stopped()) {
         m_source->stop();
+        LOGT("listening state off: stop stt");
         set_listening_state(false);
     }
 
@@ -4543,6 +4547,7 @@ void speech_service::handle_audio_ended() {
 
 void speech_service::restart_audio_source(
     const std::variant<QString, stt_source_file_props_t> &config) {
+    LOGT("listening state off: restart audio");
     set_listening_state(false);
 
     if (m_stt_engine && m_stt_engine->started()) {
@@ -4592,6 +4597,9 @@ void speech_service::handle_task_timeout() {
 }
 
 void speech_service::set_listening_state(bool listening) {
+    play_stt_beep_if_needed(listening ? beep_role_t::stt_start_listen
+                                      : beep_role_t::stt_end_listen);
+
     if (listening != m_listening_state) {
         LOGD("listening state changed: " << m_listening_state << " => "
                                          << listening);
@@ -4599,8 +4607,6 @@ void speech_service::set_listening_state(bool listening) {
         emit listening_state_changed();
         update_task_state();
     }
-
-    play_stt_beep_if_needed(beep_role_t::stt_start_listen);
 }
 
 void speech_service::update_task_state() {
