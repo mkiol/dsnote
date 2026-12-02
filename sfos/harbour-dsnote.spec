@@ -91,5 +91,6 @@ desktop-file-install --delete-original \
 %{!?sfos_harbour:%{_datadir}/dbus-1/services/org.mkiol.Speech.service}
 %{!?sfos_harbour:%{_datadir}/dbus-1/services/org.mkiol.dsnote.service}
 %{!?sfos_harbour:%{_userunitdir}/%{name}.service}
+%{!?sfos_harbour:/etc/sailjail/permissions/*.permission}
 # >> files
 # << files

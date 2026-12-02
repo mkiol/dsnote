@@ -1,0 +1,8 @@
+# -*- mode: sh -*-
+
+# x-sailjail-description = Speech Note service
+# x-sailjail-long-description = Communicate with the Speech Note service
+
+dbus-user.talk @info_dbus_speech_service@
+dbus-user.call @info_dbus_speech_service@=@info_dbus_speech_interface@.*@/*
+dbus-user.broadcast @info_dbus_speech_service@=@info_dbus_speech_interface@.*@/*

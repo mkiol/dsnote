@@ -14,6 +14,8 @@ install(FILES ${qm_files} DESTINATION ${install_dir}/translations)
 if(NOT WITH_SFOS_HARBOUR)
     configure_file("${sfos_dir}/dbus_app.service.in" "${PROJECT_BINARY_DIR}/dbus_app.service")
     install(FILES "${PROJECT_BINARY_DIR}/dbus_app.service" DESTINATION share/dbus-1/services RENAME ${info_dbus_app_service}.service)
+    configure_file("${sfos_dir}/SpeechNote.permission.in" "${PROJECT_BINARY_DIR}/SpeechNote.permission")
+    install(FILES "${PROJECT_BINARY_DIR}/SpeechNote.permission" DESTINATION /etc/sailjail/permissions)
 endif()
 
 # beep tones
