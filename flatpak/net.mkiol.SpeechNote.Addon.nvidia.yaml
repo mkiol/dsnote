@@ -299,6 +299,9 @@ modules:
           echo "removing $f"
           rm -rf "$f"
         done
+        rm -rf "${sp_dir}/triton"
+        mkdir -p "${sp_dir}/triton"
+        echo "raise ImportError('Triton disabled to avoid LLVM collision with Mesa')" > "${sp_dir}/triton/__init__.py"
     sources:
       - type: file
         url: https://files.pythonhosted.org/packages/49/8a/94bdecd13f5aaa90d45920b89789d9fe7c6f4af8c3cdd7ce01fcb59908fc/torch-2.12.0-cp313-cp313-manylinux_2_28_x86_64.whl

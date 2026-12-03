@@ -319,6 +319,9 @@ modules:
         sha256: a8aeeb024e08d5884b9b0b2cddb9b0c357c872a3c7149ca7a23375ccdd7e1190
       - type: file
         url: https://media.xiph.org/rnnoise/models/rnnoise_data-0a8755f8e2d834eff6a54714ecc7d75f9932e845df35f8b59bc52a7cfe6e8b37.tar.gz
+        mirror-urls:
+          - https://mirror.math.princeton.edu/pub/redcorelinux/amd64/distfiles/rnnoise_data-0a8755f8e2d834eff6a54714ecc7d75f9932e845df35f8b59bc52a7cfe6e8b37.tar.gz
+          - https://gentoo.osuosl.org/distfiles/dd/rnnoise_data-0a8755f8e2d834eff6a54714ecc7d75f9932e845df35f8b59bc52a7cfe6e8b37.tar.gz
         sha256: 0a8755f8e2d834eff6a54714ecc7d75f9932e845df35f8b59bc52a7cfe6e8b37
 
   - name: boost
