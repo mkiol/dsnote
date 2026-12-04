@@ -963,7 +963,8 @@ void tts_engine::process_encode_speech(const task_t& task, size_t& speech_time,
             return std::string{};
         }
 
-        if (file_size(output_file_wav) == 0) {
+        if (file_size(output_file_wav) <=
+            static_cast<int64_t>(sizeof(wav_header))) {
             LOGW("tts engine returned empty wav file");
             unlink(output_file_wav.c_str());
             return std::string{};
@@ -1033,6 +1034,20 @@ void tts_engine::process_encode_speech(const task_t& task, size_t& speech_time,
                 auto output_file_no_speed =
                     path_to_output_file(task.text, 10, false);
 
+                auto is_valid_audio = [](const std::string& file) {
+                    if (file_size(file) == 0) return false;
+                    auto [duration, rate] =
+                        media_compressor{}.duration_and_rate(file);
+                    return duration != 0 && rate != 0;
+                };
+
+                if (file_exists(output_file_no_speed) &&
+                    !is_valid_audio(output_file_no_speed)) {
+                    LOGW("cached file is corrupted, removing: "
+                         << output_file_no_speed);
+                    unlink(output_file_no_speed.c_str());
+                }
+
                 if (!file_exists(output_file_no_speed)) {
                     auto output_file_wav =
                         encode_speech(output_file_no_speed, 10);
@@ -1054,6 +1069,13 @@ void tts_engine::process_encode_speech(const task_t& task, size_t& speech_time,
                             opts);
 
                         unlink(output_file_wav.c_str());
+                    }
+
+                    if (!is_valid_audio(output_file_no_speed)) {
+                        LOGW("encoded file is corrupted, removing: "
+                             << output_file_no_speed);
+                        unlink(output_file_no_speed.c_str());
+                        return std::string{};
                     }
                 }
 
@@ -1118,13 +1140,16 @@ void tts_engine::process_encode_speech(const task_t& task, size_t& speech_time,
     size_t speech_duration = 0;
 
     if (!output_file.empty()) {
-        std::tie(speech_duration, m_last_speech_sample_rate) =
+        unsigned int sample_rate = 0;
+        std::tie(speech_duration, sample_rate) =
             media_compressor{}.duration_and_rate(output_file);
-        if (speech_duration == 0 || m_last_speech_sample_rate == 0) {
+        if (speech_duration == 0 || sample_rate == 0) {
             LOGW("can't get duration, most likely corupted audio file: "
                  << output_file);
             unlink(output_file.c_str());
             output_file.clear();
+        } else {
+            m_last_speech_sample_rate = sample_rate;
         }
     }
 
@@ -1225,7 +1250,16 @@ void tts_engine::process() {
             switch (task.type) {
                 case task_type_t::speech_encoding:
                     set_state(state_t::speech_encoding);
-                    process_encode_speech(task, speech_time, progress);
+                    try {
+                        process_encode_speech(task, speech_time, progress);
+                    } catch (const std::exception& err) {
+                        LOGE("speech encoding error: " << err.what());
+                        if (!is_shutdown() && m_call_backs.speech_encoded) {
+                            m_call_backs.speech_encoded(
+                                "", "", m_config.audio_format, progress,
+                                (task.flags & task_flags::task_flag_last) > 0);
+                        }
+                    }
                     break;
                 case task_type_t::text_restoration:
                     set_state(state_t::text_restoring);
