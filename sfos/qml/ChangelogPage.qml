@@ -64,6 +64,11 @@ Page {
                 <li>Pinyin support for Chinese language (<i>Settings</i> &rarr; <i>Speech to Text</i> &rarr; <i>Use pinyin</i>).
                     Enable this option to transcribe Chinese speech directly into Pinyin.
                     Pinyin is supported only for Simplified Chinese script.</li>
+                <li>Better speech detection in noisy environments</li>
+                <li>You can now dictate text in Translator mode using Speech to Text.</li>
+                <li>Fixed dropped audio in <i>Always on</i> listening mode.
+                    Some speech was lost when decoding of the previous sentence took too long.
+                    Now everything you say is transcribed, even while long sentences are still being processed.</li>
                 </ul>
                 <p>" + qsTr("Text to Speech") + "</p>
                 <ul>

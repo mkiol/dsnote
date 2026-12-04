@@ -83,6 +83,11 @@ DialogPage {
             Enable this option to transcribe Chinese speech directly into Pinyin.
             Pinyin is supported only for Simplified Chinese script.</li>
         <li>OpenVINO hardware acceleration in <i>WhisperCpp</i> was removed as it provided minimal performance improvement.</li>
+        <li>Better speech detection in noisy environments</li>
+        <li>You can now dictate text in Translator mode using Speech to Text.</li>
+        <li>Fixed dropped audio in <i>Always on</i> listening mode.
+            Some speech was lost when decoding of the previous sentence took too long.
+            Now everything you say is transcribed, even while long sentences are still being processed.</li>
         </ul>
         </ul>
         <p>" + qsTr("Text to Speech") + "</p>

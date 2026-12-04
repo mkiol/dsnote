@@ -99,7 +99,7 @@
       <mediatype>application/x-subrip</mediatype>
   </provides>
   <releases>
-    <release version="4.9.1" date="2026-11-29">
+    <release version="4.9.1" date="2026-12-04">
       <description>
       <p>General</p>
       <ul>
@@ -153,6 +153,9 @@
       <li>Pinyin support for Chinese langauge.
         Enable setting option to transcribe Chinese speech directly into Pinyin.</li>
       <li>OpenVINO hardware acceleration in 'WhisperCpp' was removed as it provided minimal performance improvement.</li>
+      <li>Better speech detection in noisy environments</li>
+      <li>You can now dictate text in Translator mode using Speech to Text.</li>
+      <li>Fixed dropped audio in 'Always on' listening mode</li>
       </ul>
       <p>Text to Speech:</p>
       <ul>
