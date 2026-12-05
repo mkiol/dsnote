@@ -3383,6 +3383,35 @@ void settings::update_setting(const QString& name, const QVariant& new_value,
 #undef X
 }
 
+bool settings::verify_client_setting(const QString& scope,
+                                     const QString& name) {
+    if (scope.isEmpty() || name.isEmpty() || scope.contains('/') ||
+        name.contains('/') || scope.toLower() == "service") {
+        qWarning() << "invalid client setting:" << scope << name;
+        return false;
+    }
+    return true;
+}
+
+bool settings::set_client_setting(const QString& scope, const QString& name,
+                                  const QVariant& value) {
+    if (!verify_client_setting(scope, name)) {
+        return false;
+    }
+
+    setValue(scope.toLower() + '/' + name.toLower(), value);
+    return true;
+}
+
+QVariant settings::get_client_setting(const QString& scope,
+                                      const QString& name) const {
+    if (!verify_client_setting(scope, name)) {
+        return {};
+    }
+
+    return value(scope.toLower() + '/' + name.toLower());
+}
+
 QString settings::device_id() {
     QString id;
 #ifdef USE_SFOS

@@ -307,6 +307,19 @@ class SpeechAdaptor: public QDBusAbstractAdaptor
 "      <arg direction=\"in\" type=\"a{sv}\" name=\"settings\"/>\n"
 "      <arg direction=\"out\" type=\"i\" name=\"result\"/>\n"
 "    </method>\n"
+"    <method name=\"SetClientSettings\">\n"
+"      <annotation value=\"QVariantMap\" name=\"org.qtproject.QtDBus.QtTypeName.In1\"/>\n"
+"      <arg direction=\"in\" type=\"s\" name=\"scope\"/>\n"
+"      <arg direction=\"in\" type=\"a{sv}\" name=\"settings\"/>\n"
+"      <arg direction=\"out\" type=\"i\" name=\"result\"/>\n"
+"    </method>\n"
+"    <method name=\"GetClientSettings\">\n"
+"      <annotation value=\"QStringList\" name=\"org.qtproject.QtDBus.QtTypeName.In1\"/>\n"
+"      <annotation value=\"QVariantMap\" name=\"org.qtproject.QtDBus.QtTypeName.Out0\"/>\n"
+"      <arg direction=\"in\" type=\"s\" name=\"scope\"/>\n"
+"      <arg direction=\"in\" type=\"as\" name=\"settings\"/>\n"
+"      <arg direction=\"out\" type=\"a{sv}\" name=\"result\"/>\n"
+"    </method>\n"
 "    <method name=\"ExecuteCommand\">\n"
 "      <annotation value=\"QVariantMap\" name=\"org.qtproject.QtDBus.QtTypeName.In1\"/>\n"
 "      <arg direction=\"in\" type=\"s\" name=\"command\"/>\n"
@@ -406,12 +419,14 @@ public Q_SLOTS: // METHODS
     int Cancel(int task);
     int ExecuteCommand(const QString &command, const QVariantMap &arguments);
     QVariantMap FeaturesAvailability();
+    QVariantMap GetClientSettings(const QString &scope, const QStringList &settings);
     int KeepAliveService();
     int KeepAliveTask(int task);
     QVariantMap MntGetOutLangs(const QString &lang);
     int MntTranslate(const QString &text, const QString &lang, const QString &out_lang);
     int MntTranslate2(const QString &text, const QString &lang, const QString &out_lang, const QVariantMap &options);
     int Reload();
+    int SetClientSettings(const QString &scope, const QVariantMap &settings);
     double SttGetFileTranscribeProgress(int task);
     int SttStartListen(int mode, const QString &lang, const QString &out_lang);
     int SttStartListen2(int mode, const QString &lang, const QString &out_lang, const QVariantMap &options);

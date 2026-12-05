@@ -883,6 +883,12 @@ class settings : public QSettings, public singleton<settings> {
     static QString logger_file(launch_mode_t launch_mode);
     void update_setting(const QString &name, const QVariant &new_value,
                         bool force);
+    bool set_client_setting(const QString &scope, const QString &name,
+                            const QVariant &value);
+    QVariant get_client_setting(const QString &scope,
+                                const QString &name) const;
+    static bool verify_client_setting(const QString &scope,
+                                      const QString &name);
     QString module_checksum(const QString &name) const;
     void set_module_checksum(const QString &name, const QString &value);
     void scan_hw_devices(
@@ -1377,7 +1383,6 @@ class settings : public QSettings, public singleton<settings> {
     static QString device_id();
     static QString default_app_logger_file();
     static QString default_service_logger_file();
-
 #ifdef USE_DESKTOP
     static portal_appearance_t portal_appearance_info();
 #endif

@@ -225,6 +225,14 @@ QVariantMap SpeechAdaptor::FeaturesAvailability()
     return features;
 }
 
+QVariantMap SpeechAdaptor::GetClientSettings(const QString &scope, const QStringList &settings)
+{
+    // handle method call org.mkiol.Speech.GetClientSettings
+    QVariantMap result;
+    QMetaObject::invokeMethod(parent(), "GetClientSettings", Q_RETURN_ARG(QVariantMap, result), Q_ARG(QString, scope), Q_ARG(QStringList, settings));
+    return result;
+}
+
 int SpeechAdaptor::KeepAliveService()
 {
     // handle method call org.mkiol.Speech.KeepAliveService
@@ -270,6 +278,14 @@ int SpeechAdaptor::Reload()
     // handle method call org.mkiol.Speech.Reload
     int result;
     QMetaObject::invokeMethod(parent(), "Reload", Q_RETURN_ARG(int, result));
+    return result;
+}
+
+int SpeechAdaptor::SetClientSettings(const QString &scope, const QVariantMap &settings)
+{
+    // handle method call org.mkiol.Speech.SetClientSettings
+    int result;
+    QMetaObject::invokeMethod(parent(), "SetClientSettings", Q_RETURN_ARG(int, result), Q_ARG(QString, scope), Q_ARG(QVariantMap, settings));
     return result;
 }
 

@@ -2448,6 +2448,13 @@ void speech_service::handle_stt_text_decoded_partial(const QString &text,
         m_stt_pending_text += text;
         m_stt_pending_lang = lang;
     } else {
+        if (m_current_task->out_lang != lang) {
+            // TODO: implement mnt translation for stt
+            LOGD(
+                "stt output lang doesn't match requested lang; translation is "
+                "needed (not implemented yet): "
+                << lang << " => " << m_current_task->out_lang);
+        }
         emit stt_text_decoded(text, lang, task_id);
     }
 }
@@ -5561,4 +5568,39 @@ int speech_service::UpdateSettings(const QVariantMap &settings_map) const {
     }
 
     return SUCCESS;
+}
+
+int speech_service::SetClientSettings(const QString &scope,
+                                      const QVariantMap &settings_map) {
+    qDebug() << "[dbus => service] called SetClientSettings:" << scope;
+
+    for (auto it = settings_map.cbegin(); it != settings_map.cend(); ++it) {
+        if (!settings::verify_client_setting(scope, it.key())) {
+            qWarning() << "invalid client settings";
+            return FAILURE;
+        }
+        settings::instance()->update_setting(it.key(), it.value(), true);
+    }
+
+    for (auto it = settings_map.cbegin(); it != settings_map.cend(); ++it) {
+        settings::instance()->set_client_setting(scope, it.key(), it.value());
+    }
+
+    return SUCCESS;
+}
+
+QVariantMap speech_service::GetClientSettings(
+    const QString &scope, const QStringList &settings_names) {
+    qDebug() << "[dbus => service] called GetClientSettings:" << scope;
+
+    QVariantMap settings_map;
+    for (auto it = settings_names.cbegin(); it != settings_names.cend(); ++it) {
+        auto lname = it->toLower();
+        auto v = settings::instance()->get_client_setting(scope, lname);
+        if (v.isValid()) {
+            settings_map.insert(lname, v);
+        }
+    }
+
+    return settings_map;
 }

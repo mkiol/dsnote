@@ -156,6 +156,13 @@ public Q_SLOTS: // METHODS
         return asyncCallWithArgumentList(QStringLiteral("FeaturesAvailability"), argumentList);
     }
 
+    inline QDBusPendingReply<QVariantMap> GetClientSettings(const QString &scope, const QStringList &settings)
+    {
+        QList<QVariant> argumentList;
+        argumentList << QVariant::fromValue(scope) << QVariant::fromValue(settings);
+        return asyncCallWithArgumentList(QStringLiteral("GetClientSettings"), argumentList);
+    }
+
     inline QDBusPendingReply<int> KeepAliveService()
     {
         QList<QVariant> argumentList;
@@ -194,6 +201,13 @@ public Q_SLOTS: // METHODS
     {
         QList<QVariant> argumentList;
         return asyncCallWithArgumentList(QStringLiteral("Reload"), argumentList);
+    }
+
+    inline QDBusPendingReply<int> SetClientSettings(const QString &scope, const QVariantMap &settings)
+    {
+        QList<QVariant> argumentList;
+        argumentList << QVariant::fromValue(scope) << QVariant::fromValue(settings);
+        return asyncCallWithArgumentList(QStringLiteral("SetClientSettings"), argumentList);
     }
 
     inline QDBusPendingReply<double> SttGetFileTranscribeProgress(int task)

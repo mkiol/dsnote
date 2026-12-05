@@ -448,7 +448,7 @@
             @task: id of task returned in TtsPlaySpeech call
 
             Emitted whenever new portion of text is being played. Argument @text might
-            be empty when speech synthesis is not finished.
+            be empty when speech synthesis is finished.
 
         -->
         <signal name="TtsPartialSpeechPlaying">
@@ -594,6 +594,7 @@
             @lang: language code (ISO 639-1) or model id
             @out_lang: Language code (ISO 639-1) language the decoded text
                        will be translated into. When empty text won't be translated.
+                       Right now, @out_lang works only in Whisper models to translate into English.
             @task: returned id of task which will be included in
                    SttIntermediateTextDecoded and SttTextDecoded signals,
                    @task less than 0 idicates an error
@@ -615,6 +616,7 @@
             @lang: language code (ISO 639-1) or model id
             @out_lang: Language code (ISO 639-1) language the decoded text
                        will be translated into. When empty text won't be translated.
+                       Right now, @out_lang works only in Whisper models to translate into English.
             @options: A dict of options (option-name => option-value).
             @task: returned id of task which will be included in
                    SttIntermediateTextDecoded and SttTextDecoded signals,
@@ -652,6 +654,7 @@
             @lang: language code (ISO 639-1) or model id
             @out_lang: Language code (ISO 639-1) language the decoded text
                        will be translated into. When empty text won't be translated.
+                       Right now, @out_lang works only in Whisper models to translate into English.
             @options: A dict of options (option-name => option-value).
             @task: returned id of task which will be included in
                    SttIntermediateTextDecoded and SttTextDecoded signals,
@@ -661,7 +664,7 @@
             reported in SttIntermediateTextDecoded and SttTextDecoded signals.
             Progress of transcription is included in SttFileTranscribeProgress signal.
             When file transcription is completely finished (whole file was transcribed),
-            SttFileTranscribeProgress signal is emitted.
+            SttFileTranscribeFinished signal is emitted.
         -->
         <method name="SttTranscribeFile">
             <annotation name="org.qtproject.QtDBus.QtTypeName.In3" value="QVariantMap"/>
@@ -853,12 +856,48 @@
             @result: 0 - success, any other value - error
 
             Updates settings on the service side. 
-            Call this method after the app has changed settings and needs to propagate them to the service.
+            Call this method after the client app has changed settings and needs to propagate them to the service.
         -->
         <method name="UpdateSettings">
             <annotation name="org.qtproject.QtDBus.QtTypeName.In0" value="QVariantMap"/>
             <arg name="settings" type="a{sv}" direction="in" />
             <arg name="result" type="i" direction="out" />
+        </method>
+
+        <!--
+            SetClientSettings:
+            @scope: a unique name of client app
+                    Should be lowercase and must not be empty.
+            @settings: a dict of settings (setting-name => setting-value)
+            @result: 0 - success, any other value - error
+
+            Configures service-side settings for a specific client. If a setting doesn't exist, it will be created.
+            This is useful for clients that cannot store settings themselves, such as Speech Keyboard.
+            For @scope and @settings follow general rules for QSettings.
+        -->
+        <method name="SetClientSettings">
+            <annotation name="org.qtproject.QtDBus.QtTypeName.In1" value="QVariantMap"/>
+            <arg name="scope" type="s" direction="in" />
+            <arg name="settings" type="a{sv}" direction="in" />
+            <arg name="result" type="i" direction="out" />
+        </method>
+
+        <!--
+            GetClientSettings:
+            @scope: a unique name of client app
+                    Should be lowercase and must not be empty.
+            @settings: a list of setting names (keys) to fetch
+            @result: a dict of settings (setting-name => setting-value)
+
+            Retrieves the service-side settings for the specified client.
+            This is useful for clients that cannot store settings themselves, such as Speech Keyboard.
+        -->
+        <method name="GetClientSettings">
+            <annotation name="org.qtproject.QtDBus.QtTypeName.In1" value="QStringList"/>
+            <annotation name="org.qtproject.QtDBus.QtTypeName.Out0" value="QVariantMap"/>
+            <arg name="scope" type="s" direction="in" />
+            <arg name="settings" type="as" direction="in" />
+            <arg name="result" type="a{sv}" direction="out" />
         </method>
 
         <!--
