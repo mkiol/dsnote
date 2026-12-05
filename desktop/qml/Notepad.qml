@@ -34,8 +34,12 @@ ColumnLayout {
         function onActive_tts_model_changed() { root.update() }
         function onNote_changed() { update() }
         function onLast_cursor_position_changed() {
-            if (app.last_cursor_position === root.noteTextArea.textArea.cursorPosition) return
-            root.noteTextArea.textArea.cursorPosition = app.last_cursor_position
+            if (showing) {
+                noteTextArea.updateCursorIndicator(app.last_cursor_position)
+                if (root.noteTextArea.textArea.cursorVisible) {
+                    root.noteTextArea.textArea.cursorPosition = app.last_cursor_position
+                }
+            }
         }
     }
 
@@ -56,6 +60,9 @@ ColumnLayout {
         if (app.tts_configured) {
             listenReadCombos.second.combo.currentIndex = app.active_tts_model_idx
         }
+
+        noteTextArea.updateCursorIndicator(app.last_cursor_position)
+        noteTextArea.textArea.cursorPosition = (noteTextArea.textArea.text.length >= app.last_cursor_position ? app.last_cursor_position : 0)
     }
 
     visible: opacity > 0.0
@@ -85,7 +92,10 @@ ColumnLayout {
                                     .arg("<i>" + qsTr("Listen") + "</i>") : ""
             readOnly: root.readOnly
             onTextChanged: app.note = root.noteTextArea.textArea.text
-            onCursorPositionChanged: app.last_cursor_position = root.noteTextArea.textArea.cursorPosition
+            onCursorPositionChanged: {
+                if (!root.showing) return
+                app.last_cursor_position = root.noteTextArea.textArea.cursorPosition
+            }
         }
         textFormatInvalid: {
             if (root.noteTextArea.textArea.text.length == 0) return false

@@ -44,6 +44,14 @@ ColumnLayout {
         function onActive_tts_model_for_out_mnt_changed() { update() }
         function onNote_changed() { update() }
         function onTranslated_text_changed() { update() }
+        function onLast_cursor_position_changed() {
+            if (showing) {
+                noteTextArea.updateCursorIndicator(app.last_cursor_position)
+                if (root.noteTextArea.textArea.cursorVisible) {
+                    root.noteTextArea.textArea.cursorPosition = app.last_cursor_position
+                }
+            }
+        }
     }
 
     function update() {
@@ -77,6 +85,9 @@ ColumnLayout {
                 }
             }
         }
+
+        noteTextArea.updateCursorIndicator(app.last_cursor_position)
+        noteTextArea.textArea.cursorPosition = (noteTextArea.textArea.text.length >= app.last_cursor_position ? app.last_cursor_position : 0)
     }
 
     visible: opacity > 0.0
@@ -112,7 +123,7 @@ ColumnLayout {
                     id: _noteTextArea
 
                     name: qsTr("Text to translate from")
-                    _enabled: !root.readOnly && app.mnt_configured
+                    _enabled: root.showing && app.mnt_configured
                     anchors.fill: parent
                     canUndoFallback: app.can_undo_note
                     canReadSelected: mntInCombo.second.button.enabled
@@ -121,13 +132,16 @@ ColumnLayout {
                     canTranslateSelected: mntInCombo.first.enabled && mntInCombo.first.combo.model.length !== 0
                     canTranslateAll: canTranslateSelected
                     showControlTags: canReadSelected
-                    showInsertIndicator: _settings.insert_mode === Settings.InsertInLine
+                    showInsertIndicator: _settings.insert_mode === Settings.InsertAtCursor
                     canPinyin: app.feature_pinyin && app.active_mnt_lang === "zh"
                     textArea {
                         placeholderText: app.mnt_configured ? qsTr("Type here text to translate from...") : ""
                         text: app.note
                         onTextChanged: app.note = root.noteTextArea.textArea.text
-                        onCursorPositionChanged: app.last_cursor_position = root.noteTextArea.textArea.cursorPosition
+                        onCursorPositionChanged: {
+                            if (!root.showing) return
+                            app.last_cursor_position = root.noteTextArea.textArea.cursorPosition
+                        }
                     }
                     textFormatInvalid: {
                         if (root.noteTextArea.textArea.text.length == 0) return false

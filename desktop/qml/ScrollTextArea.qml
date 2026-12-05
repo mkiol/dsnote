@@ -31,10 +31,6 @@ Item {
     property bool canTranslateSelected: false
     property bool canTranslateAll: false
     property bool canPinyin: false
-    // readonly property bool _fitContent: scrollView.availableHeight - 4 * appWin.padding >= scrollView.contentHeight
-    // readonly property bool _contextActive: _textFormatCombo.hovered || copyButton.hovered || clearButton.hovered ||
-    //                                        undoButton.hovered || redoButton.hovered || pasteButton.hovered ||
-    //                                        _fitContent
     readonly property bool _fitContent: true
     readonly property bool _contextActive: true
     signal clearClicked()
@@ -50,6 +46,10 @@ Item {
             scrollView.ScrollBar.vertical.position = position
     }
 
+    function updateCursorIndicator(position) {
+        cursorIndicator.update(position)
+    }
+
     ScrollView {
         id: scrollView
 
@@ -57,7 +57,7 @@ Item {
         enabled: root.enabled
         clip: true
 
-        opacity: _enabled ? 1.0 : 0.8
+        opacity: root._enabled ? 1.0 : 0.8
         Behavior on opacity { OpacityAnimator { duration: 100 } }
 
         ScrollBar.horizontal.policy: ScrollBar.AlwaysOff
@@ -79,14 +79,11 @@ Item {
             verticalAlignment: TextEdit.AlignTop
             font: _settings.notepad_font
             onCursorPositionChanged: cursorIndicator.update(cursorPosition)
-            Component.onCompleted: {
-                //console.log("background:", background, background.elementType)
-                //background.elementType = ""
-                cursorIndicator.update(-1)
-            }
+            Component.onCompleted: cursorIndicator.update(-1)
             onTextChanged: cursorIndicator.update(cursorPosition)
             Accessible.name: root.name
             bottomPadding: _textFormatCombo.height + 2 * appWin.padding
+            onWidthChanged: cursorIndicator.update(cursorPosition) 
 
             Rectangle {
                 id: cursorIndicator
