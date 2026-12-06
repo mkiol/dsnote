@@ -455,7 +455,8 @@ void stt_engine::reset_in_processing() {
 }
 
 stt_engine::samples_process_result_t stt_engine::process_audio_impl(
-    bool vad_status, bool sof, bool eof) {
+    [[maybe_unused]] bool vad_status, [[maybe_unused]] bool sof,
+    [[maybe_unused]] bool eof) {
     return samples_process_result_t::wait_for_samples;
 }
 
@@ -667,6 +668,11 @@ void stt_engine::set_state(state_t new_state) {
 }
 
 void stt_engine::flush(flush_t type) {
+    if (m_config.speech_mode == speech_mode_t::single_sentence) {
+        // always end after sentence detection
+        type = flush_t::eof;
+    }
+
     LOGD("flush: " << type);
 
     if (m_config.speech_mode == speech_mode_t::continuous_partial) {

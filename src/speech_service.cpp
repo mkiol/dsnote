@@ -3262,7 +3262,7 @@ void speech_service::handle_audio_available() {
         }
     }
 
-    if (!m_source->stopped()) {
+    if (!m_source->stopped() && m_stt_engine->started()) {
         LOGT("listening state on: audio available");
         set_listening_state(true);
     }
@@ -4249,6 +4249,8 @@ int speech_service::cancel(int task) {
         else
             stop_tts_engine();
     } else if (m_current_task->engine == engine_t::stt) {
+        LOGT("listening state off: cancel");
+        set_listening_state(false);
         if (m_stt_engine && m_stt_engine->started()) {
             request_stop_stt_engine();
         } else {
@@ -4473,10 +4475,6 @@ void speech_service::request_stop_stt_engine() {
         // not needed
         return;
     }
-    // if (m_stt_engine->speech_status() && m_current_task &&
-    //     (m_current_task->flags & task_flags_stt_play_beep)) {
-    //     play_beep(beep_role_t::stt_end_listen);
-    // }
     m_stt_engine->request_stop();
 }
 
@@ -4484,12 +4482,7 @@ void speech_service::stop_stt_engine() {
     qDebug() << "stop stt engine";
 
     if (m_stt_engine) {
-        // auto listening = m_stt_engine->speech_status();
         m_stt_engine->stop();
-        // if (listening && m_current_task &&
-        //     (m_current_task->flags & task_flags_stt_play_beep)) {
-        //     play_beep(beep_role_t::stt_end_listen);
-        // }
     }
 
     restart_audio_source({});
@@ -4643,7 +4636,6 @@ void speech_service::update_task_state() {
                 m_current_task &&
                 m_current_task->speech_mode == speech_mode_t::manual &&
                 m_stt_engine->speech_status() && m_listening_state;
-
             LOGD("stt task state update: dnrpsc="
                  << do_not_report_partial_state_change
                  << ", speech-status=" << m_stt_engine->speech_status()
@@ -4654,8 +4646,19 @@ void speech_service::update_task_state() {
             switch (m_stt_engine->speech_detection_status()) {
                 case stt_engine::speech_detection_status_t::speech_detected:
                     return 1;
-                case stt_engine::speech_detection_status_t::decoding:
+                case stt_engine::speech_detection_status_t::decoding: {
+                    bool final_decoding =
+                        m_current_task && m_current_task->speech_mode ==
+                                              speech_mode_t::single_sentence;
+                    if (final_decoding) {
+                        if (m_source && !m_source->stopped()) {
+                            m_source->stop();
+                            LOGT("listening state off: final decoding");
+                            set_listening_state(false);
+                        }
+                    }
                     return do_not_report_partial_state_change ? 1 : 2;
+                }
                 case stt_engine::speech_detection_status_t::initializing:
                     return 3;
                 case stt_engine::speech_detection_status_t::no_speech:
