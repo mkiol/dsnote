@@ -3403,13 +3403,13 @@ bool settings::set_client_setting(const QString& scope, const QString& name,
     return true;
 }
 
-QVariant settings::get_client_setting(const QString& scope,
-                                      const QString& name) const {
+QVariant settings::get_client_setting(const QString& scope, const QString& name,
+                                      const QVariant& default_value) const {
     if (!verify_client_setting(scope, name)) {
-        return {};
+        return default_value;
     }
 
-    return value(scope.toLower() + '/' + name.toLower());
+    return value(scope.toLower() + '/' + name.toLower(), default_value);
 }
 
 QString settings::device_id() {

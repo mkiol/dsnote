@@ -885,10 +885,8 @@ class settings : public QSettings, public singleton<settings> {
                         bool force);
     bool set_client_setting(const QString &scope, const QString &name,
                             const QVariant &value);
-    QVariant get_client_setting(const QString &scope,
-                                const QString &name) const;
-    static bool verify_client_setting(const QString &scope,
-                                      const QString &name);
+    QVariant get_client_setting(const QString &scope, const QString &name,
+                                const QVariant &default_value) const;
     QString module_checksum(const QString &name) const;
     void set_module_checksum(const QString &name, const QString &value);
     void scan_hw_devices(
@@ -1386,6 +1384,8 @@ class settings : public QSettings, public singleton<settings> {
 #ifdef USE_DESKTOP
     static portal_appearance_t portal_appearance_info();
 #endif
+    static bool verify_client_setting(const QString &scope,
+                                      const QString &name);
 
     QString m_note;
 };

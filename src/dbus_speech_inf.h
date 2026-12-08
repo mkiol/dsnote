@@ -156,11 +156,18 @@ public Q_SLOTS: // METHODS
         return asyncCallWithArgumentList(QStringLiteral("FeaturesAvailability"), argumentList);
     }
 
-    inline QDBusPendingReply<QVariantMap> GetClientSettings(const QString &scope, const QStringList &settings)
+    inline QDBusPendingReply<QDBusVariant> GetClientSetting(const QString &scope, const QString &key, const QDBusVariant &default_value)
     {
         QList<QVariant> argumentList;
-        argumentList << QVariant::fromValue(scope) << QVariant::fromValue(settings);
-        return asyncCallWithArgumentList(QStringLiteral("GetClientSettings"), argumentList);
+        argumentList << QVariant::fromValue(scope) << QVariant::fromValue(key) << QVariant::fromValue(default_value);
+        return asyncCallWithArgumentList(QStringLiteral("GetClientSetting"), argumentList);
+    }
+
+    inline QDBusPendingReply<QVariantList> GetModels(int type, const QString &lang)
+    {
+        QList<QVariant> argumentList;
+        argumentList << QVariant::fromValue(type) << QVariant::fromValue(lang);
+        return asyncCallWithArgumentList(QStringLiteral("GetModels"), argumentList);
     }
 
     inline QDBusPendingReply<int> KeepAliveService()
@@ -203,11 +210,11 @@ public Q_SLOTS: // METHODS
         return asyncCallWithArgumentList(QStringLiteral("Reload"), argumentList);
     }
 
-    inline QDBusPendingReply<int> SetClientSettings(const QString &scope, const QVariantMap &settings)
+    inline QDBusPendingReply<int> SetClientSetting(const QString &scope, const QString &key, const QDBusVariant &value)
     {
         QList<QVariant> argumentList;
-        argumentList << QVariant::fromValue(scope) << QVariant::fromValue(settings);
-        return asyncCallWithArgumentList(QStringLiteral("SetClientSettings"), argumentList);
+        argumentList << QVariant::fromValue(scope) << QVariant::fromValue(key) << QVariant::fromValue(value);
+        return asyncCallWithArgumentList(QStringLiteral("SetClientSetting"), argumentList);
     }
 
     inline QDBusPendingReply<double> SttGetFileTranscribeProgress(int task)

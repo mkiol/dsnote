@@ -188,6 +188,7 @@ class SpeechAdaptor: public QDBusAbstractAdaptor
 "      <arg direction=\"out\" type=\"d\" name=\"progress\"/>\n"
 "    </method>\n"
 "    <method name=\"MntTranslate\">\n"
+"      <annotation value=\"Use MntTranslate2\" name=\"org.freedesktop.DBus.Deprecated\"/>\n"
 "      <arg direction=\"in\" type=\"s\" name=\"text\"/>\n"
 "      <arg direction=\"in\" type=\"s\" name=\"lang\"/>\n"
 "      <arg direction=\"in\" type=\"s\" name=\"out_lang\"/>\n"
@@ -210,6 +211,7 @@ class SpeechAdaptor: public QDBusAbstractAdaptor
 "      <arg direction=\"out\" type=\"i\" name=\"code\"/>\n"
 "    </signal>\n"
 "    <method name=\"SttStartListen\">\n"
+"      <annotation value=\"Use SttStartListen2\" name=\"org.freedesktop.DBus.Deprecated\"/>\n"
 "      <arg direction=\"in\" type=\"i\" name=\"mode\"/>\n"
 "      <arg direction=\"in\" type=\"s\" name=\"lang\"/>\n"
 "      <arg direction=\"in\" type=\"s\" name=\"out_lang\"/>\n"
@@ -236,6 +238,7 @@ class SpeechAdaptor: public QDBusAbstractAdaptor
 "      <arg direction=\"out\" type=\"i\" name=\"task\"/>\n"
 "    </method>\n"
 "    <method name=\"TtsPlaySpeech\">\n"
+"      <annotation value=\"Use TtsPlaySpeech2\" name=\"org.freedesktop.DBus.Deprecated\"/>\n"
 "      <arg direction=\"in\" type=\"s\" name=\"text\"/>\n"
 "      <arg direction=\"in\" type=\"s\" name=\"lang\"/>\n"
 "      <arg direction=\"out\" type=\"i\" name=\"task\"/>\n"
@@ -269,6 +272,12 @@ class SpeechAdaptor: public QDBusAbstractAdaptor
 "    <method name=\"Cancel\">\n"
 "      <arg direction=\"in\" type=\"i\" name=\"task\"/>\n"
 "      <arg direction=\"out\" type=\"i\" name=\"result\"/>\n"
+"    </method>\n"
+"    <method name=\"GetModels\">\n"
+"      <annotation value=\"QVariantList\" name=\"org.qtproject.QtDBus.QtTypeName.Out0\"/>\n"
+"      <arg direction=\"in\" type=\"i\" name=\"type\"/>\n"
+"      <arg direction=\"in\" type=\"s\" name=\"lang\"/>\n"
+"      <arg direction=\"out\" type=\"aa{sv}\" name=\"models\"/>\n"
 "    </method>\n"
 "    <method name=\"FeaturesAvailability\">\n"
 "      <annotation value=\"QVariantMap\" name=\"org.qtproject.QtDBus.QtTypeName.Out0\"/>\n"
@@ -307,18 +316,17 @@ class SpeechAdaptor: public QDBusAbstractAdaptor
 "      <arg direction=\"in\" type=\"a{sv}\" name=\"settings\"/>\n"
 "      <arg direction=\"out\" type=\"i\" name=\"result\"/>\n"
 "    </method>\n"
-"    <method name=\"SetClientSettings\">\n"
-"      <annotation value=\"QVariantMap\" name=\"org.qtproject.QtDBus.QtTypeName.In1\"/>\n"
+"    <method name=\"SetClientSetting\">\n"
 "      <arg direction=\"in\" type=\"s\" name=\"scope\"/>\n"
-"      <arg direction=\"in\" type=\"a{sv}\" name=\"settings\"/>\n"
+"      <arg direction=\"in\" type=\"s\" name=\"key\"/>\n"
+"      <arg direction=\"in\" type=\"v\" name=\"value\"/>\n"
 "      <arg direction=\"out\" type=\"i\" name=\"result\"/>\n"
 "    </method>\n"
-"    <method name=\"GetClientSettings\">\n"
-"      <annotation value=\"QStringList\" name=\"org.qtproject.QtDBus.QtTypeName.In1\"/>\n"
-"      <annotation value=\"QVariantMap\" name=\"org.qtproject.QtDBus.QtTypeName.Out0\"/>\n"
+"    <method name=\"GetClientSetting\">\n"
 "      <arg direction=\"in\" type=\"s\" name=\"scope\"/>\n"
-"      <arg direction=\"in\" type=\"as\" name=\"settings\"/>\n"
-"      <arg direction=\"out\" type=\"a{sv}\" name=\"result\"/>\n"
+"      <arg direction=\"in\" type=\"s\" name=\"key\"/>\n"
+"      <arg direction=\"in\" type=\"v\" name=\"default_value\"/>\n"
+"      <arg direction=\"out\" type=\"v\" name=\"result\"/>\n"
 "    </method>\n"
 "    <method name=\"ExecuteCommand\">\n"
 "      <annotation value=\"QVariantMap\" name=\"org.qtproject.QtDBus.QtTypeName.In1\"/>\n"
@@ -419,14 +427,15 @@ public Q_SLOTS: // METHODS
     int Cancel(int task);
     int ExecuteCommand(const QString &command, const QVariantMap &arguments);
     QVariantMap FeaturesAvailability();
-    QVariantMap GetClientSettings(const QString &scope, const QStringList &settings);
+    QDBusVariant GetClientSetting(const QString &scope, const QString &key, const QDBusVariant &default_value);
+    QVariantList GetModels(int type, const QString &lang);
     int KeepAliveService();
     int KeepAliveTask(int task);
     QVariantMap MntGetOutLangs(const QString &lang);
     int MntTranslate(const QString &text, const QString &lang, const QString &out_lang);
     int MntTranslate2(const QString &text, const QString &lang, const QString &out_lang, const QVariantMap &options);
     int Reload();
-    int SetClientSettings(const QString &scope, const QVariantMap &settings);
+    int SetClientSetting(const QString &scope, const QString &key, const QDBusVariant &value);
     double SttGetFileTranscribeProgress(int task);
     int SttStartListen(int mode, const QString &lang, const QString &out_lang);
     int SttStartListen2(int mode, const QString &lang, const QString &out_lang, const QVariantMap &options);

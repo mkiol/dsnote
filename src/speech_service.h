@@ -645,10 +645,11 @@ class speech_service : public QObject, public singleton<speech_service> {
     Q_INVOKABLE int ExecuteCommand(const QString &command,
                                    const QVariantMap &arguments);
     Q_INVOKABLE int UpdateSettings(const QVariantMap &settings_map) const;
-    Q_INVOKABLE int SetClientSettings(const QString &scope,
-                                      const QVariantMap &settings_map);
-    Q_INVOKABLE QVariantMap
-    GetClientSettings(const QString &scope, const QStringList &settings_names);
+    Q_INVOKABLE int SetClientSetting(const QString &scope, const QString &key,
+                                     const QDBusVariant &value);
+    Q_INVOKABLE QDBusVariant
+    GetClientSetting(const QString &scope, const QString &key,
+                     const QDBusVariant &default_value);
     Q_INVOKABLE int SttStartListen(int mode, const QString &lang,
                                    const QString &out_lang);
     Q_INVOKABLE int SttStartListen2(int mode, const QString &lang,
@@ -674,6 +675,7 @@ class speech_service : public QObject, public singleton<speech_service> {
                                   const QString &out_lang,
                                   const QVariantMap &options);
     Q_INVOKABLE QVariantMap MntGetOutLangs(const QString &lang);
+    Q_INVOKABLE QVariantList GetModels(int type, const QString &lang);
     Q_INVOKABLE int TttRepairText(const QString &text,
                                   const QVariantMap &options);
     Q_INVOKABLE QVariantMap FeaturesAvailability();

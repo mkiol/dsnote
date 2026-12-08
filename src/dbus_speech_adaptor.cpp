@@ -225,12 +225,20 @@ QVariantMap SpeechAdaptor::FeaturesAvailability()
     return features;
 }
 
-QVariantMap SpeechAdaptor::GetClientSettings(const QString &scope, const QStringList &settings)
+QDBusVariant SpeechAdaptor::GetClientSetting(const QString &scope, const QString &key, const QDBusVariant &default_value)
 {
-    // handle method call org.mkiol.Speech.GetClientSettings
-    QVariantMap result;
-    QMetaObject::invokeMethod(parent(), "GetClientSettings", Q_RETURN_ARG(QVariantMap, result), Q_ARG(QString, scope), Q_ARG(QStringList, settings));
+    // handle method call org.mkiol.Speech.GetClientSetting
+    QDBusVariant result;
+    QMetaObject::invokeMethod(parent(), "GetClientSetting", Q_RETURN_ARG(QDBusVariant, result), Q_ARG(QString, scope), Q_ARG(QString, key), Q_ARG(QDBusVariant, default_value));
     return result;
+}
+
+QVariantList SpeechAdaptor::GetModels(int type, const QString &lang)
+{
+    // handle method call org.mkiol.Speech.GetModels
+    QVariantList models;
+    QMetaObject::invokeMethod(parent(), "GetModels", Q_RETURN_ARG(QVariantList, models), Q_ARG(int, type), Q_ARG(QString, lang));
+    return models;
 }
 
 int SpeechAdaptor::KeepAliveService()
@@ -281,11 +289,11 @@ int SpeechAdaptor::Reload()
     return result;
 }
 
-int SpeechAdaptor::SetClientSettings(const QString &scope, const QVariantMap &settings)
+int SpeechAdaptor::SetClientSetting(const QString &scope, const QString &key, const QDBusVariant &value)
 {
-    // handle method call org.mkiol.Speech.SetClientSettings
+    // handle method call org.mkiol.Speech.SetClientSetting
     int result;
-    QMetaObject::invokeMethod(parent(), "SetClientSettings", Q_RETURN_ARG(int, result), Q_ARG(QString, scope), Q_ARG(QVariantMap, settings));
+    QMetaObject::invokeMethod(parent(), "SetClientSetting", Q_RETURN_ARG(int, result), Q_ARG(QString, scope), Q_ARG(QString, key), Q_ARG(QDBusVariant, value));
     return result;
 }
 

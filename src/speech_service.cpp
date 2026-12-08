@@ -11,6 +11,7 @@
 
 #include <QCoreApplication>
 #include <QDBusConnection>
+#include <QDBusVariant>
 #include <QDebug>
 #include <QEventLoop>
 #include <QFile>
@@ -4988,6 +4989,7 @@ void speech_service::set_default_tts_lang(const QString &lang_id) const {
 QVariantMap speech_service::translations() const {
     QVariantMap map;
 
+    // general
     map.insert(QStringLiteral("lang_not_conf"),
                tr("No language has been set."));
     map.insert(QStringLiteral("translation_not_conf"),
@@ -5002,6 +5004,20 @@ QVariantMap speech_service::translations() const {
     map.insert(QStringLiteral("initializing"),
                tr("Getting ready, please wait..."));
     map.insert(QStringLiteral("translating"), tr("Translating..."));
+    map.insert(QStringLiteral("keep_talking"), tr("Keep talking..."));
+    map.insert(QStringLiteral("stt_model"), tr("Speech to Text model"));
+    map.insert(QStringLiteral("tts_model"), tr("Text to Speech model"));
+    map.insert(QStringLiteral("close"), tr("Close", "DialogPage"));
+
+    // settings
+    map.insert(QStringLiteral("settings"), tr("Settings", "SettingsPage"));
+    map.insert(
+        QStringLiteral("stt_play_beep"),
+        tr("Play tone when starting and stopping listening", "SettingsPage"));
+
+    // dskeyboard
+    map.insert(QStringLiteral("confirm_insert"),
+               tr("Confirm before inserting text", "SpeechKeyboard"));
 
     return map;
 }
@@ -5376,7 +5392,7 @@ int speech_service::SttStartListen2(int mode, const QString &lang,
                                     const QString &out_lang,
                                     const QVariantMap &options) {
     qDebug() << "[dbus => service] called StartListen2:" << lang << mode
-             << out_lang;
+             << out_lang << options;
     m_keepalive_timer.start();
 
     speech_mode_t speech_mode = speech_service::to_service_speech_mode(
@@ -5412,7 +5428,7 @@ int speech_service::SttTranscribeFile(const QString &file, const QString &lang,
                                       const QString &out_lang,
                                       const QVariantMap &options) {
     qDebug() << "[dbus => service] called TranscribeFile:" << file << lang
-             << out_lang;
+             << out_lang << options;
     start_keepalive_current_task();
 
     return stt_transcribe_file(file, lang, out_lang, options);
@@ -5455,7 +5471,7 @@ int speech_service::TtsPlaySpeech(const QString &text, const QString &lang) {
 
 int speech_service::TtsPlaySpeech2(const QString &text, const QString &lang,
                                    const QVariantMap &options) {
-    qDebug() << "[dbus => service] called TtsPlaySpeech2:" << lang;
+    qDebug() << "[dbus => service] called TtsPlaySpeech2:" << lang << options;
     start_keepalive_current_task();
 
     return tts_play_speech(text, lang, options);
@@ -5463,7 +5479,7 @@ int speech_service::TtsPlaySpeech2(const QString &text, const QString &lang,
 
 int speech_service::TtsSpeechToFile(const QString &text, const QString &lang,
                                     const QVariantMap &options) {
-    qDebug() << "[dbus => service] called TtsSpeechToFile:" << lang;
+    qDebug() << "[dbus => service] called TtsSpeechToFile:" << lang << options;
     start_keepalive_current_task();
 
     return tts_speech_to_file(text, lang, options);
@@ -5508,7 +5524,8 @@ int speech_service::MntTranslate(const QString &text, const QString &lang,
 int speech_service::MntTranslate2(const QString &text, const QString &lang,
                                   const QString &out_lang,
                                   const QVariantMap &options) {
-    qDebug() << "[dbus => service] called MntTranslate2";
+    qDebug() << "[dbus => service] called MntTranslate2:" << lang << out_lang
+             << options;
     start_keepalive_current_task();
 
     return mnt_translate(text, lang, out_lang, options);
@@ -5517,6 +5534,39 @@ int speech_service::MntTranslate2(const QString &text, const QString &lang,
 QVariantMap speech_service::MntGetOutLangs(const QString &lang) {
     qDebug() << "[dbus => service] called MntGetOutLangs";
     return mnt_out_langs(lang);
+}
+
+QVariantList speech_service::GetModels(int type, const QString &lang) {
+    qDebug() << "[dbus => service] called GetModels:" << type << lang;
+
+    // types:
+    // 0 - STT + TTS
+    // 1 - STT
+    // 2 - TTS
+
+    QVariantList models;
+
+    auto insert_models = [&](int type,
+                             const std::map<QString, model_data_t> &map) {
+        for (const auto &[model_id, model_data] : map) {
+            if (model_data.lang_id != lang.toLower()) continue;
+            models.push_back(QVariantMap{
+                {"model_id", model_id},
+                {"type", type},
+                {"lang", model_data.lang_id},
+                {"name", model_data.name},
+            });
+        }
+    };
+
+    if (type == 0 || type == 1) {
+        insert_models(1, m_available_stt_models_map);
+    }
+    if (type == 0 || type == 2) {
+        insert_models(2, m_available_stt_models_map);
+    }
+
+    return models;
 }
 
 int speech_service::TttRepairText(const QString &text,
@@ -5573,37 +5623,20 @@ int speech_service::UpdateSettings(const QVariantMap &settings_map) const {
     return SUCCESS;
 }
 
-int speech_service::SetClientSettings(const QString &scope,
-                                      const QVariantMap &settings_map) {
-    qDebug() << "[dbus => service] called SetClientSettings:" << scope;
+int speech_service::SetClientSetting(const QString &scope, const QString &key,
+                                     const QDBusVariant &value) {
+    qDebug() << "[dbus => service] called SetClientSetting:" << scope << key;
 
-    for (auto it = settings_map.cbegin(); it != settings_map.cend(); ++it) {
-        if (!settings::verify_client_setting(scope, it.key())) {
-            qWarning() << "invalid client settings";
-            return FAILURE;
-        }
-        settings::instance()->update_setting(it.key(), it.value(), true);
-    }
-
-    for (auto it = settings_map.cbegin(); it != settings_map.cend(); ++it) {
-        settings::instance()->set_client_setting(scope, it.key(), it.value());
-    }
-
-    return SUCCESS;
+    return settings::instance()->set_client_setting(scope, key, value.variant())
+               ? SUCCESS
+               : FAILURE;
 }
 
-QVariantMap speech_service::GetClientSettings(
-    const QString &scope, const QStringList &settings_names) {
-    qDebug() << "[dbus => service] called GetClientSettings:" << scope;
+QDBusVariant speech_service::GetClientSetting(
+    const QString &scope, const QString &key,
+    const QDBusVariant &default_value) {
+    qDebug() << "[dbus => service] called GetClientSetting:" << scope << key;
 
-    QVariantMap settings_map;
-    for (auto it = settings_names.cbegin(); it != settings_names.cend(); ++it) {
-        auto lname = it->toLower();
-        auto v = settings::instance()->get_client_setting(scope, lname);
-        if (v.isValid()) {
-            settings_map.insert(lname, v);
-        }
-    }
-
-    return settings_map;
+    return QDBusVariant{settings::instance()->get_client_setting(
+        scope, key, default_value.variant())};
 }

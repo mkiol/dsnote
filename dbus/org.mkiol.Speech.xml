@@ -540,6 +540,7 @@
                    @task less than 0 idicates an error
         -->
         <method name="MntTranslate">
+            <annotation name="org.freedesktop.DBus.Deprecated" value="Use MntTranslate2"/>
             <arg name="text" type="s" direction="in" />
             <arg name="lang" type="s" direction="in" />
             <arg name="out_lang" type="s" direction="in" />
@@ -604,6 +605,7 @@
             One Sentence, exacly one SttTextDecoded signal is emitted.
         -->
         <method name="SttStartListen">
+            <annotation name="org.freedesktop.DBus.Deprecated" value="Use SttStartListen2"/>
             <arg name="mode" type="i" direction="in" />
             <arg name="lang" type="s" direction="in" />
             <arg name="out_lang" type="s" direction="in" />
@@ -685,6 +687,7 @@
             Synthesizes speech from given text and plays it.
         -->
         <method name="TtsPlaySpeech">
+            <annotation name="org.freedesktop.DBus.Deprecated" value="Use TtsPlaySpeech2"/>
             <arg name="text" type="s" direction="in" />
             <arg name="lang" type="s" direction="in" />
             <arg name="task" type="i" direction="out" />
@@ -777,6 +780,21 @@
         </method>
 
         <!--
+            GetModels:
+            @type: 0 - STT and TTS, 1 - STT, 2 - TTS
+            @lang: language code (ISO 639-1) of input language
+                   If empty, models for all languages are returned.
+            @models: returned an array of model objects:
+                     {"model_id:" <id>, "type:": <type>, "lang": <lang>, "name": <name>, ...}
+        -->
+        <method name="GetModels">
+            <annotation name="org.qtproject.QtDBus.QtTypeName.Out0" value="QVariantList"/>
+            <arg name="type" type="i" direction="in" />
+            <arg name="lang" type="s" direction="in" />
+            <arg name="models" type="aa{sv}" direction="out" />
+        </method>
+
+        <!--
             FeaturesAvailability:
             @features: returned a dict features (feature id => true/false)
         -->
@@ -865,39 +883,41 @@
         </method>
 
         <!--
-            SetClientSettings:
+            SetClientSetting:
             @scope: a unique name of client app
                     Should be lowercase and must not be empty.
-            @settings: a dict of settings (setting-name => setting-value)
+            @key: a setting unique name
+                  Should be lowercase and must not be empty.
+            @value: setting value
             @result: 0 - success, any other value - error
 
-            Configures service-side settings for a specific client. If a setting doesn't exist, it will be created.
+            Configures service-side setting for a specific client. If a setting doesn't exist, it will be created.
             This is useful for clients that cannot store settings themselves, such as Speech Keyboard.
-            For @scope and @settings follow general rules for QSettings.
+            For @scope and @key follow general rules for QSettings.
         -->
-        <method name="SetClientSettings">
-            <annotation name="org.qtproject.QtDBus.QtTypeName.In1" value="QVariantMap"/>
+        <method name="SetClientSetting">
             <arg name="scope" type="s" direction="in" />
-            <arg name="settings" type="a{sv}" direction="in" />
+            <arg name="key" type="s" direction="in" />
+            <arg name="value" type="v" direction="in" />
             <arg name="result" type="i" direction="out" />
         </method>
 
         <!--
-            GetClientSettings:
+            GetClientSetting:
             @scope: a unique name of client app
                     Should be lowercase and must not be empty.
-            @settings: a list of setting names (keys) to fetch
-            @result: a dict of settings (setting-name => setting-value)
+            @key: a setting unique name to fetch
+            @default_value: a value that will be returned when key doesn't exist
+            @result: a setting value
 
-            Retrieves the service-side settings for the specified client.
+            Retrieves the service-side setting for the specified client.
             This is useful for clients that cannot store settings themselves, such as Speech Keyboard.
         -->
-        <method name="GetClientSettings">
-            <annotation name="org.qtproject.QtDBus.QtTypeName.In1" value="QStringList"/>
-            <annotation name="org.qtproject.QtDBus.QtTypeName.Out0" value="QVariantMap"/>
+        <method name="GetClientSetting">
             <arg name="scope" type="s" direction="in" />
-            <arg name="settings" type="as" direction="in" />
-            <arg name="result" type="a{sv}" direction="out" />
+            <arg name="key" type="s" direction="in" />
+            <arg name="default_value" type="v" direction="in" />
+            <arg name="result" type="v" direction="out" />
         </method>
 
         <!--
