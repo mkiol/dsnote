@@ -57,6 +57,8 @@ SpeechPanel {
             return qsTr("Exporting to file...")
         if (app.state === DsnoteApp.StateTranslating)
             return qsTr("Translating...")
+        if (app.state === DsnoteApp.StateListeningAuto && app.task_state === DsnoteApp.TaskStateProcessing && app.listening_state) 
+            return qsTr("Keep talking... (processing your last sentence while you talk)")
         if (app.task_state === DsnoteApp.TaskStateProcessing) return qsTr("Processing, please wait...")
         if (app.state === DsnoteApp.StateTranscribingFile) return qsTr("Transcribing audio file...")
         if (app.state === DsnoteApp.StateListeningSingleSentence ||
