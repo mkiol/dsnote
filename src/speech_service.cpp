@@ -4606,7 +4606,7 @@ void speech_service::set_listening_state(bool listening) {
                                          << listening);
         m_listening_state = listening;
         emit listening_state_changed();
-        update_task_state();
+        emit requet_update_task_state();  // avoid recursion
     }
 }
 

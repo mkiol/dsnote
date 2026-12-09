@@ -184,9 +184,14 @@ stt_engine::samples_process_result_t ds_engine::process_audio_impl(
         return false;
     }();
 
-    if (final_decode || !m_speech_buf.empty()) {
-        set_state(state_t::decoding);
+    bool partial_decode = !m_speech_buf.empty();
 
+    if (final_decode) {
+        // enter decoding state only if this is final decoding
+        set_state(state_t::decoding);
+    }
+
+    if (final_decode || partial_decode) {
         LOGD("speech frame: samples=" << m_speech_buf.size()
                                       << ", final=" << final_decode);
 
@@ -198,7 +203,9 @@ stt_engine::samples_process_result_t ds_engine::process_audio_impl(
         m_segment_time_offset += m_segment_time_discarded_after;
         m_segment_time_discarded_after = 0;
 
-        if (m_config.speech_started) set_state(state_t::idle);
+        if (m_config.speech_started) {
+            set_state(state_t::idle);
+        }
 
         m_speech_buf.clear();
 

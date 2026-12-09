@@ -1,4 +1,4 @@
-/* Copyright (C) 2023 Michal Kosciesza <michal@mkiol.net>
+/* Copyright (C) 2023-2026 Michal Kosciesza <michal@mkiol.net>
  *
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this
@@ -213,7 +213,7 @@ stt_engine::samples_process_result_t vosk_engine::process_audio_impl(
         restart_recognizer(false);
     }
 
-    auto final_decode = [&] {
+    bool final_decode = [&] {
         if (eof) return true;
         if (m_intermediate_text && !m_intermediate_text->empty() &&
             !vad_status) {
@@ -222,9 +222,14 @@ stt_engine::samples_process_result_t vosk_engine::process_audio_impl(
         return false;
     }();
 
-    if (final_decode || !m_speech_buf.empty()) {
-        set_state(state_t::decoding);
+    bool partial_decode = !m_speech_buf.empty();
 
+    if (final_decode) {
+        // enter decoding state only if this is final decoding
+        set_state(state_t::decoding);
+    }
+
+    if (final_decode || partial_decode) {
         LOGD("speech frame: samples=" << m_speech_buf.size()
                                       << ", final=" << final_decode);
 
@@ -236,7 +241,9 @@ stt_engine::samples_process_result_t vosk_engine::process_audio_impl(
         m_segment_time_offset += m_segment_time_discarded_after;
         m_segment_time_discarded_after = 0;
 
-        if (m_config.speech_started) set_state(state_t::idle);
+        if (m_config.speech_started) {
+            set_state(state_t::idle);
+        }
 
         m_speech_buf.clear();
 
