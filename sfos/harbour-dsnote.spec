@@ -40,6 +40,7 @@ BuildRequires:  git
 BuildRequires:  boost-devel
 BuildRequires:  meson
 BuildRequires:  patchelf
+BuildRequires:  libgomp
 
 %description
 Speech Note let you take, read and translate notes in multiple languages.

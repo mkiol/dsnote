@@ -56,8 +56,13 @@ function(install_rhvoice_library lib_name)
 endfunction()
 
 # sfos harbour validator doesn't allow linking to system libgomp.so, so coping it to the package
-install(PROGRAMS "/usr/lib64/libgomp.so.1" DESTINATION ${lib_install_dir})
-install(PROGRAMS "/usr/lib64/libgomp.so.1.0.0" DESTINATION ${lib_install_dir})
+if(arch_arm64)
+    set(system_lib_dir /usr/lib64)
+else()
+    set(system_lib_dir /usr/lib)
+endif()
+install(PROGRAMS "${system_lib_dir}/libgomp.so.1" DESTINATION ${lib_install_dir})
+install(PROGRAMS "${system_lib_dir}/libgomp.so.1.0.0" DESTINATION ${lib_install_dir})
 
 if(BUILD_WHISPERCPP)
     set(ggml_ver "0.15.1")

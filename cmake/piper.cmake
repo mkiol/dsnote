@@ -39,7 +39,7 @@ ExternalProject_Add(onnx
     BUILD_ALWAYS False
     INSTALL_COMMAND ln -sr <SOURCE_DIR>/${onnx_lib_dir}/libonnxruntime.so <SOURCE_DIR>/${onnx_lib_dir}/libonnxruntime.so.${onnx_ver} || true
     COMMAND mkdir -p ${external_include_dir} && mkdir -p ${external_lib_dir} &&
-        cp -r --no-target-directory <SOURCE_DIR>/build/native/include ${external_include_dir} &&
+        cp -r --no-target-directory <SOURCE_DIR>/${onnx_include_dir} ${external_include_dir} &&
         cp -r --no-target-directory <SOURCE_DIR>/${onnx_lib_dir} ${external_lib_dir}
 )
 

@@ -1900,10 +1900,6 @@ auto models_manager::extract_models(
     auto enabled_models = settings::instance()->enabled_models();
 
     QDir dir{settings::instance()->models_dir()};
-#ifdef ARCH_ARM_32
-    auto has_neon_fp = (cpu_tools::cpuinfo().feature_flags &
-                        cpu_tools::feature_flags_t::feature_asimd) != 0;
-#endif
 
     for (const auto& ele : models_jarray) {
         auto obj = ele.toObject();
@@ -2094,12 +2090,6 @@ auto models_manager::extract_models(
             continue;
         }
 
-#ifdef ARCH_ARM_32
-        if (!has_neon_fp && engine == model_engine_t::stt_whisper) {
-            // ignoring whisper model because cpu does not support neon fd
-            continue;
-        }
-#endif
 #if defined ARCH_ARM_32 || defined ARCH_ARM_64
         if (engine == model_engine_t::stt_vosk && model_id.contains("large")) {
             // ignoring vosk large model on arm
