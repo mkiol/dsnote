@@ -145,173 +145,173 @@
     </message>
     <message>
         <location filename="../sfos/qml/ChangelogPage.qml" line="32"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="101"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="134"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="146"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="162"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="183"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="228"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="262"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="279"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="326"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="106"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="139"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="151"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="167"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="188"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="233"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="267"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="284"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="331"/>
         <location filename="../desktop/qml/ChangelogPage.qml" line="17"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="153"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="165"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="188"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="209"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="238"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="337"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="353"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="443"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="469"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="541"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="635"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="735"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="831"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="848"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="902"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="938"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="966"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="981"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="1006"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="158"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="170"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="193"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="214"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="243"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="342"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="358"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="448"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="474"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="546"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="640"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="740"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="836"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="853"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="907"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="943"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="971"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="986"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="1011"/>
         <source>Version %1</source>
         <translation>Versión %1</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="80"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="138"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="166"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="221"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="253"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="270"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="316"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="364"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="112"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="157"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="181"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="213"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="306"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="345"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="407"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="460"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="521"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="603"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="709"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="761"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="852"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="942"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="85"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="143"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="171"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="226"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="258"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="275"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="321"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="369"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="117"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="162"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="186"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="218"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="311"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="350"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="412"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="465"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="526"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="608"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="714"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="766"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="857"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="947"/>
         <source>Translator</source>
         <translation>Traductor</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="93"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="98"/>
         <source>Libraries</source>
         <translation type="unfinished">Librerías</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="68"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="117"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="150"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="208"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="249"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="310"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="352"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="88"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="177"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="192"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="227"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="276"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="402"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="510"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="582"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="686"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="788"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="875"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="916"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="956"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="970"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="990"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="1010"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="73"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="122"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="155"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="213"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="254"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="315"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="357"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="93"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="182"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="197"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="232"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="281"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="407"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="515"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="587"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="691"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="793"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="880"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="921"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="961"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="975"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="995"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="1015"/>
         <source>Text to Speech</source>
         <translation>Texto a voz</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ChangelogPage.qml" line="36"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="105"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="232"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="110"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="237"/>
         <location filename="../desktop/qml/ChangelogPage.qml" line="21"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="169"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="242"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="341"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="357"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="174"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="247"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="346"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="362"/>
         <source>General</source>
         <translation>General</translation>
     </message>
     <message>
         <location filename="../desktop/qml/ChangelogPage.qml" line="37"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="310"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="413"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="455"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="613"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="739"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="315"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="418"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="460"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="618"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="744"/>
         <source>Accessibility</source>
         <translation>Accesibilidad</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ChangelogPage.qml" line="53"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="109"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="155"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="191"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="241"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="293"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="347"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="114"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="160"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="196"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="246"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="298"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="352"/>
         <location filename="../desktop/qml/ChangelogPage.qml" line="57"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="173"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="198"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="223"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="253"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="384"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="480"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="573"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="663"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="765"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="835"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="856"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="906"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="974"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="997"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="1014"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="178"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="203"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="228"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="258"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="389"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="485"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="578"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="668"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="770"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="840"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="861"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="911"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="979"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="1002"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="1019"/>
         <source>Speech to Text</source>
         <translation>Voz a texto</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="720"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="813"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="725"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="818"/>
         <source>Other</source>
         <translation>Otro</translation>
     </message>
     <message>
         <location filename="../sfos/qml/ChangelogPage.qml" line="45"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="123"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="176"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="187"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="237"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="266"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="283"/>
-        <location filename="../sfos/qml/ChangelogPage.qml" line="330"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="124"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="231"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="247"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="368"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="451"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="473"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="545"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="650"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="750"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="886"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="931"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="950"/>
-        <location filename="../desktop/qml/ChangelogPage.qml" line="985"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="128"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="181"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="192"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="242"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="271"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="288"/>
+        <location filename="../sfos/qml/ChangelogPage.qml" line="335"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="129"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="236"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="252"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="373"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="456"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="478"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="550"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="655"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="755"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="891"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="936"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="955"/>
+        <location filename="../desktop/qml/ChangelogPage.qml" line="990"/>
         <source>User Interface</source>
         <translation>Interfaz de usuario</translation>
     </message>
@@ -320,6 +320,7 @@
     <name>DialogPage</name>
     <message>
         <location filename="../desktop/qml/DialogPage.qml" line="81"/>
+        <location filename="../src/speech_service.cpp" line="5007"/>
         <source>Close</source>
         <translation>Cerrar</translation>
     </message>
@@ -1228,6 +1229,27 @@
         <source>All files</source>
         <translation>Todos los archivos</translation>
     </message>
+    <message>
+        <location filename="../src/speech_service.cpp" line="5002"/>
+        <source>Speech to Text model</source>
+        <translation type="unfinished">Modelo de voz a texto</translation>
+    </message>
+    <message>
+        <location filename="../src/speech_service.cpp" line="5005"/>
+        <source>Text to Speech model</source>
+        <translation type="unfinished">Modelo de texto a voz</translation>
+    </message>
+</context>
+<context>
+    <name>MainToolbar</name>
+    <message>
+        <source>Speech to Text model</source>
+        <translation type="obsolete">Modelo de voz a texto</translation>
+    </message>
+    <message>
+        <source>Text to Speech model</source>
+        <translation type="obsolete">Modelo de texto a voz</translation>
+    </message>
 </context>
 <context>
     <name>ModelFilteringWidget</name>
@@ -1658,22 +1680,22 @@
     <name>Notepad</name>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="78"/>
-        <location filename="../desktop/qml/Notepad.qml" line="84"/>
+        <location filename="../desktop/qml/Notepad.qml" line="91"/>
         <source>Type here or press %1 to make a note...</source>
         <translation>Escriba aquí o presione %1 para tomar una nota ...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="79"/>
         <location filename="../sfos/qml/Notepad.qml" line="154"/>
-        <location filename="../desktop/qml/Notepad.qml" line="85"/>
-        <location filename="../desktop/qml/Notepad.qml" line="161"/>
-        <location filename="../desktop/qml/Notepad.qml" line="182"/>
+        <location filename="../desktop/qml/Notepad.qml" line="92"/>
+        <location filename="../desktop/qml/Notepad.qml" line="171"/>
+        <location filename="../desktop/qml/Notepad.qml" line="192"/>
         <source>Listen</source>
         <translation>Escuchar</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="121"/>
-        <location filename="../desktop/qml/Notepad.qml" line="107"/>
+        <location filename="../desktop/qml/Notepad.qml" line="117"/>
         <source>Inline timestamps</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1697,7 +1719,7 @@
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="143"/>
-        <location filename="../desktop/qml/Notepad.qml" line="147"/>
+        <location filename="../desktop/qml/Notepad.qml" line="157"/>
         <source>No Speech to Text model</source>
         <translation>No hay modelo de voz a texto</translation>
     </message>
@@ -1708,7 +1730,7 @@
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="177"/>
-        <location filename="../desktop/qml/Notepad.qml" line="197"/>
+        <location filename="../desktop/qml/Notepad.qml" line="207"/>
         <source>No Text to Speech model</source>
         <translation>No hay modelo de texto a voz</translation>
     </message>
@@ -1719,72 +1741,80 @@
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="191"/>
-        <location filename="../desktop/qml/Notepad.qml" line="261"/>
-        <location filename="../desktop/qml/Notepad.qml" line="269"/>
+        <location filename="../desktop/qml/Notepad.qml" line="271"/>
+        <location filename="../desktop/qml/Notepad.qml" line="279"/>
         <source>Read</source>
         <translation>Leer</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="117"/>
-        <location filename="../desktop/qml/Notepad.qml" line="105"/>
+        <location filename="../desktop/qml/Notepad.qml" line="115"/>
         <source>Plain text</source>
         <translation>Texto sin formato</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Notepad.qml" line="119"/>
-        <location filename="../desktop/qml/Notepad.qml" line="106"/>
+        <location filename="../desktop/qml/Notepad.qml" line="116"/>
         <source>SRT Subtitles</source>
         <translation>Subtítulos de SRT</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="73"/>
+        <location filename="../desktop/qml/Notepad.qml" line="80"/>
         <source>Notepad</source>
         <translation>Bloc</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="146"/>
+        <location filename="../desktop/qml/Notepad.qml" line="156"/>
         <source>Speech to Text model</source>
         <translation>Modelo de voz a texto</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="148"/>
+        <location filename="../desktop/qml/Notepad.qml" line="158"/>
         <source>Translate to English</source>
         <translation>Traducir al inglés</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="193"/>
+        <location filename="../desktop/qml/Notepad.qml" line="203"/>
         <source>This model requires a voice profile.</source>
         <translation>Este modelo requiere un perfil de voz.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="194"/>
+        <location filename="../desktop/qml/Notepad.qml" line="204"/>
         <source>Voice profiles</source>
         <translation>Perfiles de voz</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="195"/>
+        <location filename="../desktop/qml/Notepad.qml" line="205"/>
         <source>Voice profile</source>
         <translation>Perfil de voz</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="198"/>
+        <location filename="../desktop/qml/Notepad.qml" line="208"/>
         <source>No voice profile</source>
         <translation>No hay perfil de voz</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="194"/>
+        <location filename="../desktop/qml/Notepad.qml" line="204"/>
         <source>Text to Speech model</source>
         <translation>Modelo de texto a voz</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="194"/>
+        <location filename="../desktop/qml/Notepad.qml" line="204"/>
         <source>Create one in %1.</source>
         <translation>Crear uno en %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Notepad.qml" line="196"/>
+        <location filename="../desktop/qml/Notepad.qml" line="206"/>
         <source>Speech speed</source>
         <translation>Velocidad del habla</translation>
+    </message>
+</context>
+<context>
+    <name>NotesPage</name>
+    <message>
+        <location filename="../src/speech_service.cpp" line="4995"/>
+        <source>No language has been set.</source>
+        <translation type="unfinished">No se ha establecido ningún idioma.</translation>
     </message>
 </context>
 <context>
@@ -2308,98 +2338,98 @@
 <context>
     <name>ScrollTextArea</name>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="148"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="145"/>
         <source>Read selection</source>
         <translation>Leer selección</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="148"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="145"/>
         <source>Read All</source>
         <translation>Leer todo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="162"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="159"/>
         <source>Read from cursor position</source>
         <translation>Leer desde la posición del cursor</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="175"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="172"/>
         <source>Read to cursor position</source>
         <translation>Leer a la posición del cursor</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="193"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="190"/>
         <source>Translate selection</source>
         <translation>Traducir selección</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="193"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="190"/>
         <source>Translate All</source>
         <translation>Traducir todo</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="209"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="206"/>
         <source>Translate from cursor position</source>
         <translation>Traducir desde la posición del cursor</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="224"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="221"/>
         <source>Translate to cursor position</source>
         <translation>Traducir a la posición del cursor</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="116"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="113"/>
         <source>Insert control tag</source>
         <translation>Insertar etiqueta de control</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="258"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="255"/>
         <source>Text format</source>
         <translation>Formato de texto</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="258"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="255"/>
         <source>The text format may be incorrect!</source>
         <translation>¡El formato de texto puede ser incorrecto!</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="272"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="269"/>
         <source>Text formats</source>
         <translation>Formatos de texto</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="284"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="291"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="281"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="288"/>
         <source>Toggle Hanzi/Pinyin</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="299"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="306"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="296"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="303"/>
         <source>Copy</source>
         <translation>Copiar</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="314"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="321"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="311"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="318"/>
         <source>Paste</source>
         <translation>Pegar</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="329"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="336"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="326"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="333"/>
         <source>Clear</source>
         <translation>Borrar</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="344"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="356"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="341"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="353"/>
         <source>Undo</source>
         <translation>Deshacer</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="364"/>
-        <location filename="../desktop/qml/ScrollTextArea.qml" line="371"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="361"/>
+        <location filename="../desktop/qml/ScrollTextArea.qml" line="368"/>
         <source>Redo</source>
         <translation>Rehacer</translation>
     </message>
@@ -2409,6 +2439,7 @@
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="30"/>
         <location filename="../desktop/qml/SettingsPage.qml" line="20"/>
+        <location filename="../src/speech_service.cpp" line="5031"/>
         <source>Settings</source>
         <translation>Ajustes</translation>
     </message>
@@ -2632,7 +2663,7 @@
         <location filename="../desktop/qml/SettingsSttPage.qml" line="49"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="51"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="53"/>
-        <location filename="../desktop/qml/Translator.qml" line="574"/>
+        <location filename="../desktop/qml/Translator.qml" line="588"/>
         <source>Listen</source>
         <translation>Escuchar</translation>
     </message>
@@ -2663,7 +2694,7 @@
         <location filename="../desktop/qml/SettingsMntPage.qml" line="40"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="103"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="104"/>
-        <location filename="../desktop/qml/Translator.qml" line="565"/>
+        <location filename="../desktop/qml/Translator.qml" line="579"/>
         <source>Echo translation</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2768,7 +2799,7 @@
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="701"/>
         <location filename="../desktop/qml/SettingsMntPage.qml" line="36"/>
-        <location filename="../desktop/qml/Translator.qml" line="573"/>
+        <location filename="../desktop/qml/Translator.qml" line="587"/>
         <source>When text is inserted using Speech to Text (%1 button), it is translated to the chosen language and immediately read aloud using the selected Text to Speech model.</source>
         <translation type="unfinished"></translation>
     </message>
@@ -4056,6 +4087,7 @@
     <message>
         <location filename="../sfos/qml/SettingsPage.qml" line="268"/>
         <location filename="../desktop/qml/SettingsSttPage.qml" line="128"/>
+        <location filename="../src/speech_service.cpp" line="5034"/>
         <source>Play tone when starting and stopping listening</source>
         <translation>Reproducir tono cuando se incia o detiene la escucha</translation>
     </message>
@@ -4434,6 +4466,14 @@
     </message>
 </context>
 <context>
+    <name>SpeechKeyboard</name>
+    <message>
+        <location filename="../src/speech_service.cpp" line="5039"/>
+        <source>Confirm before inserting text</source>
+        <translation type="unfinished"></translation>
+    </message>
+</context>
+<context>
     <name>SpeechWidget</name>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="46"/>
@@ -4460,6 +4500,7 @@
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="52"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="127"/>
+        <location filename="../src/speech_service.cpp" line="5022"/>
         <source>Getting ready, please wait...</source>
         <translation>Preparándose, por favor espere ...</translation>
     </message>
@@ -4482,6 +4523,12 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
+        <location filename="../sfos/qml/SpeechWidget.qml" line="61"/>
+        <location filename="../desktop/qml/SpeechWidget.qml" line="149"/>
+        <source>Keep talking... (processing your last sentence while you talk)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <source>Importing from a file...</source>
         <translation type="vanished">Importando desde un archivo ...</translation>
     </message>
@@ -4490,31 +4537,33 @@
         <translation type="vanished">Exportando a un archivo ...</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SpeechWidget.qml" line="60"/>
+        <location filename="../sfos/qml/SpeechWidget.qml" line="62"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="151"/>
+        <location filename="../src/speech_service.cpp" line="5019"/>
         <source>Processing, please wait...</source>
         <translation>Procesando, espere ...</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SpeechWidget.qml" line="61"/>
+        <location filename="../sfos/qml/SpeechWidget.qml" line="63"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="145"/>
         <source>Transcribing audio file...</source>
         <translation>Transcribiendo archivo de audio ...</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SpeechWidget.qml" line="64"/>
+        <location filename="../sfos/qml/SpeechWidget.qml" line="66"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="154"/>
+        <location filename="../src/speech_service.cpp" line="5011"/>
         <source>Say something...</source>
         <translation>Di algo...</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SpeechWidget.qml" line="65"/>
+        <location filename="../sfos/qml/SpeechWidget.qml" line="67"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="155"/>
         <source>Reading is paused.</source>
         <translation>La lectura está pausada.</translation>
     </message>
     <message>
-        <location filename="../sfos/qml/SpeechWidget.qml" line="66"/>
+        <location filename="../sfos/qml/SpeechWidget.qml" line="68"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="156"/>
         <source>Reading a note...</source>
         <translation>Leyendo una nota ...</translation>
@@ -4522,12 +4571,14 @@
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="59"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="141"/>
+        <location filename="../src/speech_service.cpp" line="5025"/>
         <source>Translating...</source>
         <translation>Traduciendo...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/SpeechWidget.qml" line="47"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="121"/>
+        <location filename="../src/speech_service.cpp" line="5017"/>
         <source>Busy...</source>
         <translation>Ocupado...</translation>
     </message>
@@ -4563,15 +4614,15 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/SpeechWidget.qml" line="149"/>
-        <source>Keep talking... (processing your last sentence while you talk)</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <location filename="../desktop/qml/SpeechWidget.qml" line="289"/>
         <location filename="../desktop/qml/SpeechWidget.qml" line="307"/>
         <source>Cancel</source>
         <translation>Cancelar</translation>
+    </message>
+    <message>
+        <location filename="../src/speech_service.cpp" line="5027"/>
+        <source>Keep talking...</source>
+        <translation type="unfinished"></translation>
     </message>
 </context>
 <context>
@@ -4672,21 +4723,21 @@
     </message>
     <message>
         <location filename="../sfos/qml/Translator.qml" line="117"/>
-        <location filename="../desktop/qml/Translator.qml" line="127"/>
+        <location filename="../desktop/qml/Translator.qml" line="138"/>
         <source>Type here text to translate from...</source>
         <translation>Escriba aquí el texto para traducir de ...</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Translator.qml" line="172"/>
-        <location filename="../desktop/qml/Translator.qml" line="153"/>
+        <location filename="../desktop/qml/Translator.qml" line="167"/>
         <source>Inline timestamps</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
         <location filename="../sfos/qml/Translator.qml" line="191"/>
         <location filename="../sfos/qml/Translator.qml" line="315"/>
-        <location filename="../desktop/qml/Translator.qml" line="200"/>
-        <location filename="../desktop/qml/Translator.qml" line="438"/>
+        <location filename="../desktop/qml/Translator.qml" line="214"/>
+        <location filename="../desktop/qml/Translator.qml" line="452"/>
         <source>No Translator model</source>
         <translation>Sin modelo de traductor</translation>
     </message>
@@ -4697,7 +4748,7 @@
     </message>
     <message>
         <location filename="../sfos/qml/Translator.qml" line="207"/>
-        <location filename="../desktop/qml/Translator.qml" line="224"/>
+        <location filename="../desktop/qml/Translator.qml" line="238"/>
         <source>No Speech to Text model</source>
         <translation type="unfinished">No hay modelo de voz a texto</translation>
     </message>
@@ -4709,18 +4760,18 @@
     <message>
         <location filename="../sfos/qml/Translator.qml" line="220"/>
         <location filename="../sfos/qml/Translator.qml" line="393"/>
-        <location filename="../desktop/qml/Translator.qml" line="255"/>
-        <location filename="../desktop/qml/Translator.qml" line="283"/>
-        <location filename="../desktop/qml/Translator.qml" line="291"/>
-        <location filename="../desktop/qml/Translator.qml" line="296"/>
+        <location filename="../desktop/qml/Translator.qml" line="269"/>
+        <location filename="../desktop/qml/Translator.qml" line="297"/>
+        <location filename="../desktop/qml/Translator.qml" line="305"/>
+        <location filename="../desktop/qml/Translator.qml" line="310"/>
         <source>Listen</source>
         <translation type="unfinished">Escuchar</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Translator.qml" line="244"/>
         <location filename="../sfos/qml/Translator.qml" line="331"/>
-        <location filename="../desktop/qml/Translator.qml" line="224"/>
-        <location filename="../desktop/qml/Translator.qml" line="460"/>
+        <location filename="../desktop/qml/Translator.qml" line="238"/>
+        <location filename="../desktop/qml/Translator.qml" line="474"/>
         <source>No Text to Speech model</source>
         <translation>No hay modelo de texto a voz</translation>
     </message>
@@ -4734,12 +4785,12 @@
         <location filename="../sfos/qml/Translator.qml" line="258"/>
         <location filename="../sfos/qml/Translator.qml" line="350"/>
         <location filename="../sfos/qml/Translator.qml" line="393"/>
-        <location filename="../desktop/qml/Translator.qml" line="255"/>
-        <location filename="../desktop/qml/Translator.qml" line="283"/>
-        <location filename="../desktop/qml/Translator.qml" line="291"/>
-        <location filename="../desktop/qml/Translator.qml" line="296"/>
-        <location filename="../desktop/qml/Translator.qml" line="496"/>
-        <location filename="../desktop/qml/Translator.qml" line="505"/>
+        <location filename="../desktop/qml/Translator.qml" line="269"/>
+        <location filename="../desktop/qml/Translator.qml" line="297"/>
+        <location filename="../desktop/qml/Translator.qml" line="305"/>
+        <location filename="../desktop/qml/Translator.qml" line="310"/>
+        <location filename="../desktop/qml/Translator.qml" line="510"/>
+        <location filename="../desktop/qml/Translator.qml" line="519"/>
         <source>Read</source>
         <translation>Leer</translation>
     </message>
@@ -4755,9 +4806,9 @@
     </message>
     <message>
         <location filename="../sfos/qml/Translator.qml" line="375"/>
-        <location filename="../desktop/qml/Translator.qml" line="319"/>
-        <location filename="../desktop/qml/Translator.qml" line="324"/>
-        <location filename="../desktop/qml/Translator.qml" line="329"/>
+        <location filename="../desktop/qml/Translator.qml" line="333"/>
+        <location filename="../desktop/qml/Translator.qml" line="338"/>
+        <location filename="../desktop/qml/Translator.qml" line="343"/>
         <source>Translate</source>
         <translation>Traducir</translation>
     </message>
@@ -4773,129 +4824,129 @@
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="534"/>
+        <location filename="../desktop/qml/Translator.qml" line="548"/>
         <source>Translate as you type</source>
         <translation>Traducir mientras escribe</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="199"/>
+        <location filename="../desktop/qml/Translator.qml" line="213"/>
         <source>Pick the language to translate from.</source>
         <translation>Elija el idioma para traducir.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="349"/>
+        <location filename="../desktop/qml/Translator.qml" line="363"/>
         <source>Switch languages</source>
         <translation>Cambiar de idioma</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="458"/>
+        <location filename="../desktop/qml/Translator.qml" line="472"/>
         <source>Create one in %1 menu</source>
         <translation>Crear uno en %1 menú</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="114"/>
+        <location filename="../desktop/qml/Translator.qml" line="125"/>
         <source>Text to translate from</source>
         <translation>Texto para traducir de</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="219"/>
+        <location filename="../desktop/qml/Translator.qml" line="233"/>
         <source>Speech to Text model for language to translate from.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="221"/>
-        <location filename="../desktop/qml/Translator.qml" line="457"/>
+        <location filename="../desktop/qml/Translator.qml" line="235"/>
+        <location filename="../desktop/qml/Translator.qml" line="471"/>
         <source>This model requires a voice profile.</source>
         <translation>Este modelo requiere un perfil de voz.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="222"/>
+        <location filename="../desktop/qml/Translator.qml" line="236"/>
         <source>Create one in %1.</source>
         <translation>Crear uno en %1.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="222"/>
-        <location filename="../desktop/qml/Translator.qml" line="458"/>
+        <location filename="../desktop/qml/Translator.qml" line="236"/>
+        <location filename="../desktop/qml/Translator.qml" line="472"/>
         <source>Voice profiles</source>
         <translation>Perfiles de voz</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="223"/>
+        <location filename="../desktop/qml/Translator.qml" line="237"/>
         <source>Text to Speech model for language to translate from.</source>
         <translation>Modelo de texto a voz para el idioma del que se traduce.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="225"/>
-        <location filename="../desktop/qml/Translator.qml" line="461"/>
+        <location filename="../desktop/qml/Translator.qml" line="239"/>
+        <location filename="../desktop/qml/Translator.qml" line="475"/>
         <source>No voice profile</source>
         <translation>No hay perfil de voz</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="226"/>
-        <location filename="../desktop/qml/Translator.qml" line="462"/>
+        <location filename="../desktop/qml/Translator.qml" line="240"/>
+        <location filename="../desktop/qml/Translator.qml" line="476"/>
         <source>Voice profile</source>
         <translation>Perfil de voz</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="291"/>
-        <location filename="../desktop/qml/Translator.qml" line="296"/>
+        <location filename="../desktop/qml/Translator.qml" line="305"/>
+        <location filename="../desktop/qml/Translator.qml" line="310"/>
         <source>Toggle %1/%2</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="344"/>
+        <location filename="../desktop/qml/Translator.qml" line="358"/>
         <source>Replace the note with translated text and switch languages.</source>
         <translation>Reemplazar la nota con texto traducido y cambiar de iduimas.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="356"/>
+        <location filename="../desktop/qml/Translator.qml" line="370"/>
         <source>Add</source>
         <translation>Agregar</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="363"/>
+        <location filename="../desktop/qml/Translator.qml" line="377"/>
         <source>Add the translated text to the note.</source>
         <translation>Agregar el texto traducido a la nota.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="391"/>
+        <location filename="../desktop/qml/Translator.qml" line="405"/>
         <source>Translated text</source>
         <translation>Texto traducido</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="437"/>
+        <location filename="../desktop/qml/Translator.qml" line="451"/>
         <source>Pick the language to translate into.</source>
         <translation>Elegir el idioma al que traducir.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="459"/>
+        <location filename="../desktop/qml/Translator.qml" line="473"/>
         <source>Text to Speech model for language to translate into.</source>
         <translation>Modelo de texto a voz para que el lenguaje al que se traduce.</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Translator.qml" line="164"/>
-        <location filename="../desktop/qml/Translator.qml" line="149"/>
+        <location filename="../desktop/qml/Translator.qml" line="163"/>
         <source>Plain text</source>
         <translation>Texto sin formato</translation>
     </message>
     <message>
         <location filename="../sfos/qml/Translator.qml" line="170"/>
-        <location filename="../desktop/qml/Translator.qml" line="152"/>
+        <location filename="../desktop/qml/Translator.qml" line="166"/>
         <source>SRT Subtitles</source>
         <translation>Subtítulos de SRT</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="547"/>
+        <location filename="../desktop/qml/Translator.qml" line="561"/>
         <source>Clean up the text</source>
         <translation>Limpiar el texto</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="555"/>
+        <location filename="../desktop/qml/Translator.qml" line="569"/>
         <source>Remove duplicate whitespaces and extra line breaks in the text before translation.</source>
         <translation>Retirar los espacios en blanco duplicados y los cambios de línea adicionales en el texto antes de la traducción.</translation>
     </message>
     <message>
-        <location filename="../desktop/qml/Translator.qml" line="556"/>
+        <location filename="../desktop/qml/Translator.qml" line="570"/>
         <source>If the input text is incorrectly formatted, this option may improve the translation quality.</source>
         <translation>Si el texto de entrada está formateado incorrectamente, esta opción puede mejorar la calidad de la traducción.</translation>
     </message>
@@ -6368,143 +6419,160 @@
 <context>
     <name>speech_service</name>
     <message>
-        <location filename="../src/speech_service.cpp" line="3589"/>
+        <location filename="../src/speech_service.cpp" line="3600"/>
         <source>Punctuation restoration</source>
         <translation>Restauración de puntuación</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3376"/>
-        <location filename="../src/speech_service.cpp" line="3499"/>
+        <location filename="../src/speech_service.cpp" line="3387"/>
+        <location filename="../src/speech_service.cpp" line="3510"/>
         <source>Japanese</source>
         <translation>Japonés</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3380"/>
+        <location filename="../src/speech_service.cpp" line="3391"/>
         <source>Chinese</source>
         <translation>Chino</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3395"/>
-        <location filename="../src/speech_service.cpp" line="3398"/>
-        <location filename="../src/speech_service.cpp" line="3413"/>
-        <location filename="../src/speech_service.cpp" line="3417"/>
-        <location filename="../src/speech_service.cpp" line="3432"/>
-        <location filename="../src/speech_service.cpp" line="3436"/>
-        <location filename="../src/speech_service.cpp" line="3448"/>
-        <location filename="../src/speech_service.cpp" line="3451"/>
-        <location filename="../src/speech_service.cpp" line="3465"/>
-        <location filename="../src/speech_service.cpp" line="3469"/>
-        <location filename="../src/speech_service.cpp" line="3484"/>
-        <location filename="../src/speech_service.cpp" line="3488"/>
-        <location filename="../src/speech_service.cpp" line="3550"/>
-        <location filename="../src/speech_service.cpp" line="3554"/>
-        <location filename="../src/speech_service.cpp" line="3575"/>
-        <location filename="../src/speech_service.cpp" line="3579"/>
-        <location filename="../src/speech_service.cpp" line="3643"/>
-        <location filename="../src/speech_service.cpp" line="3661"/>
-        <location filename="../src/speech_service.cpp" line="3675"/>
+        <location filename="../src/speech_service.cpp" line="3406"/>
+        <location filename="../src/speech_service.cpp" line="3409"/>
+        <location filename="../src/speech_service.cpp" line="3424"/>
+        <location filename="../src/speech_service.cpp" line="3428"/>
+        <location filename="../src/speech_service.cpp" line="3443"/>
+        <location filename="../src/speech_service.cpp" line="3447"/>
+        <location filename="../src/speech_service.cpp" line="3459"/>
+        <location filename="../src/speech_service.cpp" line="3462"/>
+        <location filename="../src/speech_service.cpp" line="3476"/>
+        <location filename="../src/speech_service.cpp" line="3480"/>
+        <location filename="../src/speech_service.cpp" line="3495"/>
+        <location filename="../src/speech_service.cpp" line="3499"/>
+        <location filename="../src/speech_service.cpp" line="3561"/>
+        <location filename="../src/speech_service.cpp" line="3565"/>
+        <location filename="../src/speech_service.cpp" line="3586"/>
+        <location filename="../src/speech_service.cpp" line="3590"/>
+        <location filename="../src/speech_service.cpp" line="3654"/>
+        <location filename="../src/speech_service.cpp" line="3672"/>
         <location filename="../src/speech_service.cpp" line="3686"/>
         <location filename="../src/speech_service.cpp" line="3697"/>
-        <location filename="../src/speech_service.cpp" line="3709"/>
-        <location filename="../src/speech_service.cpp" line="3719"/>
+        <location filename="../src/speech_service.cpp" line="3708"/>
+        <location filename="../src/speech_service.cpp" line="3720"/>
         <location filename="../src/speech_service.cpp" line="3730"/>
+        <location filename="../src/speech_service.cpp" line="3741"/>
         <source>HW acceleration</source>
         <translation>Aceleración de HW</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3503"/>
+        <location filename="../src/speech_service.cpp" line="3514"/>
         <source>Korean</source>
         <translation>Coreano</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3509"/>
+        <location filename="../src/speech_service.cpp" line="3520"/>
         <source>German</source>
         <translation>Alemán</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3513"/>
+        <location filename="../src/speech_service.cpp" line="3524"/>
         <source>Spanish</source>
         <translation>Español</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3517"/>
+        <location filename="../src/speech_service.cpp" line="3528"/>
         <source>French</source>
         <translation>Francés</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3521"/>
+        <location filename="../src/speech_service.cpp" line="3532"/>
         <source>Italian</source>
         <translation>Italiano</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3525"/>
+        <location filename="../src/speech_service.cpp" line="3536"/>
         <source>Russian</source>
         <translation>Ruso</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3529"/>
+        <location filename="../src/speech_service.cpp" line="3540"/>
         <source>Swahili</source>
         <translation>Swahili</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3533"/>
+        <location filename="../src/speech_service.cpp" line="3544"/>
         <source>Persian</source>
         <translation>Persa</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3537"/>
+        <location filename="../src/speech_service.cpp" line="3548"/>
         <source>Dutch</source>
         <translation>Holandés</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="3593"/>
+        <location filename="../src/speech_service.cpp" line="3604"/>
         <source>Diacritics restoration for Hebrew</source>
         <translation>Restauración de los diacríticos para hebreo</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4976"/>
         <source>No language has been set.</source>
-        <translation>No se ha establecido ningún idioma.</translation>
+        <translation type="vanished">No se ha establecido ningún idioma.</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4978"/>
+        <location filename="../src/speech_service.cpp" line="4997"/>
         <source>No translator model has been set.</source>
         <translation>Aún no se ha seleeccionado modelo de traductor.</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4979"/>
         <source>Say something...</source>
-        <translation>Di algo...</translation>
+        <translation type="vanished">Di algo...</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4981"/>
+        <location filename="../src/speech_service.cpp" line="5013"/>
         <source>Press and say something...</source>
         <translation>Presiona y di algo ...</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4983"/>
+        <location filename="../src/speech_service.cpp" line="5015"/>
         <source>Click and say something...</source>
         <translation>Haga clic y di algo ...</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4984"/>
         <source>Busy...</source>
-        <translation>Ocupado...</translation>
+        <translation type="vanished">Ocupado...</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4985"/>
         <source>Processing, please wait...</source>
-        <translation>Procesando, espere ...</translation>
+        <translation type="vanished">Procesando, espere ...</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4987"/>
         <source>Getting ready, please wait...</source>
-        <translation>Preparándose, por favor espera ...</translation>
+        <translation type="vanished">Preparándose, por favor espera ...</translation>
     </message>
     <message>
-        <location filename="../src/speech_service.cpp" line="4988"/>
         <source>Translating...</source>
-        <translation>Traduciendo...</translation>
+        <translation type="vanished">Traduciendo...</translation>
+    </message>
+    <message>
+        <source>Speech to Text model</source>
+        <translation type="obsolete">Modelo de voz a texto</translation>
+    </message>
+    <message>
+        <source>Text to Speech model</source>
+        <translation type="obsolete">Modelo de texto a voz</translation>
+    </message>
+    <message>
+        <source>Close</source>
+        <comment>DialogPage</comment>
+        <translation type="obsolete">Cerrar</translation>
+    </message>
+    <message>
+        <source>Settings</source>
+        <comment>SettingsPage</comment>
+        <translation type="obsolete">Ajustes</translation>
+    </message>
+    <message>
+        <source>Play tone when starting and stopping listening</source>
+        <comment>SettingsPage</comment>
+        <translation type="obsolete">Reproducir tono cuando se incia o detiene la escucha</translation>
     </message>
 </context>
 <context>

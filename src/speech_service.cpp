@@ -4990,34 +4990,54 @@ QVariantMap speech_service::translations() const {
     QVariantMap map;
 
     // general
-    map.insert(QStringLiteral("lang_not_conf"),
-               tr("No language has been set."));
+    map.insert(
+        QStringLiteral("lang_not_conf"),
+        QCoreApplication::translate("NotesPage", "No language has been set."));
     map.insert(QStringLiteral("translation_not_conf"),
                tr("No translator model has been set."));
-    map.insert(QStringLiteral("say_smth"), tr("Say something..."));
+
+    // ui
+    map.insert(
+        QStringLiteral("stt_model"),
+        QCoreApplication::translate("MainToolBar", "Speech to Text model"));
+    map.insert(
+        QStringLiteral("tts_model"),
+        QCoreApplication::translate("MainToolBar", "Text to Speech model"));
+    map.insert(QStringLiteral("close"),
+               QCoreApplication::translate("DialogPage", "Close"));
+
+    // speech widget
+    map.insert(QStringLiteral("say_smth"),
+               QCoreApplication::translate("SpeechWidget", "Say something..."));
     map.insert(QStringLiteral("press_say_smth"),
                tr("Press and say something..."));
     map.insert(QStringLiteral("click_say_smth"),
                tr("Click and say something..."));
-    map.insert(QStringLiteral("busy_stt"), tr("Busy..."));
-    map.insert(QStringLiteral("decoding"), tr("Processing, please wait..."));
+    map.insert(QStringLiteral("busy_stt"),
+               QCoreApplication::translate("SpeechWidget", "Busy..."));
+    map.insert(QStringLiteral("decoding"),
+               QCoreApplication::translate("SpeechWidget",
+                                           "Processing, please wait..."));
     map.insert(QStringLiteral("initializing"),
-               tr("Getting ready, please wait..."));
-    map.insert(QStringLiteral("translating"), tr("Translating..."));
-    map.insert(QStringLiteral("keep_talking"), tr("Keep talking..."));
-    map.insert(QStringLiteral("stt_model"), tr("Speech to Text model"));
-    map.insert(QStringLiteral("tts_model"), tr("Text to Speech model"));
-    map.insert(QStringLiteral("close"), tr("Close", "DialogPage"));
+               QCoreApplication::translate("SpeechWidget",
+                                           "Getting ready, please wait..."));
+    map.insert(QStringLiteral("translating"),
+               QCoreApplication::translate("SpeechWidget", "Translating..."));
+    map.insert(QStringLiteral("keep_talking"),
+               QCoreApplication::translate("SpeechWidget", "Keep talking..."));
 
     // settings
-    map.insert(QStringLiteral("settings"), tr("Settings", "SettingsPage"));
+    map.insert(QStringLiteral("settings"),
+               QCoreApplication::translate("SettingsPage", "Settings"));
     map.insert(
         QStringLiteral("stt_play_beep"),
-        tr("Play tone when starting and stopping listening", "SettingsPage"));
+        QCoreApplication::translate(
+            "SettingsPage", "Play tone when starting and stopping listening"));
 
     // dskeyboard
     map.insert(QStringLiteral("confirm_insert"),
-               tr("Confirm before inserting text", "SpeechKeyboard"));
+               QCoreApplication::translate("SpeechKeyboard",
+                                           "Confirm before inserting text"));
 
     return map;
 }
