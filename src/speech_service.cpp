@@ -350,7 +350,7 @@ speech_service::speech_service(QObject *parent)
     connect(this, &speech_service::stt_engine_shutdown, this,
             [this] { stop_stt_engine(); });
     connect(
-        this, &speech_service::requet_update_task_state, this,
+        this, &speech_service::request_update_task_state, this,
         [this] { update_task_state(); }, Qt::QueuedConnection);
 
 #ifdef USE_SFOS
@@ -1602,6 +1602,7 @@ stt_engine::speech_mode_t speech_service::to_stt_engine_speech_mode(
 QString speech_service::restart_stt_engine(speech_mode_t speech_mode,
                                            const QString &model_id,
                                            const QString &out_lang_id,
+                                           bool transcribe_file,
                                            const QVariantMap &options) {
     auto model_config = choose_model_config(engine_t::stt, model_id);
     if (model_config && model_config->stt) {
@@ -1633,7 +1634,16 @@ QString speech_service::restart_stt_engine(speech_mode_t speech_mode,
         config.cache_dir = settings::instance()->cache_dir().toStdString();
         config.insert_stats =
             get_value_from_options("insert_stats", false, options);
-
+#ifdef ARCH_ARM_32
+        /* rnnoise on arm32 does not use any simd and therefore is extreamly
+         * slow */
+        config.use_denoiser = false;
+#else
+        config.use_denoiser =
+            transcribe_file
+                ? settings::instance()->stt_use_denoiser_transcribe_file()
+                : settings::instance()->stt_use_denoiser();
+#endif
         // for chinese, check pinyin input
         if (config.lang == "zh" &&
             get_value_from_options("pinyin_output", false, options)) {
@@ -2534,7 +2544,7 @@ void speech_service::handle_tts_engine_state_changed(tts_engine::state_t state,
         stop_tts_engine();
     }
 
-    emit requet_update_task_state();
+    emit request_update_task_state();
 }
 
 void speech_service::handle_text_repair_engine_state_changed(
@@ -2550,7 +2560,7 @@ void speech_service::handle_text_repair_engine_state_changed(
         stop_text_repair_engine();
     }
 
-    emit requet_update_task_state();
+    emit request_update_task_state();
 }
 
 void speech_service::handle_mnt_engine_state_changed(mnt_engine::state_t state,
@@ -2563,7 +2573,7 @@ void speech_service::handle_mnt_engine_state_changed(mnt_engine::state_t state,
         stop_mnt_engine();
     }
 
-    emit requet_update_task_state();
+    emit request_update_task_state();
 }
 
 void speech_service::handle_mnt_translate_finished(
@@ -2771,7 +2781,8 @@ void speech_service::handle_tts_speech_encoded(tts_partial_result_t result) {
 }
 
 void speech_service::play_stt_beep_if_needed(beep_role_t beep_role) {
-    if ((m_current_task->flags & task_flags_t::task_flags_stt_play_beep) == 0) {
+    if (!m_current_task ||
+        (m_current_task->flags & task_flags_t::task_flags_stt_play_beep) == 0) {
         // ignore beep request
         return;
     }
@@ -3844,7 +3855,7 @@ int speech_service::stt_transcribe_file(const QString &file, QString lang,
         .id = next_task_id(),
         .engine = engine_t::stt,
         .model_id = restart_stt_engine(speech_mode_t::automatic, lang, out_lang,
-                                       options),
+                                       /*transcribe_file=*/true, options),
         .speech_mode = speech_mode_t::automatic,
         .out_lang = out_lang,
         .options = options,
@@ -4057,7 +4068,8 @@ int speech_service::stt_start_listen(speech_mode_t mode, QString lang,
     m_current_task = {
         .id = next_task_id(),
         .engine = engine_t::stt,
-        .model_id = restart_stt_engine(mode, lang, out_lang, options),
+        .model_id = restart_stt_engine(mode, lang, out_lang,
+                                       /*transcribe_file=*/false, options),
         .speech_mode = mode,
         .out_lang = out_lang,
         .options = options,
@@ -4606,7 +4618,7 @@ void speech_service::set_listening_state(bool listening) {
                                          << listening);
         m_listening_state = listening;
         emit listening_state_changed();
-        emit requet_update_task_state();  // avoid recursion
+        emit request_update_task_state();  // avoid recursion
     }
 }
 

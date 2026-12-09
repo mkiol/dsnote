@@ -142,6 +142,7 @@ class stt_engine {
         bool speech_started = false;
         bool insert_stats = false;
         bool use_gpu = false;
+        bool use_denoiser = false;
         text_format_t text_format = text_format_t::raw;
         std::string inline_timestamp_template;
         int inline_timestamp_min_interval = 30;

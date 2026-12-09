@@ -248,7 +248,7 @@ class speech_service : public QObject, public singleton<speech_service> {
     void mnt_translate_finished(const QString &in_text, const QString &in_lang,
                                 const QString &out_text,
                                 const QString &out_lang, int task);
-    void requet_update_task_state();
+    void request_update_task_state();
     void mnt_engine_state_changed(mnt_engine::state_t state, int task_id);
     void tts_engine_state_changed(tts_engine::state_t state, int task_id);
     void text_repair_engine_state_changed(text_repair_engine::state_t state,
@@ -538,7 +538,7 @@ class speech_service : public QObject, public singleton<speech_service> {
     void handle_audio_ended();
     QString restart_stt_engine(speech_mode_t speech_mode,
                                const QString &model_id,
-                               const QString &out_lang_id,
+                               const QString &out_lang_id, bool transcribe_file,
                                const QVariantMap &options);
     QString restart_tts_engine(const QString &model_id,
                                const QVariantMap &options);

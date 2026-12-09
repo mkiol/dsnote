@@ -246,6 +246,7 @@ std::ostream& operator<<(std::ostream& os, const stt_engine::config_t& config) {
        << ", text-format=" << config.text_format
        << ", options=" << config.options
        << ", insert-stats=" << config.insert_stats
+       << ", use-denoiser=" << config.use_denoiser
        << ", use-gpu=" << config.use_gpu << ", gpu-device=["
        << config.gpu_device << ']' << ", sub-config=[" << config.sub_config
        << ']';
@@ -487,17 +488,16 @@ stt_engine::samples_process_result_t stt_engine::process_audio() {
         m_in_buf.size * sizeof(decltype(m_in_buf.buf)::value_type));
 #endif
 
-#ifndef ARCH_ARM_32
-    /* rnnoise on arm32 does not use any simd and therefore is extreamly slow */
-    auto start = std::chrono::steady_clock::now();
-    m_denoiser.process(m_in_buf.buf.data(), m_in_buf.size);
-    LOGD("denoiser processing time: "
-         << static_cast<long int>(
-                std::chrono::duration_cast<std::chrono::milliseconds>(
-                    std::chrono::steady_clock::now() - start)
-                    .count())
-         << "ms");
-#endif
+    if (m_config.use_denoiser) {
+        auto start = std::chrono::steady_clock::now();
+        m_denoiser.process(m_in_buf.buf.data(), m_in_buf.size);
+        LOGD("denoiser processing time: "
+             << static_cast<long int>(
+                    std::chrono::duration_cast<std::chrono::milliseconds>(
+                        std::chrono::steady_clock::now() - start)
+                        .count())
+             << "ms");
+    }
 
 #ifdef DUMP_AUDIO_TO_FILE
     if (!m_file_audio_after_denoise)

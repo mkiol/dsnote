@@ -104,7 +104,10 @@
     X(mnt_echo, bool, false, false, false, true, 0, false, 0)                  \
     X(logger_log_to_file, bool, false, true, false, true, 0, true, 0)          \
     X(logger_file, QString, settings::default_app_logger_file(), true, 0, 0,   \
-      0, false, 0)
+      0, false, 0)                                                             \
+    X(stt_use_denoiser, bool, true, true, false, true, 0, false, 0)            \
+    X(stt_use_denoiser_transcribe_file, bool, false, true, false, true, 0,     \
+      false, 0)
 
 // name, default-value
 #define GPU_SCAN_TABLE                                          \
