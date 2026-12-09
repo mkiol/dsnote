@@ -237,10 +237,11 @@ endif()
 
 project(${id} VERSION 4.9.1)
 
+set(info_app_version "${PROJECT_VERSION}")
 if(info_version_type STREQUAL "")
-    set(info_app_version_full "${PROJECT_VERSION}")
+    set(info_app_version_full "${info_app_version}")
 else()
-    set(info_app_version_full "${PROJECT_VERSION}-${info_version_type}")
+    set(info_app_version_full "${info_app_version}-${info_version_type}")
 endif()
 
 set(arch_arm32 0)

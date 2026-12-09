@@ -66,6 +66,7 @@ class speech_service : public QObject, public singleton<speech_service> {
     Q_OBJECT
 
     // Speech DBus API
+    Q_PROPERTY(QString Version READ version CONSTANT)
     Q_PROPERTY(int State READ dbus_state CONSTANT)
     Q_PROPERTY(int TaskState READ task_state CONSTANT)
     Q_PROPERTY(int ListeningState READ listening_state CONSTANT)
@@ -484,6 +485,7 @@ class speech_service : public QObject, public singleton<speech_service> {
     QString m_stt_pending_lang;
     bool m_has_pending_remove_chached_files = false;
 
+    static QString version() { return APP_VERSION; };
     bool feature_discovery_done() const {
         return !m_features_availability.isEmpty();
     }

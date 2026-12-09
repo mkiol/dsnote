@@ -3,6 +3,14 @@
 <node>
     <interface name="org.mkiol.Speech">
         <!--
+            Version:
+
+            Service version.
+            Format: MAJOR.MINOR.PATCH
+        -->
+        <property name="Version" type="s" access="read" />
+
+        <!--
             State:
 
             State of the service.
@@ -51,7 +59,7 @@
         <!--
             ListeningState:
 
-            An indicator of listening state. 
+            An indicator of listening state (microphone is in use). 
             Valid states: 0 = No listening, 1 = Listening
         -->
         <property name="ListeningState" type="i" access="read" />

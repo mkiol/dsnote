@@ -135,6 +135,10 @@ public:
     inline QVariantMap tttModels() const
     { return qvariant_cast< QVariantMap >(property("TttModels")); }
 
+    Q_PROPERTY(QString Version READ version)
+    inline QString version() const
+    { return qvariant_cast< QString >(property("Version")); }
+
 public Q_SLOTS: // METHODS
     inline QDBusPendingReply<int> Cancel(int task)
     {

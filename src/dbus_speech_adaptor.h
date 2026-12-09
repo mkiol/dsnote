@@ -32,6 +32,7 @@ class SpeechAdaptor: public QDBusAbstractAdaptor
     Q_CLASSINFO("D-Bus Interface", "org.mkiol.Speech")
     Q_CLASSINFO("D-Bus Introspection", ""
 "  <interface name=\"org.mkiol.Speech\">\n"
+"    <property access=\"read\" type=\"s\" name=\"Version\"/>\n"
 "    <property access=\"read\" type=\"i\" name=\"State\"/>\n"
 "    <signal name=\"StatePropertyChanged\">\n"
 "      <arg direction=\"out\" type=\"i\" name=\"state\"/>\n"
@@ -422,6 +423,9 @@ public: // PROPERTIES
 
     Q_PROPERTY(QVariantMap TttModels READ tttModels)
     QVariantMap tttModels() const;
+
+    Q_PROPERTY(QString Version READ version)
+    QString version() const;
 
 public Q_SLOTS: // METHODS
     int Cancel(int task);

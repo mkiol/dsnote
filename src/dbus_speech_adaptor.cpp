@@ -201,6 +201,12 @@ QVariantMap SpeechAdaptor::tttModels() const
     return qvariant_cast< QVariantMap >(parent()->property("TttModels"));
 }
 
+QString SpeechAdaptor::version() const
+{
+    // get the value of property Version
+    return qvariant_cast< QString >(parent()->property("Version"));
+}
+
 int SpeechAdaptor::Cancel(int task)
 {
     // handle method call org.mkiol.Speech.Cancel
