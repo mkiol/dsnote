@@ -4645,8 +4645,14 @@ void speech_service::update_task_state() {
                  << ", listening_state=" << m_listening_state);
 
             switch (m_stt_engine->speech_detection_status()) {
-                case stt_engine::speech_detection_status_t::speech_detected:
-                    return 1;
+                case stt_engine::speech_detection_status_t::speech_detected: {
+                    bool buffered_audio_processing =
+                        m_current_task && !m_listening_state &&
+                        (m_current_task->speech_mode ==
+                             speech_mode_t::single_sentence ||
+                         m_current_task->speech_mode == speech_mode_t::manual);
+                    return buffered_audio_processing ? 2 : 1;
+                }
                 case stt_engine::speech_detection_status_t::decoding: {
                     bool final_decoding =
                         m_current_task && m_current_task->speech_mode ==
