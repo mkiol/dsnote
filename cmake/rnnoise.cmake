@@ -1,5 +1,5 @@
-set(rnnoise_source_url "https://github.com/xiph/rnnoise/archive/70f1d256acd4b34a572f999a05c87bf00b67730d.zip")
-set(rnnoise_checksum "a8aeeb024e08d5884b9b0b2cddb9b0c357c872a3c7149ca7a23375ccdd7e1190")
+set(rnnoise_source_url "https://github.com/freedv/rnnoise/archive/fc853c0d8520e7d27d3c4347cd599eb4cc0f4387.zip")
+set(rnnoise_checksum "7a7ff55f11f4384c78e816f253571e0e663a36790b7d08e8aac7b138f18ffa34")
 
 if(${autoconf_bin} MATCHES "-NOTFOUND$")
    message(FATAL_ERROR "autoconf not found but it is required to build rnnoise")
@@ -23,10 +23,7 @@ set(rnnoise_cflags
     -Dcompute_dense=rnnoise_compute_dense \
     -fpie")
 
-if(arch_x8664)
-    # enable avx/avx2
-    set(rnnoise_opts --enable-x86-rtcd)
-endif()
+set(rnnoise_opts --enable-rtcd)
 
 ExternalProject_Add(rnnoise
     SOURCE_DIR ${external_dir}/rnnoise

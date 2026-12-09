@@ -11,6 +11,7 @@
 #include <sys/stat.h>
 
 #include <algorithm>
+#include <chrono>
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
@@ -486,7 +487,17 @@ stt_engine::samples_process_result_t stt_engine::process_audio() {
         m_in_buf.size * sizeof(decltype(m_in_buf.buf)::value_type));
 #endif
 
+#ifndef ARCH_ARM_32
+    /* rnnoise on arm32 does not use any simd and therefore is extreamly slow */
+    auto start = std::chrono::steady_clock::now();
     m_denoiser.process(m_in_buf.buf.data(), m_in_buf.size);
+    LOGD("denoiser processing time: "
+         << static_cast<long int>(
+                std::chrono::duration_cast<std::chrono::milliseconds>(
+                    std::chrono::steady_clock::now() - start)
+                    .count())
+         << "ms");
+#endif
 
 #ifdef DUMP_AUDIO_TO_FILE
     if (!m_file_audio_after_denoise)
