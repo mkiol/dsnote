@@ -1419,9 +1419,9 @@ void dsnote_app::handle_stt_text_decoded(QString text, const QString &lang,
                                          int task) {
     if (settings::launch_mode == settings::launch_mode_t::app_standalone) {
 #ifdef DEBUG
-        qDebug() << "stt text decoded:" << text << lang << task;
+        qDebug() << "app stt text decoded:" << text << lang << task;
 #else
-        qDebug() << "stt text decoded: ***" << lang << task;
+        qDebug() << "app stt text decoded: ***" << lang << task;
 #endif
     } else {
 #ifdef DEBUG
@@ -3509,6 +3509,7 @@ void dsnote_app::listen_internal(const QString &model_id,
     add_if_new(options, "inline_timestamp_min_interval",
                s->inline_timestamp_min_interval());
     add_if_new(options, "stt_no_partial_decoding", true);
+    add_if_new(options, "stt_echo", s->stt_echo());
 
     auto out_lang = [&]() {
         auto lang = lang_from_model_id(model_id);
