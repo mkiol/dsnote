@@ -94,14 +94,14 @@ Item {
 
                     var rect = root.textArea.positionToRectangle(position)
 
-                    width = rect.width
+                    width = rect.width <= 1 ? 2 : rect.width
                     height = rect.height
                     x = rect.x
                     y = rect.y
                 }
 
                 visible: root.showInsertIndicator && !parent.activeFocus
-                color: appWin.appTextColor
+                color: appWin.appHighlightColor
             }
 
             TextContextMenu {
