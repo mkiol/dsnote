@@ -1144,7 +1144,10 @@ QJsonObject dsnote_app::trans_rule_to_jrule(const QVariantList &vrule) {
     jrule["pattern"] = vrule.at(3).toString();
     jrule["replace"] = vrule.at(4).toString();
     jrule["langs"] = vrule.at(5).toString();
-    jrule["test-text"] = vrule.at(6).toString();
+    jrule["test_text"] = vrule.at(6).toString();
+
+    // set json obj type
+    jrule[JSON_OBJECT_TYPE_KEY] = JSON_OBJECT_TYPE_TRANS_RULE;
 
     return jrule;
 }
@@ -1167,6 +1170,13 @@ QVariantList dsnote_app::trans_rule_to_vrule(
 
 QVariantList dsnote_app::trans_rule_to_vrule(const QJsonObject &jrule) {
     QVariantList vrule;
+
+    // check if json obj is a trans-rule type, for now it is just a warning
+    // as we don't have any other object types
+    if (jrule[JSON_OBJECT_TYPE_KEY].toString() != JSON_OBJECT_TYPE_TRANS_RULE) {
+        qWarning() << "json obj is not trans-rule type: obj-type="
+                   << jrule[JSON_OBJECT_TYPE_KEY].toString();
+    }
 
     auto flags = [&] {
         unsigned int flags = 0;
@@ -1199,7 +1209,7 @@ QVariantList dsnote_app::trans_rule_to_vrule(const QJsonObject &jrule) {
     auto pattern = jrule["pattern"].toString();
     auto replace = jrule["replace"].toString();
     auto langs = jrule["langs"].toString();
-    auto test_text = jrule["test-text"].toString();
+    auto test_text = jrule["test_text"].toString();
 
     // rule verification
     if (pattern.isEmpty()) {

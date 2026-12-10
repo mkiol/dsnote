@@ -750,6 +750,9 @@ class dsnote_app : public QObject {
     friend QDebug operator<<(QDebug d,
                              dsnote_app::action_when_busy_policy_t policy);
 
+    static constexpr auto *JSON_OBJECT_TYPE_KEY = "obj_type";
+    static constexpr auto *JSON_OBJECT_TYPE_TRANS_RULE = "trans_rule";
+
     QString m_active_stt_model;
     QVariantMap m_available_stt_models_map;
     QString m_active_tts_model;
