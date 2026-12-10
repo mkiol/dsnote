@@ -29,6 +29,12 @@ ColumnLayout {
     readonly property alias verticalMode: grid.verticalMode
     readonly property bool showStt: _settings.ui_translator_layout === Settings.UiTranslatorLayoutInStt
     onShowSttChanged: update()
+    onShowingChanged: {
+        // reset selection
+        noteTextArea.textArea.select(0, 0)
+        
+        update()
+    }
 
     Connections {
         target: app
@@ -44,17 +50,12 @@ ColumnLayout {
         function onActive_tts_model_for_out_mnt_changed() { update() }
         function onNote_changed() { update() }
         function onTranslated_text_changed() { update() }
-        function onLast_cursor_position_changed() {
-            if (showing) {
-                noteTextArea.updateCursorIndicator(app.last_cursor_position)
-                if (root.noteTextArea.textArea.cursorVisible) {
-                    root.noteTextArea.textArea.cursorPosition = app.last_cursor_position
-                }
-            }
-        }
+        function onLast_cursor_position_changed() { root.updateCursor() }
     }
 
     function update() {
+        if (!showing) return
+
         if (noteTextArea.textArea.text !== app.note) {
             noteTextArea.textArea.text = app.note
             noteTextArea.scrollToBottom()
@@ -65,34 +66,64 @@ ColumnLayout {
             translatedNoteTextArea.scrollToBottom()
         }
 
-        if (!root.showing || app.busy || service.busy) return;
+        noteTextArea.updateCursorIndicator(app.last_cursor_position)
 
-        if (app.mnt_configured) {
-            mntInCombo.first.combo.currentIndex = app.active_mnt_lang_idx
-            mntOutCombo.first.combo.currentIndex = app.active_mnt_out_lang_idx
+        if (!app.busy && !service.busy) {
+            if (app.mnt_configured) {
+                mntInCombo.first.combo.currentIndex = app.active_mnt_lang_idx
+                mntOutCombo.first.combo.currentIndex = app.active_mnt_out_lang_idx
 
-            if (showStt) {
-                if (app.stt_configured) {
-                    mntInCombo.second.combo.currentIndex = app.active_stt_model_for_in_mnt_idx
-                }
-                if (app.tts_configured) {
-                    mntOutCombo.second.combo.currentIndex = app.active_tts_model_for_out_mnt_idx
-                }
-            } else {
-                if (app.tts_configured) {
-                    mntInCombo.second.combo.currentIndex = app.active_tts_model_for_in_mnt_idx
-                    mntOutCombo.second.combo.currentIndex = app.active_tts_model_for_out_mnt_idx
+                if (showStt) {
+                    if (app.stt_configured) {
+                        mntInCombo.second.combo.currentIndex = app.active_stt_model_for_in_mnt_idx
+                    }
+                    if (app.tts_configured) {
+                        mntOutCombo.second.combo.currentIndex = app.active_tts_model_for_out_mnt_idx
+                    }
+                } else {
+                    if (app.tts_configured) {
+                        mntInCombo.second.combo.currentIndex = app.active_tts_model_for_in_mnt_idx
+                        mntOutCombo.second.combo.currentIndex = app.active_tts_model_for_out_mnt_idx
+                    }
                 }
             }
         }
+    }
 
-        noteTextArea.updateCursorIndicator(app.last_cursor_position)
-        noteTextArea.textArea.cursorPosition = (noteTextArea.textArea.text.length >= app.last_cursor_position ? app.last_cursor_position : 0)
+    function updateLastCursorPosition() {
+        if (!showing || !noteTextArea.textArea.cursorVisible) return
+        if (noteTextArea.textArea.cursorVisible === 0) {
+            cursorTimer.start()
+        } else {
+            app.last_cursor_position = noteTextArea.textArea.cursorPosition
+        }
+    }
+
+    function updateCursor() {
+        if (!showing) return
+        var position = app.last_cursor_position
+        noteTextArea.updateCursorIndicator(position)
+
+        if (!noteTextArea.textArea.cursorVisible || noteTextArea.textArea.cursorPosition === position) return
+
+        noteTextArea.textArea.cursorPosition = position
     }
 
     visible: opacity > 0.0
     opacity: showing ? 1.0 : 0.0
     Behavior on opacity { OpacityAnimator { duration: 100 } }
+
+    Timer {
+        id: cursorTimer
+
+        interval: 100
+        onTriggered: {
+            // update only if position is still 0
+            if (!root.showing || !root.noteTextArea.textArea.cursorVisible || 
+                root.noteTextArea.textArea.cursorPosition !== 0) return
+            app.last_cursor_position = 0
+        }
+    }
 
     GridLayout {
         id: grid
@@ -138,10 +169,8 @@ ColumnLayout {
                         placeholderText: app.mnt_configured ? qsTr("Type here text to translate from...") : ""
                         text: app.note
                         onTextChanged: app.note = root.noteTextArea.textArea.text
-                        onCursorPositionChanged: {
-                            if (!root.showing) return
-                            app.last_cursor_position = root.noteTextArea.textArea.cursorPosition
-                        }
+                        onCursorPositionChanged: root.updateLastCursorPosition()
+                        onCursorVisibleChanged: root.updateLastCursorPosition()
                     }
                     textFormatInvalid: {
                         if (root.noteTextArea.textArea.text.length == 0) return false

@@ -21,6 +21,12 @@ ColumnLayout {
     readonly property string placeholderText: qsTr("Neither Speech to Text nor Text to Speech model has been set up yet.") + " " +
                                               qsTr("Go to the %1 to download models for the languages you intend to use.")
                                                 .arg("<i>" + qsTr("Languages and Models") + "</i>")
+    onShowingChanged: {
+        // reset selection
+        noteTextArea.textArea.select(0, 0)
+        
+        update()
+    }
 
     Connections {
         target: app
@@ -33,41 +39,65 @@ ColumnLayout {
         function onActive_stt_model_changed() { root.update() }
         function onActive_tts_model_changed() { root.update() }
         function onNote_changed() { update() }
-        function onLast_cursor_position_changed() {
-            if (showing) {
-                noteTextArea.updateCursorIndicator(app.last_cursor_position)
-                if (root.noteTextArea.textArea.cursorVisible) {
-                    root.noteTextArea.textArea.cursorPosition = app.last_cursor_position
-                }
-            }
-        }
+        function onLast_cursor_position_changed() { root.updateCursor() }
     }
 
     function update() {
+        if (!showing) return
+
         if (noteTextArea.textArea.text !== app.note) {
             noteTextArea.textArea.text = app.note
             noteTextArea.textArea.cursorPosition = noteTextArea.textArea.text.length
             noteTextArea.scrollToBottom()
         }
 
-        if (!root.showing || app.busy || service.busy) return;
-
-        if (app.stt_configured) {
-            listenReadCombos.first.combo.currentIndex = app.active_stt_model_idx
-            listenReadCombos.first.check.checked = _settings.whisper_translate
-        }
-
-        if (app.tts_configured) {
-            listenReadCombos.second.combo.currentIndex = app.active_tts_model_idx
-        }
-
         noteTextArea.updateCursorIndicator(app.last_cursor_position)
-        noteTextArea.textArea.cursorPosition = (noteTextArea.textArea.text.length >= app.last_cursor_position ? app.last_cursor_position : 0)
+
+        if (!app.busy && !service.busy) {
+            if (app.stt_configured) {
+                listenReadCombos.first.combo.currentIndex = app.active_stt_model_idx
+                listenReadCombos.first.check.checked = _settings.whisper_translate
+            }
+            if (app.tts_configured) {
+                listenReadCombos.second.combo.currentIndex = app.active_tts_model_idx
+            }
+        }
+    }
+
+    function updateLastCursorPosition() {
+        if (!showing || !noteTextArea.textArea.cursorVisible) return
+        if (noteTextArea.textArea.cursorVisible === 0) {
+            cursorTimer.start()
+        } else {
+            app.last_cursor_position = noteTextArea.textArea.cursorPosition
+        }
+    }
+
+    function updateCursor() {
+        if (!showing) return
+        var position = app.last_cursor_position
+        noteTextArea.updateCursorIndicator(position)
+
+        if (!noteTextArea.textArea.cursorVisible || noteTextArea.textArea.cursorPosition === position) return
+
+        noteTextArea.textArea.cursorPosition = position
     }
 
     visible: opacity > 0.0
     opacity: showing ? 1.0 : 0.0
     Behavior on opacity { OpacityAnimator { duration: 100 } }
+
+    Timer {
+        id: cursorTimer
+
+        interval: 100
+        onTriggered: {
+            // update only if position is still 0
+            if (!root.showing || !root.noteTextArea.textArea.cursorVisible || 
+                root.noteTextArea.textArea.cursorPosition !== 0) return
+            app.last_cursor_position = 0
+        }
+    }
 
     ScrollTextArea {
         id: _noteTextArea
@@ -92,10 +122,8 @@ ColumnLayout {
                                     .arg("<i>" + qsTr("Listen") + "</i>") : ""
             readOnly: root.readOnly
             onTextChanged: app.note = root.noteTextArea.textArea.text
-            onCursorPositionChanged: {
-                if (!root.showing) return
-                app.last_cursor_position = root.noteTextArea.textArea.cursorPosition
-            }
+            onCursorPositionChanged: root.updateLastCursorPosition()
+            onCursorVisibleChanged: root.updateLastCursorPosition()
         }
         textFormatInvalid: {
             if (root.noteTextArea.textArea.text.length == 0) return false
