@@ -7,13 +7,14 @@ Linux desktop and Sailfish OS app for note taking, reading and translating with 
 ## Contents of this README
 
 - [Description](#description)
-- [Languages and Models](#languages-and-models)
+- [Languages and Models](LANGUAGES.md)
 - [How to install](#how-to-install)
 - [Flatpak packages](#flatpak-packages)
 - [Beta version](#beta-version)
 - [Extra features](#extra-features)
 - [Building from sources](#building-from-sources)
 - [How to enable a custom model](#how-to-enable-a-custom-model)
+- [3-rd party integration via D-Bus (Sailfish OS)](#3-rd-party-integration-via-d-bus-sailfish-os)
 - [Contributing to Speech Note](#contributing-to-speech-note)
 - [How to support](#how-to-support)
 - [Reviews and demos](#reviews-and-demos)
@@ -46,106 +47,13 @@ Currently these are used:
   - [Mimic 3](https://mycroft.ai/mimic-3)
   - [WhisperSpeech](https://collabora.github.io/WhisperSpeech/)
   - [Kokoro](https://github.com/hexgrad/kokoro)
-  - [Parler-TTS](https://github.com/huggingface/parler-tts)
+  - [Parler-TTS](https://github.com/huggingface/parler-tts) (not included in Flatpak package)
   - [F5-TTS](https://github.com/SWivid/F5-TTS)
   - [Qwen3-TTS](https://github.com/QwenLM/Qwen3-TTS)
   - [S.A.M.](https://discordier.github.io/sam)
 - Machine Translation (MT)
   - [Bergamot Translator](https://github.com/browsermt/bergamot-translator)
 
-## Languages and Models
-
-Speech Note installation package does not include checkpoint files for supported models, but instead they can be easily downloaded using the graphical model browser built into the application.
-
-Following languages and models are supported and enable for download:
-
-| **Lang ID** | **Name**      | **DeepSpeech (STT)** | **Whisper (STT)** | **Vosk (STT)** | **April-ASR (STT)** | **Piper (TTS)** | **RHVoice (TTS)** | **espeak (TTS)** | **MBROLA (TTS)** | **Coqui (TTS)** | **Mimic3 (TTS)** | **WhisperSpeech (TTS)** | **Kokoro (TTS)** | **F5-TTS** | **Parler-TTS** | **S.A.M. (TTS)** | **Bergamot (MT)** |
-| ----------- | ------------- | -------------------- | ----------------- | -------------- | ------------------- | --------------- | ----------------- | ---------------- | ---------------- | --------------- | ---------------- | ----------------------- | ---------------- | ---------- | -------------- | ---------------- | ----------------- |
-| af          | Afrikaans     |                      | ●                 |                |                     |                 |                   | ●                |                  |                 | ●                |                         |                  |            |                |                  |                   |
-| am          | Amharic       | ● (e)                | ●                 |                |                     |                 |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| ar          | Arabic        |                      | ●                 | ●              |                     | ●               |                   | ●                | ●                | ●               |                  |                         |                  |            |                |                  | ●                 |
-| az          | Azerbaijani   |                      | ●                 |                |                     |                 |                   |                  |                  |                 |                  |                         |                  |            |                |                  | ●                 |
-| be          | Belarusian    |                      | ●                 |                |                     |                 |                   |                  |                  |                 |                  |                         |                  |            |                |                  | ●                 |
-| bg          | Bulgarian     |                      | ●                 |                |                     |                 |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| bn          | Bengali       |                      | ●                 |                |                     |                 |                   | ●                |                  | ●               | ●                |                         |                  |            |                |                  |                   |
-| bs          | Bosnian       |                      | ●                 |                |                     |                 |                   | ●                |                  |                 |                  |                         |                  |            |                |                  | ●                 |
-| ca          | Catalan       | ●                    | ●                 | ●              |                     | ●               |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  | ●                 |
-| cs          | Czech         | ●                    | ●                 | ●              |                     | ●               | ●                 | ●                | ●                | ●               |                  |                         |                  |            |                |                  | ●                 |
-| cy          | Welsh         |                      |                   |                |                     | ●               |                   |                  |                  |                 |                  |                         |                  |            |                |                  |                   |
-| da          | Danish        |                      | ●                 |                |                     | ●               |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  | ●                 |
-| de          | German        | ●                    | ●                 | ●              |                     | ●               |                   | ●                |                  | ●               | ●                | ●                       |                  |            | ●(e)           |                  | ●                 |
-| el          | Greek         | ● (e)                | ●                 |                |                     | ●               |                   | ●                |                  | ●               | ●                |                         |                  |            |                |                  | ●                 |
-| en          | English       | ●                    | ●                 | ●              | ●                   | ●               | ●                 | ●                |                  | ●               | ●                | ●                       | ●                | ●          | ●              | ●                | ●                 |
-| eo          | Esperanto     |                      |                   | ●              |                     |                 | ●                 | ●                |                  |                 |                  |                         |                  |            |                |                  |                   |
-| es          | Spanish       | ●                    | ●                 | ●              |                     | ●               | ●                 | ●                |                  | ●               | ●                | ●                       | ●                |            | ●(e)           |                  | ●                 |
-| et          | Estonian      | ● (e)                | ●                 |                |                     |                 |                   | ●                | ●                | ●               |                  |                         |                  |            |                |                  | ●                 |
-| eu          | Basque        | ● (e)                | ●                 |                |                     |                 |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| fa          | Persian       | ●                    | ●                 | ●              |                     | ●               |                   | ●                | ●                | ●               | ●                |                         |                  |            |                |                  | ●                 |
-| fi          | Finnish       | ●                    | ●                 |                |                     | ●               |                   | ●                |                  | ●               | ●                |                         |                  |            |                |                  | ●                 |
-| fr          | French        | ●                    | ●                 | ●              | ●                   | ●               |                   | ●                |                  | ●               | ●                | ●                       | ●                |            | ●(e)           |                  | ●                 |
-| ga          | Irish         |                      |                   |                |                     |                 |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| gu          | Gujarati      |                      | ●                 |                |                     |                 |                   | ●                |                  |                 | ●                |                         |                  |            |                |                  |                   |
-| ha          | Hausa         |                      | ●                 |                |                     |                 |                   |                  |                  |                 | ●                |                         |                  |            |                |                  |                   |
-| he          | Hebrew        |                      | ●                 |                |                     |                 |                   |                  |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| hi          | Hindi         |                      | ●                 | ●              |                     | ●               |                   | ●                |                  |                 |                  |                         | ●                |            |                |                  |                   |
-| hr          | Croatian      |                      | ●                 |                |                     |                 | ●                 | ●                | ●                | ●               |                  |                         |                  |            |                |                  |                   |
-| hu          | Hungarian     | ● (e)                | ●                 |                |                     | ●               |                   | ●                | ●                | ●               | ●                |                         |                  |            |                |                  | ●                 |
-| id          | Indonesian    | ● (e)                | ●                 |                |                     |                 |                   | ●                | ●                | ●               |                  |                         |                  |            |                |                  | ●                 |
-| is          | Icelandic     |                      | ●                 |                |                     | ●               |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  | ●                 |
-| it          | Italian       | ●                    | ●                 | ●              |                     | ●               |                   | ●                |                  | ●               | ●                | ●                       | ●                |            | ●(e)           |                  | ●                 |
-| ja          | Japanese      |                      | ●                 | ●              |                     |                 |                   | ●                |                  | ●               |                  |                         | ●                |            |                |                  | ●                 |
-| jv          | Javanese      |                      | ●                 |                |                     |                 |                   |                  |                  |                 | ●                |                         |                  |            |                |                  |                   |
-| ka          | Georgian      |                      | ●                 |                |                     | ●               | ●                 | ●                |                  |                 |                  |                         |                  |            |                |                  |                   |
-| kk          | Kazakh        |                      | ●                 | ●              |                     | ●               |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| kn          | Kannada       |                      | ●                 |                |                     |                 |                   |                  |                  | ●               |                  |                         |                  |            |                |                  | ●                 |
-| ko          | Korean        |                      | ●                 | ●              |                     |                 |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  | ●                 |
-| ky          | Kyrgyz        |                      |                   |                |                     |                 | ●                 | ●                |                  |                 |                  |                         |                  |            |                |                  |                   |
-| la          | Latin         |                      |                   |                |                     |                 |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| lb          | Luxembourgish |                      |                   |                |                     | ●               |                   |                  |                  |                 |                  |                         |                  |            |                |                  |                   |
-| lt          | Lithuanian    |                      | ●                 |                |                     |                 |                   | ●                | ●                | ●               |                  |                         |                  |            |                |                  | ●                 |
-| lv          | Latvian       | ●                    | ●                 |                |                     | ●               |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  | ●                 |
-| mk          | Macedonian    |                      | ●                 |                |                     |                 | ●                 | ●                |                  |                 |                  |                         |                  |            |                |                  |                   |
-| ml          | Malayalam     |                      | ● (e)             |                |                     | ●               |                   |                  |                  | ●               |                  |                         |                  |            |                |                  | ●                 |
-| mn          | Mongolian     | ● (e)                | ●                 |                |                     |                 |                   |                  |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| mr          | Marathi       |                      | ●                 |                |                     |                 |                   |                  |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| ms          | Malay         |                      | ●                 |                |                     |                 |                   | ●                | ●                | ●               |                  |                         |                  |            |                |                  |                   |
-| mt          | Maltese       |                      | ●                 |                |                     |                 |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| ne          | Nepali        |                      | ●                 |                |                     | ●               |                   | ●                |                  |                 | ●                |                         |                  |            |                |                  |                   |
-| nl          | Dutch         | ● (e)                | ●                 | ●              |                     | ●               |                   | ●                |                  | ●               | ●                | ●                       |                  |            | ●(e)           |                  | ●                 |
-| no          | Norwegian     |                      | ●                 |                |                     | ●               |                   | ●                |                  |                 |                  |                         |                  |            |                |                  | ●                 |
-| pl          | Polish        | ●                    | ●                 | ●              | ●                   | ●               | ●                 | ●                | ●                | ●               | ●                | ●                       |                  |            | ●(e)           |                  | ●                 |
-| pt          | Portuguese    | ● (e)                | ●                 | ●              |                     | ●               |                   | ●                | ●                | ●               |                  |                         | ●                |            | ●(e)           |                  | ●                 |
-| ro          | Romanian      | ● (e)                | ●                 |                |                     | ●               |                   | ●                | ●                | ●               |                  |                         |                  |            |                |                  | ●                 |
-| ru          | Russian       | ●                    | ●                 | ●              |                     | ●               | ●                 | ●                |                  |                 | ●                |                         |                  |            |                |                  | ●                 |
-| sk          | Slovak        |                      | ●                 |                |                     | ●               | ●                 | ●                |                  | ●               |                  |                         |                  |            |                |                  | ●                 |
-| sl          | Slovenian     | ● (e)                | ●                 |                |                     | ●               |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  | ●                 |
-| sq          | Albanian      |                      | ●                 |                |                     |                 | ●                 | ●                |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| sr          | Serbian       |                      | ●                 |                |                     | ●               | ●                 | ●                |                  |                 |                  |                         |                  |            |                |                  | ●                 |
-| sv          | Swedish       |                      | ●                 | ●              |                     | ●               |                   | ●                | ●                | ●               | ●                |                         |                  |            |                |                  | ●                 |
-| sw          | Swahili       | ●                    | ●                 |                |                     | ●               |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| ta          | Tamil         |                      | ●                 |                |                     |                 |                   |                  |                  | ●               |                  |                         |                  |            |                |                  | ●                 |
-| te          | Telugu        |                      | ●                 |                |                     |                 |                   | ●                |                  |                 | ●                |                         |                  |            |                |                  |                   |
-| th          | Thai          | ● (e)                | ●                 |                |                     |                 |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| tl          | Tagalog       |                      | ●                 | ●              |                     |                 |                   |                  |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| tn          | Tswana        |                      | ●                 |                |                     |                 |                   | ●                |                  |                 | ●                |                         |                  |            |                |                  |                   |
-| tr          | Turkish       | ● (e)                | ●                 | ●              |                     | ●               |                   | ●                | ●                | ●               |                  |                         |                  |            |                |                  | ●                 |
-| tt          | Tatar         |                      | ●                 |                |                     |                 | ●                 | ●                |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| uk          | Ukrainian     | ●                    | ●                 | ●              |                     | ●               | ●                 | ●                |                  | ●               | ●                |                         |                  |            |                |                  | ●                 |
-| uz          | Uzbek         |                      | ●                 | ●              |                     |                 |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  |                   |
-| vi          | Vietnamese    |                      | ●                 | ●              |                     | ●               |                   | ●                |                  | ●               |                  |                         |                  |            |                |                  | ●                 |
-| yo          | Yoruba        | ● (e)                | ●                 |                |                     |                 |                   |                  |                  | ●               | ●                |                         |                  |            |                |                  |                   |
-| zh          | Chinese       | ●                    | ●                 | ●              |                     | ●               |                   | ●                |                  | ●               |                  |                         | ●                | ●          |                |                  | ●                 |
-
-<sup>(e) experimental, most likely doesn't work well</sup>
-<br/>
-
-Faster Whisper, Qwen3-ASR, Coqui TTS, Mimic3 and Qwen3-TTS models are only available on x86-64.
-
-Language models can be downloaded directly from the app.
-
-Details of models which are currently configured for download are described in
-[models.json (GitHub)](https://github.com/mkiol/dsnote/blob/main/config/models.json) or
-[models.json (GitLab)](https://gitlab.com/mkiol/dsnote/-/blob/main/config/models.json).
 
 ## How to install
 
@@ -218,14 +126,17 @@ Features comparison between Base, Tiny and Add-ons Flatpak packages:
 | --------------------------------------- | ---------| ---------| -------------- | ----------------- |
 | Coqui/DeepSpeech STT                    | +        | +        |                |                   |
 | Vosk STT                                | +        | +        |                |                   |
-| Whisper (whisper.cpp) STT               | +        | +        |                |                   |
-| Whisper (whisper.cpp) STT OpenCL ROCm   | -        | -        | +              |                   |
-| Whisper (whisper.cpp) STT OpenCL NVIDIA | +        | +        |                |                   |
-| Whisper (whisper.cpp) STT ROCm          | -        | -        | +              |                   |
-| Whisper (whisper.cpp) STT CUDA          | -        | -        |                | +                 |
-| Whisper (whisper.cpp) STT Vulkan        | +        | +        |                |                   |
+| WhisperCpp STT                          | +        | +        |                |                   |
+| WhisperCpp STT ROCm                     | -        | -        | +              |                   |
+| WhisperCpp STT CUDA                     | -        | -        |                | +                 |
+| WhisperCpp STT Vulkan                   | +        | +        |                |                   |
 | FasterWhisper STT                       | +        | -        |                |                   |
 | FasterWhisper STT CUDA                  | -        | -        |                | +                 |
+| FasterWhisper STT ROCm                  | -        | -        | +              |                   |
+| Parakeet STT                            | +        | +        |                |                   |
+| Parakeet STT ROCm                       | -        | -        | +              |                   |
+| Parakeet STT CUDA                       | -        | -        |                | +                 |
+| Parakeet STT Vulkan                     | +        | +        |                |                   |
 | Qwen3-ASR STT                           | +        | -        |                |                   |
 | Qwen3-ASR STT ROCm                      | -        | -        | +              |                   |
 | Qwen3-ASR STT CUDA                      | -        | -        |                | +                 |
@@ -244,9 +155,6 @@ Features comparison between Base, Tiny and Add-ons Flatpak packages:
 | Kokoro TTS                              | +        | -        |                |                   |
 | Kokoro TTS ROCm                         | -        | -        | +              |                   |
 | Kokoro TTS CUDA                         | -        | -        |                | +                 |
-| Parler-TTS                              | +        | -        |                |                   |
-| Parler-TTS ROCm                         | -        | -        | +              |                   |
-| Parler-TTS CUDA                         | -        | -        |                | +                 |
 | F5-TTS                                  | +        | -        |                |                   |
 | F5-TTS ROCm                             | -        | -        | +              |                   |
 | F5-TTS CUDA                             | -        | -        |                | +                 |
@@ -259,11 +167,21 @@ Features comparison between Base, Tiny and Add-ons Flatpak packages:
 
 ### Beta version
 
-In addition to the stable version in the Flathub repository, you can try to test the "Beta" version of the upcoming release. This version is usable, but may contain more bugs.
+In addition to the stable version on Flathub, you can test the beta version of upcoming releases. It is generally stable but may contain more bugs than the stable version.
 
-Beta version is available in "flathub-beta" repository. Follow [these instructions](https://discourse.flathub.org/t/how-to-use-flathub-beta/2111) to enable flathub-beta on your computer.
+The beta version is available in the flathub-beta repository. Follow [these instructions](https://docs.flathub.org/docs/for-users/installation#flathub-beta-repository) to enable it on your system.
 
-## Extra features
+## Selected extra features
+
+### Listening modes
+
+Speech to Text recognision (_Listening_) can work in 3 modes:
+
+- **One sentence**: Click _Listening_ to start. Recognition stops automatically after the first sentence is captured, or when you press _Stop_ or _Cancel_. Best for quick, single-sentence notes.
+- **Press and hold**: Pressing and holding the _Listening_ button enables listening. When you stop holding, listening will turn off.
+- **Always on**: Click _Listening_ to record continuously. Audio is processed in real time and recognized sentences are added to your note until you press _Stop_ or _Cancel_. Best for long-form transcription.
+
+To change enabled mode, go to `Settings`->`Speech to Text`->`Listening mode`.
 
 ### Command-line options
 
@@ -329,19 +247,23 @@ In order for shortcuts to work under Wayland, your desktop environment must supp
 
 When `XDG Desktop Portal` is used to manage global shortcuts, use the desktop environment tool to customize key bindings.
 
+To use keyboard shortcuts as a push-to-talk or push-to-read button (hold to start, release to stop), enable `Settings`->`Accessibility`->`Hold behavior for Listen shortcut` or `Hold behavior for Read shortcut`.
+
 ### Insert into active window
 
 Using global keyboard shortcuts or command-line actions, you can directly start listening and insert the decoded text into any window that is currently in focus. This allows you to use _Speech Note_ as a voice typing tool on the desktop.
 
 Under X11, this feature should work right out of the box.
 
-Under Wayland, the external `ydotool` daemon must be installed and running for it to work. If you are using Flatpak, also make sure that the application has permission to access the `ydotool` daemon's socket file and the socket file.
+Under Wayland, the external `ydotool` daemon must be installed and running for it to work. If you are using Flatpak, also make sure that the application has permission to access the `ydotool` daemon's socket file and the socket file. To change a configfuration or troubleshoot `ydotool` integration issues, go to `Settings`->`Advanced`->`Insert into active window`.
 
-### Subtitles
+### Subtitles and Inline timestamps
 
 When transcribing (STT), you can also convert audio to subtitles instead of text. The supported format is SRT.
 
 Subtitles are also supported in TTS. The reading aloud of subtitles is synchronized with the timestamps of the subtitles. If configured, the speed of the voice can be automatically adjusted to the duration of the subtitle segment. This allows you to create a voice-over from the subtitle file.
+
+If you just want to know when each segment of text was recognized in the audio, you can insert timestamps into the text. To enable this, set `Text format` to `Inline timestamps`. To customize how timestamps are displayed, go to `Settings`->`Speech to Text`->`Inline timestamp settings`.
 
 ## Building from sources
 
@@ -490,7 +412,7 @@ Model definition looks like this:
 }
 ```
 
-Allowed engine types: `stt_ds`, `stt_vosk`, `stt_april`, `stt_whisper`, `stt_fasterwhisper`, `stt_qwen3asr`, `tts_piper`, `tts_rhvoice`, `tts_espeak`, `tts_coqui`, `tts_mimic3`, `tts_whisperspeech`, `tts_sam`, `tts_parler`, `tts_f5`, `tts_kokoro`, `tts_qwen3tts`, `mnt_bergamot`
+Allowed engine types: `stt_ds`, `stt_vosk`, `stt_april`, `stt_whisper`, `stt_fasterwhisper`, `stt_parakeet`, `stt_qwen3asr`, `tts_piper`, `tts_rhvoice`, `tts_espeak`, `tts_coqui`, `tts_mimic3`, `tts_whisperspeech`, `tts_sam`, `tts_parler`, `tts_f5`, `tts_kokoro`, `tts_qwen3tts`, `mnt_bergamot`
 
 Allowed compression types: `none`, `gz`, `xz`, `tarxz`, `targz`, `zip`, `zipall`, `dir`, `dirgz`
 
@@ -520,6 +442,24 @@ For example:
 ```sh
 flatpak run net.mkiol.SpeechNote --verbose --gen-checksums
 ```
+
+## 3-rd party integration via D-Bus (Sailfish OS)
+
+On Sailfish OS, Speech Note provides a user-level systemd service (`harbour-dsnote`) that allows third-party applications to integrate its STT, TTS, and translation capabilities without launching the Speech Note UI.
+
+The service exposes the following D-Bus API (defined in [org.mkiol.Speech.xml](dbus/org.mkiol.Speech.xml)):
+
+- Service name: `org.mkiol.Speech`
+- Object path:  `/`
+- Interface:    `org.mkiol.Speech`
+
+[D-Bus Activation](https://specifications.freedesktop.org/desktop-entry/latest/dbus.html) is enabled, meaning the service starts automatically when its D-Bus API is called. Once all client applications disconnect, the service automatically shuts down after a period of inactivity.
+
+Examples of applications using the Speech Note D-Bus API:
+
+- [Speech Keyboard](https://github.com/mkiol/dskeyboard)
+- [Papago](https://github.com/mkiol/papago)
+- [Whisperfish](https://gitlab.com/whisperfish/whisperfish)
 
 ## Contributing to Speech Note
 
