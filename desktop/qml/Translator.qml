@@ -53,6 +53,12 @@ ColumnLayout {
         function onLast_cursor_position_changed() { root.updateCursor() }
     }
 
+    Connections {
+        target: _settings
+        
+        function onUi_translator_layout_changed() { root.update() }
+    }
+
     function update() {
         if (!showing) return
 

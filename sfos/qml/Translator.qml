@@ -43,8 +43,15 @@ Item {
         onActive_mnt_out_lang_changed: root.update()
         onActive_tts_model_for_in_mnt_changed: root.update()
         onActive_tts_model_for_out_mnt_changed: root.update()
+        onActive_stt_model_for_in_mnt_changed: root.update()
         onNote_changed: root.update()
         onTranslated_text_changed: root.update()
+    }
+
+    Connections {
+        target: _settings
+        
+        onUi_translator_layout_changed: root.update()
     }
 
     onEnabledChanged: root.update()
