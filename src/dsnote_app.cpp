@@ -4353,7 +4353,7 @@ dsnote_app::service_task_state_t dsnote_app::make_new_task_state(
 
 void dsnote_app::update_task_state() {
     if (m_primary_task != m_current_task) {
-        qWarning() << "invalid task, reseting task state";
+        qDebug() << "invalid task, reseting task state";
         set_task_state_pending(service_task_state_t::TaskStateIdle);
         return;
     }

@@ -245,6 +245,10 @@ class speech_service : public QObject, public singleton<speech_service> {
     void ttt_repair_text_finished(const QString &text, int task);
     void mnt_translate_progress_changed(double progress, int task);
     void mnt_engine_translate_progress_changed(int task);
+    void mnt_engine_translate_finished(const QString &in_text,
+                                       const QString &in_lang,
+                                       const QString &out_text,
+                                       const QString &out_lang, int task);
     void mnt_translate_finished(const QString &in_text, const QString &in_lang,
                                 const QString &out_text,
                                 const QString &out_lang, int task);
@@ -507,10 +511,11 @@ class speech_service : public QObject, public singleton<speech_service> {
     void handle_mnt_engine_state_changed(mnt_engine::state_t state,
                                          int task_id);
     void handle_mnt_progress_changed(int task_id);
-    void handle_mnt_translate_finished(const std::string &in_text,
-                                       const std::string &in_lang,
-                                       std::string &&out_text,
-                                       const std::string &out_lang);
+    void handle_mnt_engine_translate_finished(const QString &in_text,
+                                              const QString &in_lang,
+                                              const QString &out_text,
+                                              const QString &out_lang,
+                                              int task_id);
     void handle_ttt_text_repaired(const QString &text, int task_id);
     void handle_stt_text_decoded_from_engine(const std::string &text,
                                              const std::string &lang);
@@ -638,6 +643,7 @@ class speech_service : public QObject, public singleton<speech_service> {
         speech_mode_t speech_mode);
     static void remove_cached_files();
     void handle_state_change_to_idle();
+    void log_task(const char *msg, int task_id) const;
 
     // DBus
     Q_INVOKABLE int Cancel(int task);

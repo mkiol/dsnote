@@ -335,6 +335,9 @@ speech_service::speech_service(QObject *parent)
     connect(this, &speech_service::mnt_engine_state_changed, this,
             &speech_service::handle_mnt_engine_state_changed,
             Qt::QueuedConnection);
+    connect(this, &speech_service::mnt_engine_translate_finished, this,
+            &speech_service::handle_mnt_engine_translate_finished,
+            Qt::QueuedConnection);
     connect(this, &speech_service::tts_engine_state_changed, this,
             &speech_service::handle_tts_engine_state_changed,
             Qt::QueuedConnection);
@@ -2247,8 +2250,14 @@ QString speech_service::restart_mnt_engine(const QString &model_or_lang_id,
                     [this](const std::string &in_text,
                            const std::string &in_lang, std::string &&out_text,
                            const std::string &out_lang) {
-                        handle_mnt_translate_finished(
-                            in_text, in_lang, std::move(out_text), out_lang);
+                        if (m_current_task) {
+                            emit mnt_engine_translate_finished(
+                                QString::fromStdString(in_text),
+                                QString::fromStdString(in_lang),
+                                QString::fromStdString(out_text),
+                                QString::fromStdString(out_lang),
+                                m_current_task->id);
+                        }
                     },
                 .state_changed =
                     [this](mnt_engine::state_t state) {
@@ -2471,11 +2480,12 @@ void speech_service::handle_stt_text_decoded_partial(const QString &text,
 }
 
 void speech_service::handle_stt_sentence_timeout(int task_id) {
+    log_task("stt sentence timeout", task_id);
     stt_stop_listen(task_id);
 }
 
 void speech_service::handle_stt_engine_eof(int task_id) {
-    qDebug() << "stt engine eof:" << task_id;
+    log_task("stt engine eof", task_id);
 
     if (!m_current_task || m_current_task->id != task_id ||
         m_current_task->engine != engine_t::stt) {
@@ -2492,7 +2502,7 @@ void speech_service::handle_stt_engine_eof(int task_id) {
 }
 
 void speech_service::handle_stt_engine_error(int task_id) {
-    qDebug() << "stt engine error:" << task_id;
+    log_task("stt engine error", task_id);
 
     emit error(error_t::stt_engine);
 
@@ -2506,19 +2516,19 @@ void speech_service::handle_stt_engine_error(int task_id) {
 }
 
 void speech_service::handle_stt_engine_stopped(int task_id) {
-    qDebug() << "stt engine stopped:" << task_id;
+    log_task("stt engine stopped", task_id);
 
     if (current_task_id() == task_id) stop_stt_engine();
 }
 
 void speech_service::handle_stt_engine_stopping(int task_id) {
-    qDebug() << "stt engine stopping";
+    log_task("stt engine stopping", task_id);
 
     if (current_task_id() == task_id) update_task_state();
 }
 
 void speech_service::handle_tts_engine_error(int task_id) {
-    qDebug() << "tts engine error";
+    log_task("stt engine error", task_id);
 
     emit error(error_t::tts_engine);
 
@@ -2533,7 +2543,7 @@ void speech_service::handle_tts_engine_error(int task_id) {
 
 void speech_service::handle_tts_engine_state_changed(tts_engine::state_t state,
                                                      int task_id) {
-    qDebug() << "tts engine state changed:" << task_id;
+    log_task("tts engine state changed", task_id);
 
     if ((state == tts_engine::state_t::stopped ||
          state == tts_engine::state_t::error) &&
@@ -2549,7 +2559,7 @@ void speech_service::handle_tts_engine_state_changed(tts_engine::state_t state,
 
 void speech_service::handle_text_repair_engine_state_changed(
     text_repair_engine::state_t state, int task_id) {
-    qDebug() << "text-repair engine state changed:" << task_id;
+    log_task("text-repair engine state changed", task_id);
 
     if ((state == text_repair_engine::state_t::stopped ||
          state == text_repair_engine::state_t::error) &&
@@ -2565,7 +2575,7 @@ void speech_service::handle_text_repair_engine_state_changed(
 
 void speech_service::handle_mnt_engine_state_changed(mnt_engine::state_t state,
                                                      int task_id) {
-    qDebug() << "mnt engine state changed:" << task_id;
+    log_task("mnt engine state changed", task_id);
 
     if ((state == mnt_engine::state_t::stopped ||
          state == mnt_engine::state_t::error) &&
@@ -2576,14 +2586,15 @@ void speech_service::handle_mnt_engine_state_changed(mnt_engine::state_t state,
     emit request_update_task_state();
 }
 
-void speech_service::handle_mnt_translate_finished(
-    const std::string &in_text, const std::string &in_lang,
-    std::string &&out_text, const std::string &out_lang) {
-    if (m_current_task) {
-        emit mnt_translate_finished(
-            QString::fromStdString(in_text), QString::fromStdString(in_lang),
-            QString::fromStdString(out_text), QString::fromStdString(out_lang),
-            m_current_task->id);
+void speech_service::handle_mnt_engine_translate_finished(
+    const QString &in_text, const QString &in_lang, const QString &out_text,
+    const QString &out_lang, int task_id) {
+    log_task("mnt engine translate finished", task_id);
+
+    if (m_current_task && m_current_task->id == task_id) {
+        emit mnt_translate_finished(in_text, in_lang, out_text, out_lang,
+                                    m_current_task->id);
+        stop_mnt_engine();
     }
 }
 
@@ -2908,7 +2919,7 @@ void speech_service::handle_mnt_engine_error(mnt_engine::error_t error_type) {
 
 void speech_service::handle_mnt_engine_error(mnt_engine::error_t error_type,
                                              int task_id) {
-    qDebug() << "mnt engine error";
+    log_task("mnt engine error", task_id);
 
     emit error([error_type]() {
         switch (error_type) {
@@ -2930,7 +2941,7 @@ void speech_service::handle_mnt_engine_error(mnt_engine::error_t error_type,
 }
 
 void speech_service::handle_text_repair_engine_error(int task_id) {
-    qDebug() << "text-repair engine error";
+    log_task("text-repair engine error", task_id);
 
     if (current_task_id() == task_id) {
         cancel(task_id);
@@ -5401,6 +5412,12 @@ void speech_service::handle_state_change_to_idle() {
     if (m_has_pending_remove_chached_files) {
         remove_cached_files_in_idle_state();
     }
+}
+
+void speech_service::log_task(const char *msg, int task_id) const {
+    qDebug().nospace() << "[task:" << task_id << "|"
+                       << (m_current_task ? m_current_task->id : -1) << "] "
+                       << msg;
 }
 
 // DBus
