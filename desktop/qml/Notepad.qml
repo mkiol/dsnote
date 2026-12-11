@@ -115,6 +115,7 @@ ColumnLayout {
         showControlTags: canReadSelected
         showInsertIndicator: _settings.insert_mode === Settings.InsertAtCursor
         canPinyin: app.active_stt_model.lastIndexOf("zh") === 0 || app.active_tts_model.lastIndexOf("zh") === 0
+        canCancel: appWin.canCancel
         textArea {
             text: app.note
             placeholderText: app.stt_configured || app.tts_configured ?
@@ -160,12 +161,9 @@ ColumnLayout {
             root.noteTextArea.textArea.text = ""
         }
         onUndoFallbackClicked: app.undo_or_redu_note()
-        onReadSelectedClicked: {
-            app.play_speech_selected(start, end)
-        }
-        onPinyinClicked: {
-            app.pinyin_hanzi_toggle()
-        }
+        onReadSelectedClicked: app.play_speech_selected(start, end)
+        onPinyinClicked: app.pinyin_hanzi_toggle()
+        onCancelClicked: app.cancel()
     }
 
     DuoComboButton {

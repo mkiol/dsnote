@@ -31,6 +31,7 @@ Item {
     property bool canTranslateSelected: false
     property bool canTranslateAll: false
     property bool canPinyin: false
+    property bool canCancel: false
     readonly property bool _fitContent: true
     readonly property bool _contextActive: true
     signal clearClicked()
@@ -39,6 +40,7 @@ Item {
     signal readSelectedClicked(int start, int end);
     signal translateSelectedClicked(int start, int end);
     signal pinyinClicked()
+    signal cancelClicked()
 
     function scrollToBottom() {
         var position = (scrollView.contentHeight - scrollView.availableHeight) / scrollView.contentHeight
@@ -224,6 +226,20 @@ Item {
                     onTriggered: {
                         root.translateSelectedClicked(0, root.textArea.cursorPosition)
                     }
+                }
+
+                MenuSeparator {
+                    visible: root.canCancel
+                }
+
+                MenuItem {
+                    action: Action {
+                        icon.name: "action-unavailable-symbolic"
+                        text: qsTranslate("SpeechWidget", "Cancel")
+                    }
+                    visible: root.canCancel
+                    enabled: root.canCancel
+                    onTriggered: root.cancelClicked()
                 }
             }
         }

@@ -171,6 +171,7 @@ ColumnLayout {
                     showControlTags: canReadSelected
                     showInsertIndicator: _settings.insert_mode === Settings.InsertAtCursor
                     canPinyin: app.feature_pinyin && app.active_mnt_lang === "zh"
+                    canCancel: appWin.canCancel
                     textArea {
                         placeholderText: app.mnt_configured ? qsTr("Type here text to translate from...") : ""
                         text: app.note
@@ -223,15 +224,10 @@ ColumnLayout {
                         }
                     }
                     onUndoFallbackClicked: app.undo_or_redu_note()
-                    onReadSelectedClicked: {
-                        app.play_speech_translator_selected(start, end, false)
-                    }
-                    onTranslateSelectedClicked: {
-                        app.translate_selected(start, end)
-                    }
-                    onPinyinClicked: {
-                        app.pinyin_hanzi_toggle()
-                    }
+                    onReadSelectedClicked: app.play_speech_translator_selected(start, end, false)
+                    onTranslateSelectedClicked: app.translate_selected(start, end)
+                    onPinyinClicked: app.pinyin_hanzi_toggle()
+                    onCancelClicked: app.cancel()
                 }
             }
 
@@ -451,6 +447,7 @@ ColumnLayout {
                     canReadSelected: mntOutCombo.second.button.enabled
                     canReadAll: canReadSelected
                     canPinyin: app.feature_pinyin && app.active_mnt_out_lang === "zh"
+                    canCancel: appWin.canCancel
                     textArea {
                         text: app.translated_text
                         onTextChanged: {
@@ -458,12 +455,9 @@ ColumnLayout {
                         }
                     }
                     onCopyClicked: app.copy_translation_to_clipboard()
-                    onReadSelectedClicked: {
-                        app.play_speech_translator_selected(start, end, true)
-                    }
-                    onPinyinClicked: {
-                        app.pinyin_hanzi_toggle_translate()
-                    }
+                    onReadSelectedClicked: app.play_speech_translator_selected(start, end, true)
+                    onPinyinClicked: app.pinyin_hanzi_toggle_translate()
+                    onCancelClicked: app.cancel()
                 }
 
                 PlaceholderLabel {

@@ -291,19 +291,7 @@ RowLayout {
 
                     action: Action {
                         icon.name: "action-unavailable-symbolic"
-                        enabled: app.task_state !== DsnoteApp.TaskStateCancelling &&
-                                 (app.task_state === DsnoteApp.TaskStateProcessing ||
-                                 app.task_state === DsnoteApp.TaskStateInitializing ||
-                                 app.state === DsnoteApp.StateTranscribingFile ||
-                                 app.state === DsnoteApp.StateListeningSingleSentence ||
-                                 app.state === DsnoteApp.StateListeningManual ||
-                                 app.state === DsnoteApp.StateListeningAuto ||
-                                 app.state === DsnoteApp.StatePlayingSpeech ||
-                                 app.state === DsnoteApp.StateWritingSpeechToFile ||
-                                 app.state === DsnoteApp.StateTranslating ||
-                                 app.state === DsnoteApp.StateExporting ||
-                                 app.state === DsnoteApp.StateImporting ||
-                                 app.state === DsnoteApp.StateDownloading)
+                        enabled: appWin.canCancel
                         text: qsTr("Cancel")
                         shortcut: "Ctrl+Alt+Shift+C"
                         onTriggered: app.cancel()
