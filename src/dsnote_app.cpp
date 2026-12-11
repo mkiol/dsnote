@@ -3451,6 +3451,12 @@ void dsnote_app::listen() {
 }
 
 void dsnote_app::listen_mnt() {
+    listen_mnt_internal(stt_translate_req_t::off,
+                        settings::instance()->speech_mode());
+}
+
+void dsnote_app::listen_mnt_internal(stt_translate_req_t translate_req,
+                                     settings::speech_mode_t speech_mode) {
     // TODO: move mnt and tts for echo tasks to service
     QVariantMap options;
     if (settings::instance()->speech_mode() ==
@@ -3465,8 +3471,7 @@ void dsnote_app::listen_mnt() {
     options.insert("mnt_echo", settings::instance()->mnt_echo());
     options.insert("stt_echo", settings::instance()->stt_echo());
 
-    listen_internal(active_stt_model_for_in_mnt(), stt_translate_req_t::off,
-                    settings::instance()->speech_mode(),
+    listen_internal(active_stt_model_for_in_mnt(), translate_req, speech_mode,
                     stt_destination_t::note_add, stt_request_type_t::listen,
                     std::move(options));
 }
@@ -6293,14 +6298,22 @@ void dsnote_app::execute_action(action_t action, const QVariantMap &arguments) {
 
     switch (caction) {
         case dsnote_app::action_t::start_listening:
-            listen_internal(active_stt_model(), stt_translate_req_t::conf,
-                            speech_mode, stt_destination_t::note_add,
-                            stt_request_type_t::listen, {});
+            if (settings::instance()->translator_mode()) {
+                listen_mnt_internal(stt_translate_req_t::conf, speech_mode);
+            } else {
+                listen_internal(active_stt_model(), stt_translate_req_t::conf,
+                                speech_mode, stt_destination_t::note_add,
+                                stt_request_type_t::listen, {});
+            }
             break;
         case dsnote_app::action_t::start_listening_translate:
-            listen_internal(active_stt_model(), stt_translate_req_t::on,
-                            speech_mode, stt_destination_t::note_add,
-                            stt_request_type_t::listen_translate, {});
+            if (settings::instance()->translator_mode()) {
+                listen_mnt_internal(stt_translate_req_t::conf, speech_mode);
+            } else {
+                listen_internal(active_stt_model(), stt_translate_req_t::on,
+                                speech_mode, stt_destination_t::note_add,
+                                stt_request_type_t::listen_translate, {});
+            }
             break;
         case dsnote_app::action_t::start_listening_active_window:
             listen_internal(active_stt_model(), stt_translate_req_t::conf,
@@ -6350,7 +6363,11 @@ void dsnote_app::execute_action(action_t action, const QVariantMap &arguments) {
             stop_listen();
             break;
         case dsnote_app::action_t::start_reading:
-            play_speech();
+            if (settings::instance()->translator_mode()) {
+                play_speech_translator(false);
+            } else {
+                play_speech();
+            }
             break;
         case dsnote_app::action_t::start_reading_active_window:
             play_speech_selected_in_active_window(

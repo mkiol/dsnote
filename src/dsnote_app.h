@@ -1013,6 +1013,8 @@ class dsnote_app : public QObject {
     bool can_undo_or_redu_note() const;
     QString translated_text() const;
     void set_translated_text(const QString text);
+    void listen_mnt_internal(stt_translate_req_t translate_req,
+                             settings::speech_mode_t speech_mode);
     void listen_internal(const QString &model_id,
                          stt_translate_req_t translate_req,
                          settings::speech_mode_t speech_mode,

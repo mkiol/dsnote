@@ -324,7 +324,7 @@ ColumnLayout {
 
                         action: Action {
                             text: root.showStt ? qsTr("Listen") : qsTr("Read")
-                            shortcut: root.showStt ? "Ctrl+Alt+Shift+L" : ""
+                            shortcut: root.showStt ? "Ctrl+Alt+Shift+L" : "Ctrl+Alt+Shift+R"
                             onTriggered: {
                                 if (root.showStt) return
                                 app.play_speech_translator(false)
@@ -546,7 +546,6 @@ ColumnLayout {
                                  (!app.tts_for_out_mnt_ref_prompt_needed || _settings.tts_voice_prompts.length !== 0)
                         action: Action {
                             text: qsTr("Read")
-                            shortcut: "Ctrl+Alt+Shift+R"
                             onTriggered: app.play_speech_translator(true)
                         }
                     }
