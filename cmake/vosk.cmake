@@ -45,7 +45,7 @@ if(BUILD_VOSK)
         INSTALL_DIR ${PROJECT_BINARY_DIR}/external
         URL "${kaldi_source_url}"
         URL_MD5 "${kaldi_checksum}"
-        DOWNLOAD_EXTRACT_TIMESTAMP TRUE
+        DOWNLOAD_EXTRACT_TIMESTAMP FALSE # disable due to https://github.com/mkiol/dsnote/issues/437
         PATCH_COMMAND patch --batch --forward --unified <SOURCE_DIR>/CMakeLists.txt
             -i ${patches_dir}/kaldi.patch ||
                 echo "patch cmd failed, likely already patched"
