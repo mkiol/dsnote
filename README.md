@@ -312,6 +312,8 @@ flatpak-builder --force-clean --user --install-deps-from=flathub --repo="<name o
 
 ### Sailfish OS
 
+The lowest supported SDK version is `SailfishOS-4.6.0.13` both `aarch64` and `armv7hl`. Building for `i486` is not supported.
+
 ```sh
 git clone <git repository url>
 
@@ -320,8 +322,9 @@ mkdir build
 cd build
 
 sfdk config --session specfile=../sfos/harbour-dsnote.spec
-sfdk config --session target=SailfishOS-4.4.0.58-aarch64
-sfdk cmake ../ -DCMAKE_BUILD_TYPE=Release -DWITH_SFOS=ON -DWITH_PY=OFF
+sfdk config --session target=SailfishOS-4.6.0.13-aarch64
+sfdk cmake ../ -DCMAKE_BUILD_TYPE=Release -DWITH_SFOS=ON
+sfdk build -j <number of build jobs>
 sfdk package
 ```
 
@@ -462,8 +465,6 @@ Starting from version 4.9.1, Speech Note installs also SailJail permission file 
 Permissions=SpeechNote
 ...
 ```
-
-SpeechNote
 
 Examples of applications using the Speech Note D-Bus API:
 
