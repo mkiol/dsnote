@@ -1467,9 +1467,7 @@ void dsnote_app::handle_stt_text_decoded(QString text, const QString &lang,
                                m_last_cursor_position);
             set_note(n.first);
             set_last_cursor_position(n.second);
-            this->m_intermediate_text.clear();
             emit text_changed();
-            emit intermediate_text_changed();
             break;
         }
         case stt_destination_t::note_replace: {
@@ -1479,9 +1477,7 @@ void dsnote_app::handle_stt_text_decoded(QString text, const QString &lang,
             set_note(n.first);
             set_last_cursor_position(n.second);
             m_stt_destination = stt_destination_t::note_add;
-            this->m_intermediate_text.clear();
             emit text_changed();
-            emit intermediate_text_changed();
             break;
         }
         case stt_destination_t::file_replace:
@@ -1571,6 +1567,11 @@ void dsnote_app::handle_stt_text_decoded(QString text, const QString &lang,
         case stt_destination_t::internal:
             emit text_decoded_internal(text);
             return;
+    }
+
+    if (!this->m_intermediate_text.isEmpty()) {
+        this->m_intermediate_text.clear();
+        emit intermediate_text_changed();
     }
 
     if (!handle_stt_partial_translation(text)) {
