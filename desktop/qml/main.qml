@@ -180,6 +180,8 @@ ApplicationWindow {
                 text_body = app.intermediate_text
 
             app.show_desktop_notification(text_summary, text_body, true)
+        } else {
+            app.close_desktop_notification()
         }
     }
 
