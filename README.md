@@ -11,7 +11,7 @@ Linux desktop and Sailfish OS app for note taking, reading and translating with 
 - [How to install](#how-to-install)
 - [Flatpak packages](#flatpak-packages)
 - [Beta version](#beta-version)
-- [Extra features](#extra-features)
+- [Selected extra features](#selected-extra-features)
 - [Building from sources](#building-from-sources)
 - [How to enable a custom model](#how-to-enable-a-custom-model)
 - [3-rd party integration via D-Bus (Sailfish OS)](#3-rd-party-integration-via-d-bus-sailfish-os)
@@ -454,6 +454,16 @@ The service exposes the following D-Bus API (defined in [org.mkiol.Speech.xml](d
 - Interface:    `org.mkiol.Speech`
 
 [D-Bus Activation](https://specifications.freedesktop.org/desktop-entry/latest/dbus.html) is enabled, meaning the service starts automatically when its D-Bus API is called. Once all client applications disconnect, the service automatically shuts down after a period of inactivity.
+
+Starting from version 4.9.1, Speech Note installs also SailJail permission file ([SpeechNote.permission](sfos/SpeechNote.permission.in)). To enable integration in sandboxed app, add the following entry in desktop file:
+
+```
+[X-Sailjail]
+Permissions=SpeechNote
+...
+```
+
+SpeechNote
 
 Examples of applications using the Speech Note D-Bus API:
 
