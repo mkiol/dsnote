@@ -531,13 +531,17 @@ void tts_engine::make_plain_tasks(
                 tasks.push_back(std::move(task));
             } else {
                 tasks.reserve(parts.size());
-                for (auto& part : parts) {
+                auto it = parts.begin();
+                for (; it != parts.end(); ++it) {
+                    auto& part = *it;
                     trim(part);
                     if (!part.empty()) {
                         task_t task;
                         task.text = std::move(part);
                         task.speed = speed;
-                        task.silence_duration = silence_duration;
+                        /* set silence only in first part */
+                        task.silence_duration =
+                            it == parts.begin() ? silence_duration : 0;
                         task.type = type;
                         tasks.push_back(std::move(task));
                     }
@@ -555,13 +559,17 @@ void tts_engine::make_plain_tasks(
                 tasks.push_back(std::move(task));
             } else {
                 tasks.reserve(parts.size());
-                for (auto& part : parts) {
+                auto it = parts.begin();
+                for (; it != parts.end(); ++it) {
+                    auto& part = *it;
                     trim(part);
                     if (!part.empty()) {
                         task_t task;
                         task.text = std::move(part);
                         task.speed = speed;
-                        task.silence_duration = silence_duration;
+                        /* set silence only in first part */
+                        task.silence_duration =
+                            it == parts.begin() ? silence_duration : 0;
                         task.type = type;
                         tasks.push_back(std::move(task));
                     }
@@ -929,6 +937,9 @@ size_t tts_engine::handle_silence(unsigned long duration,
 
 void tts_engine::process_encode_speech(const task_t& task, size_t& speech_time,
                                        double progress) {
+    LOGD("tts-task: speech-time=" << speech_time << ", speed=" << task.speed
+                                  << ", silence=" << task.silence_duration
+                                  << ", text=" << task.text);
     if (task.empty() && task.flags & task_flags::task_flag_last) {
         if (m_call_backs.speech_encoded) {
             m_call_backs.speech_encoded({}, {}, audio_format_t::wav, 1.0, true);
