@@ -37001,7 +37001,7 @@
             "name": "English (Qwen3-TTS 0.6B Base)",
             "model_id": "en_qwen3tts_06b_base",
             "model_alias_of": "multilang_qwen3tts_06b_base",
-            "pack_id": "en_qwen3tts",
+            "pack_id": "en_qwen3tts_base",
             "lang_id": "en"
         },
         {
@@ -37080,6 +37080,7 @@
             "name": "English (Qwen3-TTS 1.7B Base)",
             "model_id": "en_qwen3tts_17b_base",
             "model_alias_of": "multilang_qwen3tts_17b_base",
+            "pack_id": "en_qwen3tts_base",
             "lang_id": "en"
         },
         {
@@ -37164,7 +37165,7 @@
             "name": "中文 (Qwen3-TTS 0.6B Base)",
             "model_id": "zh_qwen3tts_06b_base",
             "model_alias_of": "multilang_qwen3tts_06b_base",
-            "pack_id": "zh_qwen3tts",
+            "pack_id": "zh_qwen3tts_base",
             "lang_id": "zh"
         },
         {
@@ -37243,6 +37244,7 @@
             "name": "中文 (Qwen3-TTS 1.7B Base)",
             "model_id": "zh_qwen3tts_17b_base",
             "model_alias_of": "multilang_qwen3tts_17b_base",
+            "pack_id": "zh_qwen3tts_base",
             "lang_id": "zh"
         },
         {
@@ -37327,7 +37329,7 @@
             "name": "日本語 (Qwen3-TTS 0.6B Base)",
             "model_id": "ja_qwen3tts_06b_base",
             "model_alias_of": "multilang_qwen3tts_06b_base",
-            "pack_id": "ja_qwen3tts",
+            "pack_id": "ja_qwen3tts_base",
             "lang_id": "ja"
         },
         {
@@ -37406,6 +37408,7 @@
             "name": "日本語 (Qwen3-TTS 1.7B Base)",
             "model_id": "ja_qwen3tts_17b_base",
             "model_alias_of": "multilang_qwen3tts_17b_base",
+            "pack_id": "ja_qwen3tts_base",
             "lang_id": "ja"
         },
         {
@@ -37490,7 +37493,7 @@
             "name": "한국어 (Qwen3-TTS 0.6B Base)",
             "model_id": "ko_qwen3tts_06b_base",
             "model_alias_of": "multilang_qwen3tts_06b_base",
-            "pack_id": "ko_qwen3tts",
+            "pack_id": "ko_qwen3tts_base",
             "lang_id": "ko"
         },
         {
@@ -37569,6 +37572,7 @@
             "name": "한국어 (Qwen3-TTS 1.7B Base)",
             "model_id": "ko_qwen3tts_17b_base",
             "model_alias_of": "multilang_qwen3tts_17b_base",
+            "pack_id": "ko_qwen3tts_base",
             "lang_id": "ko"
         },
         {
@@ -37653,7 +37657,7 @@
             "name": "Deutsch (Qwen3-TTS 0.6B Base)",
             "model_id": "de_qwen3tts_06b_base",
             "model_alias_of": "multilang_qwen3tts_06b_base",
-            "pack_id": "de_qwen3tts",
+            "pack_id": "de_qwen3tts_base",
             "lang_id": "de"
         },
         {
@@ -37732,6 +37736,7 @@
             "name": "Deutsch (Qwen3-TTS 1.7B Base)",
             "model_id": "de_qwen3tts_17b_base",
             "model_alias_of": "multilang_qwen3tts_17b_base",
+            "pack_id": "de_qwen3tts_base",
             "lang_id": "de"
         },
         {
@@ -37816,7 +37821,7 @@
             "name": "Français (Qwen3-TTS 0.6B Base)",
             "model_id": "fr_qwen3tts_06b_base",
             "model_alias_of": "multilang_qwen3tts_06b_base",
-            "pack_id": "fr_qwen3tts",
+            "pack_id": "fr_qwen3tts_base",
             "lang_id": "fr"
         },
         {
@@ -37895,6 +37900,7 @@
             "name": "Français (Qwen3-TTS 1.7B Base)",
             "model_id": "fr_qwen3tts_17b_base",
             "model_alias_of": "multilang_qwen3tts_17b_base",
+            "pack_id": "fr_qwen3tts_base",
             "lang_id": "fr"
         },
         {
@@ -37979,7 +37985,7 @@
             "name": "Русский (Qwen3-TTS 0.6B Base)",
             "model_id": "ru_qwen3tts_06b_base",
             "model_alias_of": "multilang_qwen3tts_06b_base",
-            "pack_id": "ru_qwen3tts",
+            "pack_id": "ru_qwen3tts_base",
             "lang_id": "ru"
         },
         {
@@ -38058,6 +38064,7 @@
             "name": "Русский (Qwen3-TTS 1.7B Base)",
             "model_id": "ru_qwen3tts_17b_base",
             "model_alias_of": "multilang_qwen3tts_17b_base",
+            "pack_id": "ru_qwen3tts_base",
             "lang_id": "ru"
         },
         {
@@ -38142,7 +38149,7 @@
             "name": "Português (Qwen3-TTS 0.6B Base)",
             "model_id": "pt_qwen3tts_06b_base",
             "model_alias_of": "multilang_qwen3tts_06b_base",
-            "pack_id": "pt_qwen3tts",
+            "pack_id": "pt_qwen3tts_base",
             "lang_id": "pt"
         },
         {
@@ -38221,6 +38228,7 @@
             "name": "Português (Qwen3-TTS 1.7B Base)",
             "model_id": "pt_qwen3tts_17b_base",
             "model_alias_of": "multilang_qwen3tts_17b_base",
+            "pack_id": "pt_qwen3tts_base",
             "lang_id": "pt"
         },
         {
@@ -38305,7 +38313,7 @@
             "name": "Español (Qwen3-TTS 0.6B Base)",
             "model_id": "es_qwen3tts_06b_base",
             "model_alias_of": "multilang_qwen3tts_06b_base",
-            "pack_id": "es_qwen3tts",
+            "pack_id": "es_qwen3tts_base",
             "lang_id": "es"
         },
         {
@@ -38384,6 +38392,7 @@
             "name": "Español (Qwen3-TTS 1.7B Base)",
             "model_id": "es_qwen3tts_17b_base",
             "model_alias_of": "multilang_qwen3tts_17b_base",
+            "pack_id": "es_qwen3tts_base",
             "lang_id": "es"
         },
         {
@@ -38468,7 +38477,7 @@
             "name": "Italiano (Qwen3-TTS 0.6B Base)",
             "model_id": "it_qwen3tts_06b_base",
             "model_alias_of": "multilang_qwen3tts_06b_base",
-            "pack_id": "it_qwen3tts",
+            "pack_id": "it_qwen3tts_base",
             "lang_id": "it"
         },
         {
@@ -38547,6 +38556,7 @@
             "name": "Italiano (Qwen3-TTS 1.7B Base)",
             "model_id": "it_qwen3tts_17b_base",
             "model_alias_of": "multilang_qwen3tts_17b_base",
+            "pack_id": "it_qwen3tts_base",
             "lang_id": "it"
         },
         {
@@ -40070,62 +40080,122 @@
             "lang_id": "zh"
         },
         {
-            "name": "English (Qwen3-TTS)",
+            "name": "English (Qwen3-TTS CustomVoice)",
             "id": "en_qwen3tts",
             "engine": "tts_qwen3tts",
             "lang_id": "en"
         },
         {
-            "name": "中文 (Qwen3-TTS)",
+            "name": "中文 (Qwen3-TTS CustomVoice)",
             "id": "zh_qwen3tts",
             "engine": "tts_qwen3tts",
             "lang_id": "zh"
         },
         {
-            "name": "日本語 (Qwen3-TTS)",
+            "name": "日本語 (Qwen3-TTS CustomVoice)",
             "id": "ja_qwen3tts",
             "engine": "tts_qwen3tts",
             "lang_id": "ja"
         },
         {
-            "name": "한국어 (Qwen3-TTS)",
+            "name": "한국어 (Qwen3-TTS CustomVoice)",
             "id": "ko_qwen3tts",
             "engine": "tts_qwen3tts",
             "lang_id": "ko"
         },
         {
-            "name": "Deutsch (Qwen3-TTS)",
+            "name": "Deutsch (Qwen3-TTS CustomVoice)",
             "id": "de_qwen3tts",
             "engine": "tts_qwen3tts",
             "lang_id": "de"
         },
         {
-            "name": "Français (Qwen3-TTS)",
+            "name": "Français (Qwen3-TTS CustomVoice)",
             "id": "fr_qwen3tts",
             "engine": "tts_qwen3tts",
             "lang_id": "fr"
         },
         {
-            "name": "Русский (Qwen3-TTS)",
+            "name": "Русский (Qwen3-TTS CustomVoice)",
             "id": "ru_qwen3tts",
             "engine": "tts_qwen3tts",
             "lang_id": "ru"
         },
         {
-            "name": "Português (Qwen3-TTS)",
+            "name": "Português (Qwen3-TTS CustomVoice)",
             "id": "pt_qwen3tts",
             "engine": "tts_qwen3tts",
             "lang_id": "pt"
         },
         {
-            "name": "Español (Qwen3-TTS)",
+            "name": "Español (Qwen3-TTS CustomVoice)",
             "id": "es_qwen3tts",
             "engine": "tts_qwen3tts",
             "lang_id": "es"
         },
         {
-            "name": "Italiano (Qwen3-TTS)",
+            "name": "Italiano (Qwen3-TTS CustomVoice)",
             "id": "it_qwen3tts",
+            "engine": "tts_qwen3tts",
+            "lang_id": "it"
+        },
+        {
+            "name": "English (Qwen3-TTS Base)",
+            "id": "en_qwen3tts_base",
+            "engine": "tts_qwen3tts",
+            "lang_id": "en"
+        },
+        {
+            "name": "中文 (Qwen3-TTS Base)",
+            "id": "zh_qwen3tts_base",
+            "engine": "tts_qwen3tts",
+            "lang_id": "zh"
+        },
+        {
+            "name": "日本語 (Qwen3-TTS Base)",
+            "id": "ja_qwen3tts_base",
+            "engine": "tts_qwen3tts",
+            "lang_id": "ja"
+        },
+        {
+            "name": "한국어 (Qwen3-TTS Base)",
+            "id": "ko_qwen3tts_base",
+            "engine": "tts_qwen3tts",
+            "lang_id": "ko"
+        },
+        {
+            "name": "Deutsch (Qwen3-TTS Base)",
+            "id": "de_qwen3tts_base",
+            "engine": "tts_qwen3tts",
+            "lang_id": "de"
+        },
+        {
+            "name": "Français (Qwen3-TTS Base)",
+            "id": "fr_qwen3tts_base",
+            "engine": "tts_qwen3tts",
+            "lang_id": "fr"
+        },
+        {
+            "name": "Русский (Qwen3-TTS Base)",
+            "id": "ru_qwen3tts_base",
+            "engine": "tts_qwen3tts",
+            "lang_id": "ru"
+        },
+        {
+            "name": "Português (Qwen3-TTS Base)",
+            "id": "pt_qwen3tts_base",
+            "engine": "tts_qwen3tts",
+            "lang_id": "pt"
+        },
+        {
+            "name": "Español (Qwen3-TTS Base)",
+            "id": "es_qwen3tts_base",
+            "engine": "tts_qwen3tts",
+            "lang_id": "es"
+        },
+        {
+            "name": "Italiano (Qwen3-TTS Base)",
+            "id": "it_qwen3tts_base",
             "engine": "tts_qwen3tts",
             "lang_id": "it"
         },
