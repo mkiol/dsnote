@@ -321,6 +321,9 @@ ToolBar {
                     // Layout.leftMargin: 1
                     // Layout.rightMargin: 1
 
+                    bottomInset: -1
+                    bottomPadding: 0
+
                     currentIndex: _settings.translator_mode ? 1 : 0
                     onCurrentIndexChanged: {
                         switch(currentIndex) {

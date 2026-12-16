@@ -314,6 +314,12 @@ DialogPage {
     }
 
     footer: RowLayout {
+        Item {
+            width: 1
+            height: 1
+            Layout.fillWidth: true
+        }
+
         Button {
             Layout.leftMargin: root.leftPadding + appWin.padding
             Layout.bottomMargin: root.bottomPadding
@@ -331,12 +337,6 @@ DialogPage {
             ToolTip.visible: hovered
             ToolTip.text: text
             hoverEnabled: true
-        }
-
-        Item {
-            width: 1
-            height: 1
-            Layout.fillWidth: true
         }
 
         Button {
