@@ -99,7 +99,7 @@
       <mediatype>application/x-subrip</mediatype>
   </provides>
   <releases>
-    <release version="4.9.1" date="2026-12-04">
+    <release version="4.9.1" date="2026-12-17">
       <description>
       <p>General</p>
       <ul>

@@ -151,7 +151,8 @@ DialogPage {
         <li>New Python libraries: qwen-tts 0.1.1, qwen-asr 0.0.6</li>
         <li>Remove Parler-TTS due to dependency conflicts that cannot be fixed</li>
         <li>Flatpak runtime update to version 6.11</li>
-        </ul>"
+        </ul>
+        <p>Video presentation of all new features: <a href='https://youtu.be/fCUiC3HkpGI'>https://youtu.be/fCUiC3HkpGI</a></p>"
     }
 
     SectionLabel {
