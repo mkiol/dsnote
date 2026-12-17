@@ -23029,13 +23029,18 @@
             "lang_id": "en",
             "checksum": "ede002f6",
             "checksum_quick": "29ea5b4c",
+            "size": "63118675",
             "comp": "dir",
             "urls": [
                 "https://huggingface.co/rhasspy/piper-voices/resolve/a5400b9af996fd43eab8da0801c320629828f62a/en/en_GB/alan/low/en_GB-alan-low.onnx",
                 "https://huggingface.co/rhasspy/piper-voices/resolve/a5400b9af996fd43eab8da0801c320629828f62a/en/en_GB/alan/low/en_GB-alan-low.onnx.json"
             ],
-            "size": "63118675",
-            "hidden": true
+            "license": {
+                "id": "MycroftAI",
+                "name": "Copyright 2022 Mycroft AI, All Rights Reserved, Not licensed for commercial use",
+                "url": "https://raw.githubusercontent.com/MycroftAI/mimic3-voices/refs/heads/master/voices/en_UK/apope_low/LICENSE",
+                "accept_required": true
+            }
         },
         {
             "name": "English British (Piper Alan Medium Male)",
@@ -23044,12 +23049,18 @@
             "lang_id": "en",
             "checksum": "d0d3dddd",
             "checksum_quick": "71385383",
+            "size": "63216499",
             "comp": "dir",
             "urls": [
                 "https://huggingface.co/rhasspy/piper-voices/resolve/a5400b9af996fd43eab8da0801c320629828f62a/en/en_GB/alan/medium/en_GB-alan-medium.onnx",
                 "https://huggingface.co/rhasspy/piper-voices/resolve/a5400b9af996fd43eab8da0801c320629828f62a/en/en_GB/alan/medium/en_GB-alan-medium.onnx.json"
             ],
-            "size": "63216499"
+            "license": {
+                "id": "MycroftAI",
+                "name": "Copyright 2022 Mycroft AI, All Rights Reserved, Not licensed for commercial use",
+                "url": "https://raw.githubusercontent.com/MycroftAI/mimic3-voices/refs/heads/master/voices/en_UK/apope_low/LICENSE",
+                "accept_required": true
+            }
         },
         {
             "name": "English British (Piper Alba Medium Female)",
