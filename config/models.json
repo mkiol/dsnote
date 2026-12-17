@@ -26687,7 +26687,8 @@
                 "name": "Apache License Version 2.0",
                 "url": "https://www.apache.org/licenses/LICENSE-2.0.txt",
                 "accept_required": false
-            }
+            },
+            "hidden": true
         },
         {
             "name": "Shqip (Piper Edon Medium Male)",
