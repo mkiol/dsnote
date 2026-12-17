@@ -20,7 +20,7 @@ BuildRequires:  bison
 BuildRequires:  boost-devel
 BuildRequires:  cmake
 BuildRequires:  git
-BuildRequires:  kf5-kdbusaddons-devel
+BuildRequires:  kf6-kdbusaddons-devel
 BuildRequires:  libarchive-devel
 BuildRequires:  libxdo-devel
 BuildRequires:  libXinerama-devel
@@ -34,21 +34,19 @@ BuildRequires:  patchelf
 BuildRequires:  pybind11-devel
 BuildRequires:  python3-devel
 BuildRequires:  python3-pybind11
-BuildRequires:  qt5-linguist
-BuildRequires:  qt5-qtbase-private-devel
-BuildRequires:  qt5-qtmultimedia-devel
-BuildRequires:  qt5-qtquickcontrols2-devel
-BuildRequires:  qt5-qtx11extras-devel
+BuildRequires:  qt6-linguist
+BuildRequires:  qt6-qtbase-private-devel
+BuildRequires:  qt6-qtmultimedia-devel
+BuildRequires:  qt6-qtquickcontrols2-devel
+BuildRequires:  qt6-qttools-devel
 BuildRequires:  rubberband-devel
 BuildRequires:  taglib-devel
 BuildRequires:  vulkan-headers
-Requires:       kf5-kquickcharts
-Requires:       kf5-sonnet
+BuildRequires:  glslc
+BuildRequires:  xz-devel
 Requires:       python3
-Requires:       (qqc2-breeze-style < 6 or kf5-qqc2-breeze-style)
-Requires:       (qqc2-desktop-style < 6 or kf5-qqc2-desktop-style)
-Requires:       qt5-qtquickcontrols
-Requires:       qt5-qtquickcontrols2
+Requires:       qqc2-breeze-style
+Requires:       kf6-qqc2-desktop-style
 Requires:       vulkan-loader
 Recommends:     ydotool
 
@@ -65,7 +63,9 @@ No data is sent to the Internet.
 
 %build
 %cmake \
+    -G "Unix Makefiles" \
     -DCMAKE_BUILD_TYPE=Release \
+    -DCMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES=/usr/include \
     -DWITH_DESKTOP=ON \
     -DBUILD_VOSK=OFF \
     -DDOWNLOAD_VOSK=ON \
@@ -75,7 +75,10 @@ No data is sent to the Internet.
     -DBUILD_TAGLIB=OFF \
     -DBUILD_XDO=OFF \
     -DBUILD_WHISPERCPP_VULKAN=ON \
-#    -DBUILD_XKBCOMMON=ON # not needed on Fedora 42
+    -DBUILD_PCRE2=OFF \
+    -DBUILD_PYBIND11=OFF \
+    -DBUILD_XZ=OFF \
+    -DWITH_X11_FEATURES=OFF
 %cmake_build
 
 %install

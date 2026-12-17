@@ -7,7 +7,7 @@
 # make_rpm.sh [spec_file_path] [output_dir]
 #
 
-VERSION="4.9.0"
+VERSION="4.9.1"
 NAME=dsnote
 
 spec_file="${1:-"$(realpath "$(dirname "$0")")/dsnote.spec"}"
@@ -68,10 +68,11 @@ rm -rf "$rpmbuild_dir" &&
 mkdir -p "$rpmbuild_dir"/{BUILD,BUILDROOT,RPMS,SOURCES,SPECS,SRPMS} &&
 mv "$tarball_path" "$rpmbuild_dir/SOURCES/$tarball_filename" &&
 cp "$spec_file" "$rpmbuild_dir/SPECS/$NAME.spec" &&
+rpm --eval '%{__cmake}' &&
+rpm --eval '%{build_cxxflags}' &&
 rpmbuild --clean -ba \
     --define "_topdir $rpmbuild_dir" \
     --define "VERSION $VERSION" \
     --define "NAME $NAME" \
     "$rpmbuild_dir/SPECS/$NAME.spec" &&
 find "$rpmbuild_dir" -type f -name "*.rpm" -exec cp -- "{}" "$out_dir/" \;
-
