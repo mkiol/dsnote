@@ -1,13 +1,6 @@
 ### Build dependencies on Ubuntu
 
-**Note:** The project has migrated to Qt6. For older versions with Qt5, please check out an earlier release.
-
-#### Qt6 Build (Current)
-
 ```bash
-# First install OpenCL headers (required dependency)
-sudo apt install opencl-headers
-
 # Then install all build dependencies
 sudo apt install \
     appstream autoconf build-essential \
@@ -20,13 +13,14 @@ sudo apt install \
     qml6-module-qtquick-controls qml6-module-qtquick-dialogs \
     qml6-module-qtquick-layouts qml6-module-qtqml-workerscript \
     qml6-module-qtquick-templates qt6-l10n-tools qt6-base-dev-tools \
-    libnoise-dev meson \
-    zlib1g-dev
+    libnoise-dev librubberband-dev libtag-dev meson \
+    zlib1g-dev libarchive-dev liblzma-dev libpcre2-dev libshaderc-dev \
+    glslc
 ```
 
 **Note:** The makedeb.sh script now builds most dependencies statically (libarchive, libfmt, libopenblas, librubberband, libtag, etc.) to ensure compatibility across different Ubuntu versions.
 
-For NVidia CUDA:
+For NVIDIA CUDA:
 
 ```bash
 sudo apt install nvidia-cuda-dev nvidia-cuda-toolkit nvidia-cudnn
@@ -47,7 +41,7 @@ sudo dpkg -i dsnote_*_amd64.deb
 sudo apt-get install -f  # Install any missing dependencies
 ```
 
-PS: Support for CUDA acceleration is experimental and may break. The build is tested on Ubuntu 25.04 only, but may work with older versions (if it does not work, try removing the CUDA packages, if you added them, and build again). But the generated .deb probably will not install due to the required dependencies, you can try running the program with:
+PS: Support for CUDA acceleration is experimental and may break. The build is tested on Ubuntu 26.04 only, but may work with older versions (if it does not work, try removing the CUDA packages, if you added them, and build again). But the generated .deb probably will not install due to the required dependencies, you can try running the program with:
 
 ```bash
 cd dsnote-'version'/build   # replace 'version' with the actual version number

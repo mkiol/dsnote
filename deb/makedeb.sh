@@ -2,10 +2,10 @@
 
 set -e
 
-VERSION="4.9.0"
+VERSION="4.9.1"
 REV="1"
 ARCH="amd64"
-DIST="questing"
+DIST="resolute"
 
 LDIR="$(
     cd "$(dirname "$0")"
@@ -19,15 +19,24 @@ BUILDDIR="$(cd "$(dirname "$0")" && pwd)/build"
 
 mkdir -p "$BUILDDIR" && cd "$BUILDDIR"
 
-CMAKE="-DCMAKE_BUILD_TYPE=Release -DWITH_DESKTOP=ON \
-        -DBUILD_OPENBLAS=OFF \
-        -DBUILD_VOSK=OFF \
-        -DBUILD_WHISPERCPP_VULKAN=ON \
-        -DDOWNLOAD_VOSK=ON \
-        -DCMAKE_INSTALL_PREFIX=/usr \
-        -Wno-dev"
+CMAKE="-DCMAKE_BUILD_TYPE=Release \
+       -DCMAKE_INSTALL_PREFIX=/usr \
+       -DWITH_X11_FEATURES=OFF \
+       -DBUILD_VOSK=OFF \
+       -DDOWNLOAD_VOSK=ON \
+       -DBUILD_WHISPERCPP_VULKAN=ON \
+       -DBUILD_RUBBERBAND=OFF \
+       -DBUILD_TAGLIB=OFF \
+       -DBUILD_XZ=OFF \
+       -DBUILD_LIBARCHIVE=OFF \
+       -DBUILD_PCRE2=OFF
+       -Wno-dev"
 
 # Build for CUDA if needed packages are found
+# Building for the 'native' CUDA architecture means that a binary will be compiled 
+# only for the currently installed NVIDIA GPU. To support multiple NVIDIA GPU architectures, 
+# insert a list of architectures into CMAKE_CUDA_ARCHITECTURES, or remove 
+# CMAKE_CUDA_ARCHITECTURES completely to compile with support for a wide range of GPUs.
 dpkg -s nvidia-cuda-dev &> /dev/null && CUDA1=true || CUDA1=false
 dpkg -s nvidia-cuda-toolkit &> /dev/null && CUDA2=true || CUDA2=false
 $CUDA1 && $CUDA2 && HAS_CUDA=true || HAS_CUDA=false

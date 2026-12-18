@@ -13,7 +13,6 @@ TextFieldForm {
     id: root
 
     property string optionName: ""
-    property alias labelText: root.label.text
     property alias toolTipText: root.toolTip
     property alias placeholderText: root.textField.placeholderText
     property bool showReset: typeof _settings["reset_" + root.optionName] === "function"

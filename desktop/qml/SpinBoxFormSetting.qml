@@ -14,7 +14,6 @@ SpinBoxForm {
 
     property string optionName: ""
     property alias toolTipText: root.toolTip
-    property alias text: root.label.text
     property string unitName: ""
     property bool floatType: false
     property bool showReset: typeof _settings["reset_" + root.optionName] === "function"

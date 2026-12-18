@@ -18,6 +18,7 @@ GridLayout {
                                 parent.parent.parent.verticalMode !== undefined ? parent.parent.parent.verticalMode :
                                 false
     property alias label: _label
+    property alias text: _label.text
     property alias spinBox: _spinBox
     property string toolTip: ""
     property alias value: _spinBox.value
