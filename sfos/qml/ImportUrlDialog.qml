@@ -74,7 +74,7 @@ Dialog {
                 automaticCheck: false
                 text: qsTr("When importing an HTML, extract only the readable text")
                 onClicked: {
-                    _settings.keep_last_note = !_settings.keep_last_note
+                    _settings.import_extract_readable = !_settings.import_extract_readable
                 }
             }
         }
