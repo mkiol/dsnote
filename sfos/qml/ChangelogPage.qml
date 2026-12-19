@@ -57,10 +57,10 @@ Page {
                     Additionally, WhisperCpp models now support also older ARM32 CPUs, such as those in the Jolla C1.</li>
                 <li>Support for <i>Parakeet</i> TDT model. Parakeet TDT is NVIDIA multilingual STT model designed for high-throughput speech to text transcription. 
                     The model automatically detects the language of the audio, therefore is enabled in <i>Auto detected</i> category.
-                    The model works well on CPU but also supports Vulkan, CUDA and ROCm GPU acceleration.
                     Parakeet TDT is available for the following languages:
                     Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Italian, Latvian, Lithuanian,
-                    Maltese, Polish, Portuguese, Romanian, Slovak, Slovenian, Spanish, Swedish, Russian and Ukrainian.</li>
+                    Maltese, Polish, Portuguese, Romanian, Slovak, Slovenian, Spanish, Swedish, Russian and Ukrainian.
+                    This model offers an excellent balance of speed and quality.</li>
                 <li>Pinyin support for Chinese language (<i>Settings</i> &rarr; <i>Speech to Text</i> &rarr; <i>Use pinyin</i>).
                     Enable this option to transcribe Chinese speech directly into Pinyin.
                     Pinyin is supported only for Simplified Chinese script.</li>
