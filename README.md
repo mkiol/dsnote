@@ -108,8 +108,8 @@ Size comparison between Base, Tiny and Add-ons Flatpak packages:
 
 | **Sizes**     | **Base** | **Tiny** | **AMD add-on** | **NVIDIA add-on** |
 | ------------- | ---------| ---------| -------------- | ----------------- |
-| Download size | 1.2 GiB  |  48 MiB  |  +7.6 GiB      | +4.3 GiB          |
-| Unpacked size | 3.6 GiB  | 170 MiB  |  +34 GiB       | +9 GiB            |
+| Download size | 1.2 GiB  |  77 MiB  |   +7.0 GiB     | +3.4 GiB          |
+| Unpacked size | 3.5 GiB  | 306 MiB  |  +18.1 GiB     | +4.1 GiB          |
 
 Add-on packages use so-called "extra-data". This means that during installation, several binary modules are downloaded from the original sources and merged with the Flatpak package. Due to this process, additional disk space is temporarily required when installing the add-on. Make sure you have enough disk space on the partition where flatpak applications are installed. When the Flatpak package is installed system-wide (default), the applications are stored in _/var/lib/flatpak_. In case of user installation (--user), the apps are stored in _~/.local/share/flatpak_.
 
@@ -117,8 +117,8 @@ Disk space required for the installation of the add-on package:
 
 | **Add-on**    | **Size** |
 | --------------| ---------|
-| AMD add-on    | 55 GiB   |
-| NVIDIA add-on | 15 GiB   |
+| AMD add-on    | 25 GiB   |
+| NVIDIA add-on |  7 GiB   |
 
 Features comparison between Base, Tiny and Add-ons Flatpak packages:
 
