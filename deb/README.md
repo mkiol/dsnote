@@ -18,7 +18,7 @@ sudo apt install \
     glslc
 ```
 
-**Note:** The makedeb.sh script now builds most dependencies statically (libarchive, libfmt, libopenblas, librubberband, libtag, etc.) to ensure compatibility across different Ubuntu versions.
+**Note:** The makedeb.sh script now builds most dependencies statically (libfmt, libopenblas, etc.) to ensure compatibility across different Ubuntu versions.
 
 For NVIDIA CUDA:
 
