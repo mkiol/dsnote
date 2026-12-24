@@ -51,7 +51,7 @@
       high_quality, ".ggml", 0)                                             \
     X(april, stt, false, false, false, false, 10, medium_processing,        \
       medium_quality, ".april", 0)                                          \
-    X(parakeet, stt, true, false, false, false, 11, slow_processing,        \
+    X(parakeet, stt, true, false, false, false, 11, medium_processing,      \
       high_quality, ".ggml", 0)                                             \
     STT_ENGINE_TABLE_PY
 

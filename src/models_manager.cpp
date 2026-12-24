@@ -1791,11 +1791,14 @@ models_manager::feature_flags models_manager::add_implicit_feature_flags(
             existing_features = add_new_feature(
                 existing_features, feature_flags::stt_intermediate_results);
             break;
+        case model_engine_t::stt_parakeet:
+            existing_features = add_new_feature(existing_features,
+                                                feature_flags::stt_punctuation);
+            break;
         case model_engine_t::stt_whisper:
 #ifdef USE_PY
         case model_engine_t::stt_fasterwhisper:
 #endif
-        case model_engine_t::stt_parakeet:
             if (model_id.contains("tiny")) {
                 existing_features =
                     add_new_feature(existing_features,
