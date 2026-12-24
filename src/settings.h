@@ -79,7 +79,7 @@
     X(stt_pinyin, bool, false, false, false, true, 0, false, 0)                \
     X(mnt_pinyin, bool, false, false, false, true, 0, false, 0)                \
     X(tts_trim_trailing_silence, bool, true, false, false, true, 0, false, 0)  \
-    X(tts_trailing_silence_dur_msec, int, 100, false, 0, 10000, 100, false, 0) \
+    X(tts_trailing_silence_dur_msec, int, 200, false, 0, 10000, 100, false, 0) \
     X(inactivity_reset, bool, true, false, false, true, 0, true, 0)            \
     X(inactivity_reset_timeout_sec, int, 600, false, 5, 3600, 1, true, 0)      \
     X(ui_cutout_policy, settings::ui_cutout_policy_t,                          \
