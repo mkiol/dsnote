@@ -4243,7 +4243,8 @@
                 "id": "MIT",
                 "name": "MIT License",
                 "accept_required": false
-            }
+            },
+            "pack_id": "pl_fasterwhisper"
         },
         {
             "name": "Afrikaans (FasterWhisper Tiny)",
@@ -8014,7 +8015,8 @@
                 "id": "MIT",
                 "name": "MIT License",
                 "accept_required": false
-            }
+            },
+            "pack_id": "pl_whisper"
         },
         {
             "name": "Afrikaans (WhisperCpp Tiny)",
@@ -8335,156 +8337,182 @@
             "name": "Auto (Parakeet TDT 0.6b-v3)",
             "model_id": "auto_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "auto_parakeet",
             "lang_id": "auto"
         },
         {
             "name": "English (Parakeet TDT 0.6b-v3)",
             "model_id": "en_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "en_parakeet",
             "lang_id": "en"
         },
         {
             "name": "Español (Parakeet TDT 0.6b-v3)",
             "model_id": "es_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "es_parakeet",
             "lang_id": "es"
         },
         {
             "name": "Italiano (Parakeet TDT 0.6b-v3)",
             "model_id": "it_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "it_parakeet",
             "lang_id": "it"
         },
         {
             "name": "Português (Parakeet TDT 0.6b-v3)",
             "model_id": "pt_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "pt_parakeet",
             "lang_id": "pt"
         },
         {
             "name": "Deutsch (Parakeet TDT 0.6b-v3)",
             "model_id": "de_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "de_parakeet",
             "lang_id": "de"
         },
         {
             "name": "Русский (Parakeet TDT 0.6b-v3)",
             "model_id": "ru_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "ru_parakeet",
             "lang_id": "ru"
         },
         {
             "name": "Nederlands (Parakeet TDT 0.6b-v3)",
             "model_id": "nl_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "nl_parakeet",
             "lang_id": "nl"
         },
         {
             "name": "Français (Parakeet TDT 0.6b-v3)",
             "model_id": "fr_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "fr_parakeet",
             "lang_id": "fr"
         },
         {
             "name": "Svenska (Parakeet TDT 0.6b-v3)",
             "model_id": "sv_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "sv_parakeet",
             "lang_id": "sv"
         },
         {
             "name": "Українська (Parakeet TDT 0.6b-v3)",
             "model_id": "uk_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "uk_parakeet",
             "lang_id": "uk"
         },
         {
             "name": "Suomi (Parakeet TDT 0.6b-v3)",
             "model_id": "fi_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "fi_parakeet",
             "lang_id": "fi"
         },
         {
             "name": "Čeština (Parakeet TDT 0.6b-v3)",
             "model_id": "cs_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "cs_parakeet",
             "lang_id": "cs"
         },
         {
             "name": "Slovenčina (Parakeet TDT 0.6b-v3)",
             "model_id": "sk_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "sk_parakeet",
             "lang_id": "sk"
         },
         {
             "name": "Ελληνικά (Parakeet TDT 0.6b-v3)",
             "model_id": "el_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "el_parakeet",
             "lang_id": "el"
         },
         {
             "name": "Hrvatski (Parakeet TDT 0.6b-v3)",
             "model_id": "hr_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "hr_parakeet",
             "lang_id": "hr"
         },
         {
             "name": "Български (Parakeet TDT 0.6b-v3)",
             "model_id": "bg_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "bg_parakeet",
             "lang_id": "bg"
         },
         {
             "name": "Română (Parakeet TDT 0.6b-v3)",
             "model_id": "ro_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "ro_parakeet",
             "lang_id": "ro"
         },
         {
             "name": "Slovenščina (Parakeet TDT 0.6b-v3)",
             "model_id": "sl_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "sl_parakeet",
             "lang_id": "sl"
         },
         {
             "name": "Magyar (Parakeet TDT 0.6b-v3)",
             "model_id": "hu_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "hu_parakeet",
             "lang_id": "hu"
         },
         {
             "name": "Dansk (Parakeet TDT 0.6b-v3)",
             "model_id": "da_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "da_parakeet",
             "lang_id": "da"
         },
         {
             "name": "Eesti (Parakeet TDT 0.6b-v3)",
             "model_id": "et_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "et_parakeet",
             "lang_id": "et"
         },
         {
             "name": "Lietuvių (Parakeet TDT 0.6b-v3)",
             "model_id": "lt_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "lt_parakeet",
             "lang_id": "lt"
         },
         {
             "name": "Latviešu (Parakeet TDT 0.6b-v3)",
             "model_id": "lv_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "lv_parakeet",
             "lang_id": "lv"
         },
         {
             "name": "Malti (Parakeet TDT 0.6b-v3)",
             "model_id": "mt_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "mt_parakeet",
             "lang_id": "mt"
         },
         {
             "name": "Polski (Parakeet TDT 0.6b-v3)",
             "model_id": "pl_parakeet_tdt06bv3_q40",
             "model_alias_of": "multilang_parakeet_tdt06bv3_q40",
+            "pack_id": "pl_parakeet",
             "lang_id": "pl"
         },
         {
@@ -8512,156 +8540,182 @@
             "name": "Auto (Moondream Parakeet Ultra)",
             "model_id": "auto_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "auto_parakeet",
             "lang_id": "auto"
         },
         {
             "name": "English (Moondream Parakeet Ultra)",
             "model_id": "en_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "en_parakeet",
             "lang_id": "en"
         },
         {
             "name": "Español (Moondream Parakeet Ultra)",
             "model_id": "es_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "es_parakeet",
             "lang_id": "es"
         },
         {
             "name": "Italiano (Moondream Parakeet Ultra)",
             "model_id": "it_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "it_parakeet",
             "lang_id": "it"
         },
         {
             "name": "Português (Moondream Parakeet Ultra)",
             "model_id": "pt_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "pt_parakeet",
             "lang_id": "pt"
         },
         {
             "name": "Deutsch (Moondream Parakeet Ultra)",
             "model_id": "de_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "de_parakeet",
             "lang_id": "de"
         },
         {
             "name": "Русский (Moondream Parakeet Ultra)",
             "model_id": "ru_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "ru_parakeet",
             "lang_id": "ru"
         },
         {
             "name": "Nederlands (Moondream Parakeet Ultra)",
             "model_id": "nl_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "nl_parakeet",
             "lang_id": "nl"
         },
         {
             "name": "Français (Moondream Parakeet Ultra)",
             "model_id": "fr_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "fr_parakeet",
             "lang_id": "fr"
         },
         {
             "name": "Svenska (Moondream Parakeet Ultra)",
             "model_id": "sv_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "sv_parakeet",
             "lang_id": "sv"
         },
         {
             "name": "Українська (Moondream Parakeet Ultra)",
             "model_id": "uk_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "uk_parakeet",
             "lang_id": "uk"
         },
         {
             "name": "Suomi (Moondream Parakeet Ultra)",
             "model_id": "fi_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "fi_parakeet",
             "lang_id": "fi"
         },
         {
             "name": "Čeština (Moondream Parakeet Ultra)",
             "model_id": "cs_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "cs_parakeet",
             "lang_id": "cs"
         },
         {
             "name": "Slovenčina (Moondream Parakeet Ultra)",
             "model_id": "sk_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "sk_parakeet",
             "lang_id": "sk"
         },
         {
             "name": "Ελληνικά (Moondream Parakeet Ultra)",
             "model_id": "el_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "el_parakeet",
             "lang_id": "el"
         },
         {
             "name": "Hrvatski (Moondream Parakeet Ultra)",
             "model_id": "hr_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "hr_parakeet",
             "lang_id": "hr"
         },
         {
             "name": "Български (Moondream Parakeet Ultra)",
             "model_id": "bg_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "fa_parakeet",
             "lang_id": "bg"
         },
         {
             "name": "Română (Moondream Parakeet Ultra)",
             "model_id": "ro_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "ro_parakeet",
             "lang_id": "ro"
         },
         {
             "name": "Slovenščina (Moondream Parakeet Ultra)",
             "model_id": "sl_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "sl_parakeet",
             "lang_id": "sl"
         },
         {
             "name": "Magyar (Moondream Parakeet Ultra)",
             "model_id": "hu_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "hu_parakeet",
             "lang_id": "hu"
         },
         {
             "name": "Dansk (Moondream Parakeet Ultra)",
             "model_id": "da_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "da_parakeet",
             "lang_id": "da"
         },
         {
             "name": "Eesti (Moondream Parakeet Ultra)",
             "model_id": "et_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "et_parakeet",
             "lang_id": "et"
         },
         {
             "name": "Lietuvių (Moondream Parakeet Ultra)",
             "model_id": "lt_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "lt_parakeet",
             "lang_id": "lt"
         },
         {
             "name": "Latviešu (Moondream Parakeet Ultra)",
             "model_id": "lv_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "lv_parakeet",
             "lang_id": "lv"
         },
         {
             "name": "Malti (Moondream Parakeet Ultra)",
             "model_id": "mt_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "mt_parakeet",
             "lang_id": "mt"
         },
         {
             "name": "Polski (Moondream Parakeet Ultra)",
             "model_id": "pl_parakeet_ultra_q40",
             "model_alias_of": "multilang_parakeet_ultra_q40",
+            "pack_id": "pl_parakeet",
             "lang_id": "pl"
         },
         {
@@ -8681,7 +8735,8 @@
                 "name": "Creative Commons Attribution 4.0 International",
                 "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
                 "accept_required": false
-            }
+            },
+            "pack_id": "da_parakeet"
         },
         {
             "name": "Svenska (KlangAI Parakeet Pianissimo)",
@@ -8700,7 +8755,8 @@
                 "name": "Creative Commons Attribution 4.0 International",
                 "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
                 "accept_required": false
-            }
+            },
+            "pack_id": "sv_parakeet"
         },
         {
             "name": "Deutsch (Parakeet Medical)",
@@ -8719,7 +8775,8 @@
                 "name": "Creative Commons Attribution 4.0 International",
                 "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
                 "accept_required": false
-            }
+            },
+            "pack_id": "de_parakeet"
         },
         {
             "name": "Eesti (Parakeet fine-tuned Estonian)",
@@ -8738,7 +8795,8 @@
                 "name": "Creative Commons Attribution 4.0 International",
                 "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
                 "accept_required": false
-            }
+            },
+            "pack_id": "et_parakeet"
         },
         {
             "name": "Polski (Parakeet fine-tuned Polish)",
@@ -8757,7 +8815,8 @@
                 "name": "Creative Commons Attribution 4.0 International",
                 "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
                 "accept_required": false
-            }
+            },
+            "pack_id": "pl_parakeet"
         },
         {
             "name": "Nederlands (Parakeet fine-tuned Dutch)",
@@ -8776,7 +8835,8 @@
                 "name": "Creative Commons Attribution 4.0 International",
                 "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
                 "accept_required": false
-            }
+            },
+            "pack_id": "nl_parakeet"
         },
         {
             "name": "Slovenščina (Parakeet fine-tuned Slovenian)",
@@ -8795,7 +8855,8 @@
                 "name": "Creative Commons Attribution 4.0 International",
                 "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
                 "accept_required": false
-            }
+            },
+            "pack_id": "sl_parakeet"
         },
         {
             "name": "Lietuvių (Parakeet Kmynas)",
@@ -8814,7 +8875,8 @@
                 "name": "Creative Commons Attribution 4.0 International",
                 "url": "https://creativecommons.org/licenses/by/4.0/legalcode.txt",
                 "accept_required": false
-            }
+            },
+            "pack_id": "lt_parakeet"
         },
         {
             "name": "Multilingual (Qwen3-ASR 0.6B)",
@@ -40560,6 +40622,162 @@
             "name": "Polski (WhisperSpeech)",
             "id": "pl_whisperspeech",
             "engine": "tts_whisperspeech",
+            "lang_id": "pl"
+        },
+        {
+            "name": "Auto (Parakeet)",
+            "id": "auto_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "auto"
+        },
+        {
+            "name": "English (Parakeet)",
+            "id": "en_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "en"
+        },
+        {
+            "name": "Español (Parakeet)",
+            "id": "es_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "es"
+        },
+        {
+            "name": "Italiano (Parakeet)",
+            "id": "it_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "it"
+        },
+        {
+            "name": "Português (Parakeet)",
+            "id": "pt_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "pt"
+        },
+        {
+            "name": "Deutsch (Parakeet)",
+            "id": "de_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "de"
+        },
+        {
+            "name": "Русский (Parakeet)",
+            "id": "ru_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "ru"
+        },
+        {
+            "name": "Nederlands (Parakeet)",
+            "id": "nl_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "nl"
+        },
+        {
+            "name": "Français (Parakeet)",
+            "id": "fr_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "fr"
+        },
+        {
+            "name": "Svenska (Parakeet)",
+            "id": "sv_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "sv"
+        },
+        {
+            "name": "Українська (Parakeet)",
+            "id": "uk_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "uk"
+        },
+        {
+            "name": "Suomi (Parakeet)",
+            "id": "fi_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "fi"
+        },
+        {
+            "name": "Čeština (Parakeet)",
+            "id": "cs_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "cs"
+        },
+        {
+            "name": "Slovenčina (Parakeet)",
+            "id": "sk_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "sk"
+        },
+        {
+            "name": "Ελληνικά (Parakeet)",
+            "id": "el_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "el"
+        },
+        {
+            "name": "Hrvatski (Parakeet)",
+            "id": "hr_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "hr"
+        },
+        {
+            "name": "Български (Parakeet)",
+            "id": "bg_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "bg"
+        },
+        {
+            "name": "Română (Parakeet)",
+            "id": "ro_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "ro"
+        },
+        {
+            "name": "Slovenščina (Parakeet)",
+            "id": "sl_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "sl"
+        },
+        {
+            "name": "Magyar (Parakeet)",
+            "id": "hu_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "hu"
+        },
+        {
+            "name": "Dansk (Parakeet)",
+            "id": "da_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "da"
+        },
+        {
+            "name": "Eesti (Parakeet)",
+            "id": "et_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "et"
+        },
+        {
+            "name": "Lietuvių (Parakeet)",
+            "id": "lt_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "lt"
+        },
+        {
+            "name": "Latviešu (Parakeet)",
+            "id": "lv_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "lv"
+        },
+        {
+            "name": "Malti (Parakeet)",
+            "id": "mt_parakeet",
+            "engine": "stt_parakeet",
+            "lang_id": "mt"
+        },
+        {
+            "name": "Polski (Parakeet)",
+            "id": "pl_parakeet",
+            "engine": "stt_parakeet",
             "lang_id": "pl"
         }
     ]
