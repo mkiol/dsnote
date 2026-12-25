@@ -204,6 +204,7 @@ class models_manager : public QObject, public singleton<models_manager> {
     std::vector<model_t> available_models() const;
     std::vector<model_t> models(const QString& lang_id,
                                 const QString& pack_id) const;
+    std::vector<model_t> missing_models() const;
     std::vector<lang_t> langs() const;
     std::unordered_map<QString, lang_basic_t> langs_map() const;
     std::unordered_map<QString, lang_basic_t> available_langs_map() const;
@@ -220,7 +221,8 @@ class models_manager : public QObject, public singleton<models_manager> {
     double model_download_progress(const QString& id) const;
     void set_default_model_for_lang(const QString& model_id);
     void generate_checksums();
-    void update_models_using_availability(models_availability_t availability);
+    void update_models_using_availability(
+        const models_availability_t& availability);
     static void reset_models();
 
    signals:
@@ -229,6 +231,7 @@ class models_manager : public QObject, public singleton<models_manager> {
     void download_started(const QString& id);
     void download_error(const QString& id);
     void models_changed();
+    void missing_models_found();
     void busy_changed();
     void generate_next_checksum_request();
 
@@ -246,7 +249,7 @@ class models_manager : public QObject, public singleton<models_manager> {
         zip,
         zipall,
         dir,
-        dirgz
+        dirgz,
     };
     friend QDebug operator<<(QDebug d, comp_type comp_type);
 
@@ -340,6 +343,15 @@ class models_manager : public QObject, public singleton<models_manager> {
     using packs_t = std::unordered_map<QString, pack_t>;
     using langs_of_role_t = std::unordered_map<model_role_t, std::set<QString>>;
 
+    struct extract_models_result_t {
+        models_t models;
+
+        // models enabled but weights are missing
+        std::vector<QString> missing_model_ids;
+        // models that were enabled but doesn't exist any more
+        std::vector<QString> removed_model_ids;
+    };
+
     models_t m_models;
     langs_t m_langs;
     packs_t m_packs;
@@ -360,7 +372,8 @@ class models_manager : public QObject, public singleton<models_manager> {
     static QLatin1String comp_type_str(comp_type type);
     bool parse_models_file_might_reset();
     static void parse_models_file(
-        bool reset, langs_t* langs, packs_t* packs, models_t* models,
+        bool reset, langs_t* langs, packs_t* packs,
+        extract_models_result_t* extract_models_result,
         std::optional<models_availability_t> models_availability);
     static QString file_name_from_id(const QString& id, model_engine_t engine);
     static QString sup_file_name_from_id(const QString& id,
@@ -380,11 +393,11 @@ class models_manager : public QObject, public singleton<models_manager> {
                          const QString& checksum_2,
                          const QString& path_in_archive_2, comp_type comp,
                          int parts);
-    static auto extract_models(
+    static extract_models_result_t extract_models(
         const QJsonArray& models_jarray, const packs_t& packs,
         std::optional<models_availability_t> models_availability);
-    static auto extract_langs(const QJsonArray& langs_jarray);
-    static auto extract_packs(const QJsonArray& packs_jarray);
+    static langs_t extract_langs(const QJsonArray& langs_jarray);
+    static packs_t extract_packs(const QJsonArray& packs_jarray);
     static comp_type str2comp(const QString& str);
     static QString download_filename(QString filename, comp_type comp,
                                      int part = -1, const QUrl& url = {});
@@ -428,7 +441,7 @@ class models_manager : public QObject, public singleton<models_manager> {
     static void extract_sup_models(const QString& model_id,
                                    const QJsonObject& model_obj,
                                    std::vector<sup_model_t>& sup_models);
-    void update_models_using_availability_internal();
+    /*has missing models=*/bool update_models_using_availability_internal();
     static void update_dl_multi(models_t& models);
     static void update_dl_off(models_t& models);
     static void update_url_hash(priv_model_t& model);

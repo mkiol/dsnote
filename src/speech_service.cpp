@@ -294,43 +294,31 @@ speech_service::speech_service(QObject *parent)
             &speech_service::handle_stt_intermediate_text_decoded_partial,
             Qt::QueuedConnection);
     connect(this, &speech_service::sentence_timeout, this,
-            static_cast<void (speech_service::*)(int)>(
-                &speech_service::handle_stt_sentence_timeout),
+            (&speech_service::handle_stt_sentence_timeout),
             Qt::QueuedConnection);
     connect(this, &speech_service::stt_engine_eof, this,
-            static_cast<void (speech_service::*)(int)>(
-                &speech_service::handle_stt_engine_eof),
-            Qt::QueuedConnection);
+            (&speech_service::handle_stt_engine_eof), Qt::QueuedConnection);
     connect(this, &speech_service::stt_engine_error, this,
-            static_cast<void (speech_service::*)(int)>(
-                &speech_service::handle_stt_engine_error),
-            Qt::QueuedConnection);
+            (&speech_service::handle_stt_engine_error), Qt::QueuedConnection);
     connect(this, &speech_service::stt_engine_stopped, this,
-            static_cast<void (speech_service::*)(int)>(
-                &speech_service::handle_stt_engine_stopped),
-            Qt::QueuedConnection);
+            (&speech_service::handle_stt_engine_stopped), Qt::QueuedConnection);
     connect(this, &speech_service::stt_engine_stopping, this,
-            static_cast<void (speech_service::*)(int)>(
-                &speech_service::handle_stt_engine_stopping),
+            (&speech_service::handle_stt_engine_stopping),
             Qt::QueuedConnection);
     connect(this, &speech_service::stt_engine_state_changed, this,
             &speech_service::handle_stt_engine_state_changed,
             Qt::QueuedConnection);
     connect(this, &speech_service::tts_engine_error, this,
-            static_cast<void (speech_service::*)(int)>(
-                &speech_service::handle_tts_engine_error),
-            Qt::QueuedConnection);
+            (&speech_service::handle_tts_engine_error), Qt::QueuedConnection);
     connect(this, &speech_service::text_repair_engine_error, this,
-            static_cast<void (speech_service::*)(int)>(
-                &speech_service::handle_text_repair_engine_error),
+            (&speech_service::handle_text_repair_engine_error),
             Qt::QueuedConnection);
     connect(this, &speech_service::mnt_engine_error, this,
             static_cast<void (speech_service::*)(mnt_engine::error_t, int)>(
                 &speech_service::handle_mnt_engine_error),
             Qt::QueuedConnection);
     connect(this, &speech_service::mnt_engine_translate_progress_changed, this,
-            static_cast<void (speech_service::*)(int)>(
-                &speech_service::handle_mnt_progress_changed),
+            (&speech_service::handle_mnt_progress_changed),
             Qt::QueuedConnection);
     connect(this, &speech_service::mnt_engine_state_changed, this,
             &speech_service::handle_mnt_engine_state_changed,
@@ -1741,7 +1729,8 @@ QString speech_service::restart_stt_engine(speech_mode_t speech_mode,
             config.lib_dir = find_ggml_backend_dir().toStdString();
         }
 #ifdef USE_PY
-        if (model_config->stt->engine == models_manager::model_engine_t::stt_fasterwhisper) {
+        if (model_config->stt->engine ==
+            models_manager::model_engine_t::stt_fasterwhisper) {
             ENGINE_OPTS(fasterwhisper)
         }
         if (model_config->stt->engine ==
@@ -3775,8 +3764,8 @@ QVariantMap speech_service::features_availability() {
                                    QVariantList{ma.stt_vosk, "Vosk STT"});
 
     ma.tts_espeak_mbrola = !QStandardPaths::findExecutable("mbrola").isEmpty();
-    m_features_availability.insert("espeak-mbrola-tts",
-                                   QVariantList{ma.tts_espeak_mbrola, "MBROLA TTS"});
+    m_features_availability.insert(
+        "espeak-mbrola-tts", QVariantList{ma.tts_espeak_mbrola, "MBROLA TTS"});
 
     /* model types always enabled */
     ma.stt_april = true;

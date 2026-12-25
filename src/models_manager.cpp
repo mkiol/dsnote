@@ -33,6 +33,7 @@
 #include <set>
 #include <string>
 #include <thread>
+#include <unordered_set>
 #include <utility>
 #include <vector>
 
@@ -414,30 +415,31 @@ std::vector<models_manager::model_t> models_manager::models(
                       }
 
                       list.push_back(model_t{
-                          /*id=*/pair.first,
-                          /*engine=*/model.engine,
-                          /*lang_id=*/model.lang_id,
-                          /*lang_code=*/model.lang_code,
-                          /*name=*/model.name,
-                          /*model_file=*/model.file_name,
-                          /*sup_files=*/sup_model_files(model.sup_models),
-                          /*pack_id=*/{},
-                          /*pack_count=*/{},
-                          /*pack_available_count=*/{},
-                          /*info=*/model.info,
-                          /*speaker=*/model.speaker,
-                          /*trg_lang_id=*/model.trg_lang_id,
-                          /*score=*/model.score,
-                          /*options=*/model.options,
-                          /*license=*/model.license,
-                          /*download_info=*/make_download_info(model),
-                          /*default_for_lang=*/model.default_for_lang,
-                          /*available=*/model.available,
-                          /*dl_multi=*/model.dl_multi,
-                          /*dl_off=*/model.dl_off,
-                          /*features=*/model.features,
-                          /*downloading=*/model.downloading,
-                          /*download_progress=*/model.download_progress});
+                          .id = pair.first,
+                          .engine = model.engine,
+                          .lang_id = model.lang_id,
+                          .lang_code = model.lang_code,
+                          .name = model.name,
+                          .model_file = model.file_name,
+                          .sup_files = sup_model_files(model.sup_models),
+                          .pack_id = {},
+                          .pack_count = {},
+                          .pack_available_count = {},
+                          .info = model.info,
+                          .speaker = model.speaker,
+                          .trg_lang_id = model.trg_lang_id,
+                          .score = model.score,
+                          .options = model.options,
+                          .license = model.license,
+                          .download_info = make_download_info(model),
+                          .default_for_lang = model.default_for_lang,
+                          .available = model.available,
+                          .dl_multi = model.dl_multi,
+                          .dl_off = model.dl_off,
+                          .features = model.features,
+                          .downloading = model.downloading,
+                          .download_progress = model.download_progress,
+                      });
                   });
 
     if (pack_id.isEmpty()) {
@@ -448,33 +450,35 @@ std::vector<models_manager::model_t> models_manager::models(
                               return;
                           }
                           if (pack.disabled || pack.hidden ||
-                              pack_status_map.count(pair.first) == 0) {
+                              !pack_status_map.contains(pair.first)) {
                               return;
                           }
-                          list.push_back(model_t{/*id=*/pair.first,
-                                                 /*engine=*/pack.engine,
-                                                 /*lang_id=*/pack.lang_id,
-                                                 /*lang_code=*/{},
-                                                 /*name=*/pack.name,
-                                                 /*model_file=*/{},
-                                                 /*sup_files=*/{},
-                                                 /*pack_id=*/pair.first,
-                                                 /*pack_count=*/0,
-                                                 /*pack_available_count=*/0,
-                                                 /*info=*/{},
-                                                 /*speaker=*/{},
-                                                 /*trg_lang_id=*/{},
-                                                 /*score=*/pack.score,
-                                                 /*options=*/{},
-                                                 /*license=*/{},
-                                                 /*download_info=*/{},
-                                                 /*default_for_lang=*/{},
-                                                 /*available=*/{},
-                                                 /*dl_multi=*/{},
-                                                 /*dl_off=*/{},
-                                                 /*features=*/pack.features,
-                                                 /*downloading=*/{},
-                                                 /*download_progress=*/{}});
+                          list.push_back(model_t{
+                              .id = pair.first,
+                              .engine = pack.engine,
+                              .lang_id = pack.lang_id,
+                              .lang_code = {},
+                              .name = pack.name,
+                              .model_file = {},
+                              .sup_files = {},
+                              .pack_id = pair.first,
+                              .pack_count = 0,
+                              .pack_available_count = 0,
+                              .info = {},
+                              .speaker = {},
+                              .trg_lang_id = {},
+                              .score = pack.score,
+                              .options = {},
+                              .license = {},
+                              .download_info = {},
+                              .default_for_lang = {},
+                              .available = {},
+                              .dl_multi = {},
+                              .dl_off = {},
+                              .features = pack.features,
+                              .downloading = {},
+                              .download_progress = {},
+                          });
                       });
     }
 
@@ -495,6 +499,58 @@ std::vector<models_manager::model_t> models_manager::models(
 
         if (ra != rb) return ra < rb;
         if (a.score != b.score) return a.score > b.score;
+        return QString::compare(a.id, b.id, Qt::CaseInsensitive) < 0;
+    });
+
+    return list;
+}
+
+std::vector<models_manager::model_t> models_manager::missing_models() const {
+    std::vector<model_t> list;
+
+    // make set for better performace
+    auto enabled_models = [] {
+        auto models = settings::instance()->enabled_models();
+        return std::unordered_set<QString>(
+            std::make_move_iterator(models.begin()),
+            std::make_move_iterator(models.end()));
+    }();
+
+    QDir dir{settings::instance()->models_dir()};
+
+    for (const auto& [id, model] : m_models) {
+        auto model_file = dir.filePath(model.file_name);
+        if (!model.disabled && !model.hidden && !model.exists &&
+            !model.available && enabled_models.contains(id)) {
+            list.push_back({
+                .id = id,
+                .engine = model.engine,
+                .lang_id = model.lang_id,
+                .lang_code = model.lang_code,
+                .name = model.name,
+                .model_file = model_file,
+                .sup_files = sup_model_files(model.sup_models),
+                .pack_id = model.pack_id,
+                .pack_count = 0,
+                .pack_available_count = 0,
+                .info = model.info,
+                .speaker = model.speaker,
+                .trg_lang_id = model.trg_lang_id,
+                .score = model.score,
+                .options = model.options,
+                .license = model.license,
+                .default_for_lang = model.default_for_lang,
+                .available = model.available,
+                .dl_multi = model.dl_multi,
+                .dl_off = model.dl_off,
+                .features = model.features,
+                .downloading = model.downloading,
+                .download_progress = model.download_progress,
+            });
+        }
+    }
+
+    std::sort(list.begin(), list.end(), [](const auto& a, const auto& b) {
         return QString::compare(a.id, b.id, Qt::CaseInsensitive) < 0;
     });
 
@@ -526,7 +582,7 @@ models_manager::sup_model_file_of_role(
 long long models_manager::sup_models_total_size(
     const std::vector<sup_model_t>& sub_models) {
     return std::accumulate(
-        sub_models.cbegin(), sub_models.cend(), 0ll,
+        sub_models.cbegin(), sub_models.cend(), 0LL,
         [](long long size, const auto& model) { return size + model.size; });
 }
 
@@ -570,30 +626,30 @@ std::vector<models_manager::model_t> models_manager::available_models() const {
         auto model_file = dir.filePath(model.file_name);
         if (!model.disabled && !model.hidden && model.available &&
             QFile::exists(model_file)) {
-            list.push_back({id,
-                            model.engine,
-                            model.lang_id,
-                            model.lang_code,
-                            model.name,
-                            model_file,
-                            sup_model_files(model.sup_models),
-                            /*pack_id=*/model.pack_id,
-                            /*pack_count=*/0,
-                            /*pack_available_count=*/0,
-                            model.info,
-                            model.speaker,
-                            model.trg_lang_id,
-                            model.score,
-                            model.options,
-                            model.license,
-                            make_download_info(model),
-                            model.default_for_lang,
-                            model.available,
-                            model.dl_multi,
-                            model.dl_off,
-                            model.features,
-                            model.downloading,
-                            model.download_progress});
+            list.push_back({.id = id,
+                            .engine = model.engine,
+                            .lang_id = model.lang_id,
+                            .lang_code = model.lang_code,
+                            .name = model.name,
+                            .model_file = model_file,
+                            .sup_files = sup_model_files(model.sup_models),
+                            .pack_id = model.pack_id,
+                            .pack_count = 0,
+                            .pack_available_count = 0,
+                            .info = model.info,
+                            .speaker = model.speaker,
+                            .trg_lang_id = model.trg_lang_id,
+                            .score = model.score,
+                            .options = model.options,
+                            .license = model.license,
+                            .download_info = make_download_info(model),
+                            .default_for_lang = model.default_for_lang,
+                            .available = model.available,
+                            .dl_multi = model.dl_multi,
+                            .dl_off = model.dl_off,
+                            .features = model.features,
+                            .downloading = model.downloading,
+                            .download_progress = model.download_progress});
         }
     }
 
@@ -743,7 +799,7 @@ void models_manager::download(const QString& id, download_type type, int part,
 
     QString path, path_2, checksum, checksum_2, path_in_archive,
         path_in_archive_2;
-    comp_type comp;
+    comp_type comp = comp_type::none;
     auto next_type = download_type::none;
     size_t next_sup_idx = 0;
     const auto next_part =
@@ -875,7 +931,7 @@ void models_manager::handle_download_ready_read() {
 
     if (reply->bytesAvailable() > 0) {
         auto data = reply->readAll();
-        auto out_file = static_cast<std::ofstream*>(
+        auto* out_file = static_cast<std::ofstream*>(
             reply->property("out_file").value<void*>());
         out_file->write(data.data(), data.size());
     }
@@ -894,7 +950,11 @@ models_manager::checksum_check_t models_manager::check_checksum(
         qDebug() << "quick checksum 1:" << real_quick_checksum;
     }
 
-    return {ok, std::move(real_checksum), std::move(real_quick_checksum)};
+    return {
+        .ok = ok,
+        .real_checksum = std::move(real_checksum),
+        .real_checksum_quick = std::move(real_quick_checksum),
+    };
 }
 
 models_manager::checksum_check_t models_manager::extract_from_archive(
@@ -918,19 +978,26 @@ models_manager::checksum_check_t models_manager::extract_from_archive(
     check_2.ok = true;
 
     if (!path_in_archive_2.isEmpty() && !out_path_2.isEmpty()) {
-        comp_tools::archive_decode(
-            archive_path, archive_type,
-            {{},
-             {{path_in_archive, out_path}, {path_in_archive_2, out_path_2}}},
-            true);
+        comp_tools::archive_decode(archive_path, archive_type,
+                                   {
+                                       .out_dir = {},
+                                       .files =
+                                           {
+                                               {path_in_archive, out_path},
+                                               {path_in_archive_2, out_path_2},
+                                           },
+                                   },
+                                   true);
 
         check_2 = check_checksum(out_path_2, checksum_2);
     } else if (!path_in_archive.isEmpty() && !out_path.isEmpty()) {
-        comp_tools::archive_decode(archive_path, archive_type,
-                                   {{}, {{path_in_archive, out_path}}},
-                                   comp != comp_type::zipall);
+        comp_tools::archive_decode(
+            archive_path, archive_type,
+            {.out_dir = {}, .files = {{path_in_archive, out_path}}},
+            comp != comp_type::zipall);
     } else {
-        comp_tools::archive_decode(archive_path, archive_type, {out_path, {}},
+        comp_tools::archive_decode(archive_path, archive_type,
+                                   {.out_dir = out_path, .files = {}},
                                    comp != comp_type::zipall);
     }
 
@@ -1382,7 +1449,8 @@ QString models_manager::download_filename(QString filename, comp_type comp,
     return filename;
 }
 
-auto models_manager::extract_langs(const QJsonArray& langs_jarray) {
+models_manager::langs_t models_manager::extract_langs(
+    const QJsonArray& langs_jarray) {
     langs_t langs;
 
     for (const auto& ele : langs_jarray) {
@@ -1394,7 +1462,7 @@ auto models_manager::extract_langs(const QJsonArray& langs_jarray) {
             continue;
         }
 
-        if (langs.find(lang_id) != langs.end()) {
+        if (langs.contains(lang_id)) {
             qWarning() << "duplicate lang id:" << lang_id;
             continue;
         }
@@ -1431,7 +1499,8 @@ auto models_manager::extract_langs(const QJsonArray& langs_jarray) {
     return langs;
 }
 
-auto models_manager::extract_packs(const QJsonArray& packs_jarray) {
+models_manager::packs_t models_manager::extract_packs(
+    const QJsonArray& packs_jarray) {
     packs_t packs;
 
     for (const auto& ele : packs_jarray) {
@@ -1450,7 +1519,7 @@ auto models_manager::extract_packs(const QJsonArray& packs_jarray) {
         if (!engine_opt) {
             continue;
         }
-        pack.engine = std::move(engine_opt.value());
+        pack.engine = engine_opt.value();
 
         pack.lang_id = obj.value(QLatin1String{"lang_id"}).toString();
         if (pack.lang_id.isEmpty()) {
@@ -1491,14 +1560,14 @@ auto models_manager::extract_packs(const QJsonArray& packs_jarray) {
 
 void models_manager::remove_empty_langs(langs_t& langs,
                                         const models_t& models) {
-    std::set<QString> existing_langs;
+    std::unordered_set<QString> existing_langs;
     for (const auto& [_, model] : models) {
         if (!model.hidden) existing_langs.insert(model.lang_id);
     }
 
     auto it = langs.begin();
     while (it != langs.end()) {
-        if (existing_langs.count(it->first) == 0)
+        if (!existing_langs.contains(it->first))
             it = langs.erase(it);
         else
             ++it;
@@ -1895,11 +1964,13 @@ static QString merge_options(QString opts_1, const QString& opts_2) {
     return opts_1;
 }
 
-auto models_manager::extract_models(
+models_manager::extract_models_result_t models_manager::extract_models(
     const QJsonArray& models_jarray, const packs_t& packs,
     std::optional<models_availability_t> models_availability) {
-    models_t models;
-
+    extract_models_result_t result;
+    auto& models = result.models;
+    auto& missing_models = result.missing_model_ids;
+    auto& removed_models = result.removed_model_ids;
     auto enabled_models = settings::instance()->enabled_models();
 
     QDir dir{settings::instance()->models_dir()};
@@ -1913,7 +1984,7 @@ auto models_manager::extract_models(
             continue;
         }
 
-        if (models.count(model_id) > 0) {
+        if (models.contains(model_id)) {
             qWarning() << "duplicate model id in lang models file:" << model_id;
             continue;
         }
@@ -1951,7 +2022,7 @@ auto models_manager::extract_models(
             if (!engine_opt) {
                 continue;
             }
-            engine = std::move(engine_opt.value());
+            engine = engine_opt.value();
 
             if (speaker.isEmpty() && engine == model_engine_t::tts_espeak)
                 speaker = lang_id;
@@ -2005,7 +2076,7 @@ auto models_manager::extract_models(
                 add_implicit_feature_flags(model_id, engine, score, features);
 
             recommended_model = obj.value("recommended_model").toString();
-        } else if (models.count(model_alias_of) > 0) {
+        } else if (models.contains(model_alias_of)) {
             const auto& alias = models.at(model_alias_of);
             engine = alias.engine;
             if (pack_id.isEmpty()) {
@@ -2232,8 +2303,10 @@ auto models_manager::extract_models(
         if (model.exists) {
             model.available = model_is_enabled;
         } else {
-            if (model_is_enabled) enabled_models.removeAll(model_id);
-            if (is_default_model_for_lang) {
+            if (model_is_enabled) {
+                missing_models.push_back(model_id);
+            }
+            if (!model_is_enabled && is_default_model_for_lang) {
                 switch (role_of_engine(engine)) {
                     case model_role_t::stt:
                         settings::instance()->set_default_stt_model_for_lang(
@@ -2255,9 +2328,20 @@ auto models_manager::extract_models(
         models.emplace(model_id, std::move(model));
     }
 
+    // remove models that don't exist any more
+    auto it = enabled_models.begin();
+    while (it != enabled_models.end()) {
+        if (models.contains(*it)) {
+            ++it;
+        } else {
+            removed_models.push_back(*it);
+            it = enabled_models.erase(it);
+        }
+    }
+
     settings::instance()->set_enabled_models(enabled_models);
 
-    return models;
+    return result;
 }
 
 void models_manager::add_astrunc_model_options(priv_model_t& model) {
@@ -2414,20 +2498,42 @@ bool models_manager::parse_models_file_might_reset() {
     if (m_thread.joinable()) m_thread.join();
 
     m_thread = std::thread{[this, models_availability = m_models_availability] {
+        extract_models_result_t extract_models_result;
         do {
             m_pending_reload = false;
-            parse_models_file(false, &m_langs, &m_packs, &m_models,
+            parse_models_file(false, &m_langs, &m_packs, &extract_models_result,
                               models_availability);
-            update_dl_multi(m_models);
-            m_langs_of_role = make_langs_of_role(m_models);
+            update_dl_multi(extract_models_result.models);
+            m_langs_of_role = make_langs_of_role(extract_models_result.models);
         } while (m_pending_reload);
 
-        if (m_models_availability && !models_availability)
-            update_models_using_availability_internal();
+        m_models = std::move(extract_models_result.models);
+
+        bool has_missing_models =
+            !extract_models_result.missing_model_ids.empty();
+
+        if (m_models_availability && !models_availability) {
+            has_missing_models = update_models_using_availability_internal();
+        }
 
         qDebug() << "models changed";
+
         update_counts();
         emit models_changed();
+
+        if (!extract_models_result.missing_model_ids.empty()) {
+            qDebug() << "found missing but enabled models:"
+                     << extract_models_result.missing_model_ids;
+        }
+        if (!extract_models_result.removed_model_ids.empty()) {
+            qDebug() << "found removed but enabled models:"
+                     << extract_models_result.removed_model_ids;
+        }
+
+        if (has_missing_models) {
+            emit missing_models_found();
+        }
+
         m_busy_value.store(false);
         emit busy_changed();
     }};
@@ -2446,7 +2552,8 @@ void models_manager::reset_models() {
 }
 
 void models_manager::parse_models_file(
-    bool reset, langs_t* langs, packs_t* packs, models_t* models,
+    bool reset, langs_t* langs, packs_t* packs,
+    extract_models_result_t* extract_models_result,
     std::optional<models_availability_t> models_availability) {
     const auto models_file_path =
         QDir{QStandardPaths::writableLocation(QStandardPaths::AppDataLocation)}
@@ -2460,13 +2567,13 @@ void models_manager::parse_models_file(
 
         QJsonParseError err;
         auto json = QJsonDocument::fromJson(
-            QByteArray::fromRawData(&buff[0], buff.size()), &err);
+            QByteArray::fromRawData(buff.data(), buff.size()), &err);
         if (err.error != QJsonParseError::NoError) {
             qWarning() << "error parsing json:" << err.errorString();
             input.close();
             if (!reset) {
                 init_config();
-                parse_models_file(true, langs, packs, models,
+                parse_models_file(true, langs, packs, extract_models_result,
                                   models_availability);
             }
         } else {
@@ -2485,7 +2592,7 @@ void models_manager::parse_models_file(
                 input.close();
                 if (!reset) {
                     init_config();
-                    parse_models_file(true, langs, packs, models,
+                    parse_models_file(true, langs, packs, extract_models_result,
                                       models_availability);
                 }
             } else {
@@ -2493,11 +2600,11 @@ void models_manager::parse_models_file(
                     json.object().value(QStringLiteral("langs")).toArray());
                 *packs = extract_packs(
                     json.object().value(QStringLiteral("packs")).toArray());
-                *models = extract_models(
+                *extract_models_result = extract_models(
                     json.object().value(QStringLiteral("models")).toArray(),
                     *packs, models_availability);
 
-                remove_empty_langs(*langs, *models);
+                remove_empty_langs(*langs, extract_models_result->models);
             }
         }
     } else {
@@ -2587,13 +2694,13 @@ void models_manager::generate_next_checksum() {
 
 void models_manager::handle_download_model_finished(
     const QString& id, [[maybe_unused]] bool download_not_needed) {
-    if (m_models.count(id) == 0) return;
+    if (!m_models.contains(id)) return;
 
     const auto& model = m_models.at(id);
 
     if (model.recommended_model.isEmpty()) return;
 
-    if (m_models.count(model.recommended_model) == 0) {
+    if (!m_models.contains(model.recommended_model)) {
         qWarning() << "recommended model missing:" << model.recommended_model;
         return;
     }
@@ -2674,81 +2781,103 @@ void models_manager::handle_generate_checksum(const checksum_check_t& check) {
     }
 }
 
-void models_manager::update_models_using_availability_internal() {
+bool models_manager::update_models_using_availability_internal() {
     qDebug() << "updating model using availability internal";
 
+    // make set for better performace
+    auto enabled_models = [] {
+        auto models = settings::instance()->enabled_models();
+        return std::unordered_set<QString>(
+            std::make_move_iterator(models.begin()),
+            std::make_move_iterator(models.end()));
+    }();
+
+    bool has_missing_models = false;
+
     std::for_each(m_models.begin(), m_models.end(), [&](auto& pair) {
-#define X(_name, _role, ...)                                               \
-    if (!m_models_availability->ENGINE_TYPE(_name, _role) &&               \
-        pair.second.engine == model_engine_t::ENGINE_TYPE(_name, _role)) { \
-        pair.second.disabled = true;                                       \
-        return;                                                            \
+        auto& model = pair.second;
+#define X(_name, _role, ...)                                         \
+    if (!m_models_availability->ENGINE_TYPE(_name, _role) &&         \
+        model.engine == model_engine_t::ENGINE_TYPE(_name, _role)) { \
+        model.disabled = true;                                       \
+        return;                                                      \
     }
         ENGINE_TABLE
 #undef X
 #ifdef USE_PY
-        if (pair.second.engine == model_engine_t::tts_kokoro) {
+        if (model.engine == model_engine_t::tts_kokoro) {
             if (!m_models_availability->tts_kokoro ||
                 (!m_models_availability->tts_kokoro_ja &&
-                 pair.second.lang_id == "ja") ||
+                 model.lang_id == "ja") ||
                 (!m_models_availability->tts_kokoro_zh &&
-                 pair.second.lang_id == "zh")) {
-                pair.second.disabled = true;
+                 model.lang_id == "zh")) {
+                model.disabled = true;
                 return;
             }
         }
-        if (pair.second.engine == model_engine_t::tts_mimic3) {
+        if (model.engine == model_engine_t::tts_mimic3) {
             if (!m_models_availability->tts_mimic3 ||
                 (!m_models_availability->tts_mimic3_de &&
-                 pair.second.lang_id == "de") ||
+                 model.lang_id == "de") ||
                 (!m_models_availability->tts_mimic3_es &&
-                 pair.second.lang_id == "es") ||
+                 model.lang_id == "es") ||
                 (!m_models_availability->tts_mimic3_fr &&
-                 pair.second.lang_id == "fr") ||
+                 model.lang_id == "fr") ||
                 (!m_models_availability->tts_mimic3_it &&
-                 pair.second.lang_id == "it") ||
+                 model.lang_id == "it") ||
                 (!m_models_availability->tts_mimic3_ru &&
-                 pair.second.lang_id == "ru") ||
+                 model.lang_id == "ru") ||
                 (!m_models_availability->tts_mimic3_sw &&
-                 pair.second.lang_id == "sw") ||
+                 model.lang_id == "sw") ||
                 (!m_models_availability->tts_mimic3_fa &&
-                 pair.second.lang_id == "fa") ||
+                 model.lang_id == "fa") ||
                 (!m_models_availability->tts_mimic3_nl &&
-                 pair.second.lang_id == "nl")) {
-                pair.second.disabled = true;
+                 model.lang_id == "nl")) {
+                model.disabled = true;
                 return;
             }
         }
 #endif
-        if (!m_models_availability->option_r &&
-            pair.second.options.contains('r')) {
-            pair.second.disabled = true;
+        if (!m_models_availability->option_r && model.options.contains('r')) {
+            model.disabled = true;
             return;
         }
         if (!m_models_availability->tts_espeak_mbrola &&
-            pair.second.engine == model_engine_t::tts_espeak &&
-            pair.second.speaker.startsWith("mb-")) {
-            pair.second.disabled = true;
+            model.engine == model_engine_t::tts_espeak &&
+            model.speaker.startsWith("mb-")) {
+            model.disabled = true;
             return;
+        }
+
+        // detect missing model
+        if (!has_missing_models && !model.disabled && !model.hidden &&
+            !model.exists && !model.available &&
+            enabled_models.contains(pair.first)) {
+            has_missing_models = true;
         }
     });
 
     remove_empty_langs(m_langs, m_models);
+
+    return has_missing_models;
 }
 
 void models_manager::update_models_using_availability(
-    models_availability_t availability) {
+    const models_availability_t& availability) {
     qDebug() << "updating models using availability:" << availability;
 
     m_models_availability = availability;
 
     if (busy()) return;
 
-    update_models_using_availability_internal();
+    auto has_missing_models = update_models_using_availability_internal();
 
     update_counts();
 
     emit models_changed();
+    if (has_missing_models) {
+        emit missing_models_found();
+    }
 }
 
 void models_manager::update_counts() {

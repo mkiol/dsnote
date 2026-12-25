@@ -221,6 +221,7 @@ class speech_service : public QObject, public singleton<speech_service> {
 
    signals:
     void models_changed();
+    void missing_models_found();
     void model_download_progress(const QString &id, double progress);
     void task_state_changed();
     void listening_state_changed();
