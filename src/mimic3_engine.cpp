@@ -39,10 +39,12 @@ void mimic3_engine::stop() {
     if (m_tts) {
         auto task = py_executor::instance()->execute([&]() {
             try {
-                m_tts->attr("_loaded_voices")["lang/model"]
-                    .attr("_SHARED_MODELS")
-                    .attr("clear")();
-                m_tts.reset();
+                if (m_tts) {
+                    m_tts->attr("_loaded_voices")["lang/model"]
+                        .attr("_SHARED_MODELS")
+                        .attr("clear")();
+                    m_tts.reset();
+                }
 
                 // release mem
                 py::module_::import("gc").attr("collect")();

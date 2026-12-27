@@ -41,8 +41,10 @@ void fasterwhisper_engine::stop() {
 
     auto task = py_executor::instance()->execute([&]() {
         try {
-            m_model->attr("model").attr("unload_model")();
-            m_model.reset();
+            if (m_model) {
+                m_model->attr("model").attr("unload_model")();
+                m_model.reset();
+            }
 
             // release mem
             py::module_::import("gc").attr("collect")();
@@ -159,8 +161,7 @@ void fasterwhisper_engine::create_model() {
     });
 
     if (!task || !std::any_cast<bool>(task->get())) {
-        LOGE("failed to create fasterwhisper model");
-        throw std::runtime_error{"failed to create fasterwhisper model"};
+        LOGF("failed to create fasterwhisper model");
     }
 
     LOGD("fasterwhisper model created");
@@ -295,7 +296,8 @@ void fasterwhisper_engine::decode_speech(const f32_buf_t& buf) {
             std::ostringstream os;
 
             bool subrip = m_config.text_format == text_format_t::subrip;
-            bool inline_ts = m_config.text_format == text_format_t::inline_timestamp;
+            bool inline_ts =
+                m_config.text_format == text_format_t::inline_timestamp;
 
             std::vector<text_tools::segment_t> inline_segments;
 
