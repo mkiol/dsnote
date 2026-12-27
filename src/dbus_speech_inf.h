@@ -167,6 +167,12 @@ public Q_SLOTS: // METHODS
         return asyncCallWithArgumentList(QStringLiteral("GetClientSetting"), argumentList);
     }
 
+    inline QDBusPendingReply<QVariantList> GetMissingModels()
+    {
+        QList<QVariant> argumentList;
+        return asyncCallWithArgumentList(QStringLiteral("GetMissingModels"), argumentList);
+    }
+
     inline QDBusPendingReply<QVariantList> GetModels(int type, const QString &lang)
     {
         QList<QVariant> argumentList;

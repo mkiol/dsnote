@@ -33,6 +33,7 @@
 #include "logger.hpp"
 #include "media_compressor.hpp"
 #include "mic_source.h"
+#include "models_manager.h"
 #include "module_tools.hpp"
 #include "parakeet_engine.hpp"
 #include "piper_engine.hpp"
@@ -5412,6 +5413,40 @@ void speech_service::log_task(const char *msg, int task_id) const {
                        << msg;
 }
 
+QVariantList speech_service::missing_models() const {
+    QVariantList models;
+    if (models_manager::instance()->busy()) return models;
+
+    auto mm = models_manager::instance()->missing_models();
+    auto type_num = [](models_manager::model_engine_t engine) {
+        // 0 - STT
+        // 1 - TTS
+        // 2 - MNT
+        // 3 - Other
+        switch (models_manager::role_of_engine(engine)) {
+            case models_manager::model_role_t::stt:
+                return 0;
+            case models_manager::model_role_t::tts:
+                return 1;
+            case models_manager::model_role_t::mnt:
+                return 2;
+            case models_manager::model_role_t::ttt:
+                return 3;
+        }
+        LOGF("unknown engine role");
+    };
+    for (const auto &m : mm) {
+        models.push_back(QVariantMap{
+            {"model_id", m.id},
+            {"type", type_num(m.engine)},
+            {"lang", m.lang_id},
+            {"name", m.name},
+        });
+    }
+
+    return models;
+}
+
 // DBus
 
 int speech_service::SttStartListen(int mode, const QString &lang,
@@ -5614,6 +5649,12 @@ QVariantList speech_service::GetModels(int type, const QString &lang) {
     }
 
     return models;
+}
+
+QVariantList speech_service::GetMissingModels() {
+    qDebug() << "[dbus => service] called GetMissingModels";
+
+    return missing_models();
 }
 
 int speech_service::TttRepairText(const QString &text,

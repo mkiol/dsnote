@@ -42,9 +42,7 @@ speech_config::speech_config(QObject *parent) : QObject{parent} {
     m_pack_model.updateModel();
 }
 
-void speech_config::handle_models_changed() {
-    emit models_changed();
-}
+void speech_config::handle_models_changed() { emit models_changed(); }
 
 ModelsListModel *speech_config::models_model() { return &m_models_model; }
 
@@ -68,14 +66,17 @@ QVariantList speech_config::available_models() const {
 }
 
 void speech_config::download_model(const QString &id) {
+    qDebug() << "download model:" << id;
     models_manager::instance()->download_model(id);
 }
 
 void speech_config::cancel_model_download(const QString &id) {
+    qDebug() << "cancel download model:" << id;
     models_manager::instance()->cancel_model_download(id);
 }
 
 void speech_config::delete_model(const QString &id) {
+    qDebug() << "delete model:" << id;
     models_manager::instance()->delete_model(id);
 }
 

@@ -45,7 +45,7 @@ Dialog {
         ColumnLayout {
             id: column
 
-            width: Math.min(column.implicitWidth, root.parentWidth - root.leftPadding - root.rightPadding - 4 * appWin.padding) -
+            width: Math.min(column.implicitWidth - appWin.padding, root.parentWidth - root.leftPadding - root.rightPadding - 4 * appWin.padding) -
                     (((!root.mirrored && flick.ScrollBar.vertical.visible) ? flick.ScrollBar.vertical.width : root.rightPadding) + x)
             x: (root.mirrored && flick.ScrollBar.vertical.visible) ? flick.ScrollBar.vertical.width : 0
         }

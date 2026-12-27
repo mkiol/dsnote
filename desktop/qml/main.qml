@@ -91,21 +91,27 @@ ApplicationWindow {
     }
 
     function closeHelloDialog() {
-        if (_dialogPage && _dialogPage.objectName === "hello")
-            closeDialog()
+        if (popupLoader.item && popupLoader.item.objectName === "hello") {
+            closePopup()
+        }
     }
 
     function showWelcome() {
         if (app.busy) return
 
         if (!app.stt_configured && !app.tts_configured && !app.mnt_configured) {
-            appWin.openDialogIfNotOpen("HelloPage.qml")
+            openPopupFile("HelloPage.qml")
         } else if (APP_VERSION !== _settings.prev_app_ver) {
             _settings.prev_app_ver = APP_VERSION
-            appWin.openDialogIfNotOpen("ChangelogPage.qml")
+            openDialogIfNotOpen("ChangelogPage.qml")
         } else {
-            appWin.closeHelloDialog()
+            closeHelloDialog()
         }
+    }
+
+    function showMissingModels(models) {
+        if (app.busy) return
+        openPopupFile("MissingModelsDialog.qml", {models: models})
     }
 
     function showModelLicenseDialog(licenseId, licenseName, licenseUrl, acceptHandler) {
@@ -704,5 +710,6 @@ ApplicationWindow {
         onTts_ref_prompt_neededChanged: appWin.showRefHelpIfNeeded()
         onTts_for_in_mnt_ref_prompt_neededChanged: appWin.showRefHelpIfNeeded()
         onTts_for_out_mnt_ref_prompt_neededChanged: appWin.showRefHelpIfNeeded()
+        onMissing_models_found: (models) => appWin.showMissingModels(models)
     }
 }

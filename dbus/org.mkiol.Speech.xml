@@ -59,7 +59,7 @@
         <!--
             ListeningState:
 
-            An indicator of listening state (microphone is in use). 
+            An indicator of listening state (microphone is in use).
             Valid states: 0 = No listening, 1 = Listening
         -->
         <property name="ListeningState" type="i" access="read" />
@@ -803,6 +803,21 @@
         </method>
 
         <!--
+            GetMissingModels:
+            @models: returned an array of model objects:
+                     {"model_id:" <id>, "type:": <type>, "lang": <lang>, "name": <name>, ...}
+                     Type param is one of: 0 - STT, 1 - TTS, 3 - MNT, 4 - Other.
+
+            Missing models are models that a user explicitly enabled, but whose model files are
+            missing or invalid. Model files can become invalid if they get corrupted, or when
+            a newer version is available for download after an update.
+        -->
+        <method name="GetMissingModels">
+            <annotation name="org.qtproject.QtDBus.QtTypeName.Out0" value="QVariantList"/>
+            <arg name="models" type="aa{sv}" direction="out" />
+        </method>
+
+        <!--
             FeaturesAvailability:
             @features: returned a dict features (feature id => true/false)
         -->
@@ -881,7 +896,7 @@
             @settings: a dict of settings (setting-name => setting-value)
             @result: 0 - success, any other value - error
 
-            Updates settings on the service side. 
+            Updates settings on the service side.
             Call this method after the client app has changed settings and needs to propagate them to the service.
         -->
         <method name="UpdateSettings">

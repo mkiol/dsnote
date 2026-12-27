@@ -233,8 +233,7 @@ models_manager::models_manager(QObject* parent) : QObject{parent} {
 #endif
 
     connect(settings::instance(), &settings::models_dir_changed, this,
-            static_cast<bool (models_manager::*)()>(
-                &models_manager::parse_models_file_might_reset));
+            (&models_manager::parse_models_file_might_reset));
 
     connect(this, &models_manager::generate_next_checksum_request, this,
             &models_manager::generate_next_checksum, Qt::QueuedConnection);
@@ -260,7 +259,7 @@ models_manager::~models_manager() {
 bool models_manager::ok() const { return !m_models.empty(); }
 
 void models_manager::set_default_model_for_lang(const QString& model_id) {
-    if (m_models.count(model_id) == 0) {
+    if (!m_models.contains(model_id)) {
         qWarning() << "no model with id:" << model_id;
         return;
     }
@@ -279,7 +278,7 @@ void models_manager::set_default_model_for_lang(const QString& model_id) {
             if (auto old_default_model_id =
                     settings::instance()->default_stt_model_for_lang(
                         model.lang_id);
-                m_models.count(old_default_model_id) > 0) {
+                m_models.contains(old_default_model_id)) {
                 m_models.at(old_default_model_id).default_for_lang = false;
             }
 
@@ -290,7 +289,7 @@ void models_manager::set_default_model_for_lang(const QString& model_id) {
             if (auto old_default_model_id =
                     settings::instance()->default_tts_model_for_lang(
                         model.lang_id);
-                m_models.count(old_default_model_id) > 0) {
+                m_models.contains(old_default_model_id)) {
                 m_models.at(old_default_model_id).default_for_lang = false;
             }
 
@@ -309,7 +308,7 @@ std::unordered_map<QString, models_manager::lang_basic_t>
 models_manager::available_langs_of_role_map(model_role_t role) const {
     std::unordered_map<QString, lang_basic_t> map;
 
-    if (m_langs_of_role.count(role) == 0) return map;
+    if (!m_langs_of_role.contains(role)) return map;
 
     const auto& lang_ids = m_langs_of_role.at(role);
 
@@ -521,7 +520,8 @@ std::vector<models_manager::model_t> models_manager::missing_models() const {
     for (const auto& [id, model] : m_models) {
         auto model_file = dir.filePath(model.file_name);
         if (!model.disabled && !model.hidden && !model.exists &&
-            !model.available && enabled_models.contains(id)) {
+            !model.available && !model.downloading &&
+            enabled_models.contains(id)) {
             list.push_back({
                 .id = id,
                 .engine = model.engine,
@@ -2522,12 +2522,17 @@ bool models_manager::parse_models_file_might_reset() {
         emit models_changed();
 
         if (!extract_models_result.missing_model_ids.empty()) {
-            qDebug() << "found missing but enabled models:"
-                     << extract_models_result.missing_model_ids;
+            qWarning() << "found missing but enabled models:";
+            for (const auto& id : extract_models_result.missing_model_ids) {
+                qWarning() << " " << id;
+            }
         }
+
         if (!extract_models_result.removed_model_ids.empty()) {
-            qDebug() << "found removed but enabled models:"
-                     << extract_models_result.removed_model_ids;
+            qWarning() << "found removed but enabled models:";
+            for (const auto& id : extract_models_result.removed_model_ids) {
+                qWarning() << " " << id;
+            }
         }
 
         if (has_missing_models) {
@@ -2858,6 +2863,10 @@ bool models_manager::update_models_using_availability_internal() {
     });
 
     remove_empty_langs(m_langs, m_models);
+
+    if (has_missing_models) {
+        qDebug() << "missing models detected";
+    }
 
     return has_missing_models;
 }

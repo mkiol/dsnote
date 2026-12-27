@@ -280,6 +280,10 @@ class SpeechAdaptor: public QDBusAbstractAdaptor
 "      <arg direction=\"in\" type=\"s\" name=\"lang\"/>\n"
 "      <arg direction=\"out\" type=\"aa{sv}\" name=\"models\"/>\n"
 "    </method>\n"
+"    <method name=\"GetMissingModels\">\n"
+"      <annotation value=\"QVariantList\" name=\"org.qtproject.QtDBus.QtTypeName.Out0\"/>\n"
+"      <arg direction=\"out\" type=\"aa{sv}\" name=\"models\"/>\n"
+"    </method>\n"
 "    <method name=\"FeaturesAvailability\">\n"
 "      <annotation value=\"QVariantMap\" name=\"org.qtproject.QtDBus.QtTypeName.Out0\"/>\n"
 "      <arg direction=\"out\" type=\"a{sv}\" name=\"features\"/>\n"
@@ -432,6 +436,7 @@ public Q_SLOTS: // METHODS
     int ExecuteCommand(const QString &command, const QVariantMap &arguments);
     QVariantMap FeaturesAvailability();
     QDBusVariant GetClientSetting(const QString &scope, const QString &key, const QDBusVariant &default_value);
+    QVariantList GetMissingModels();
     QVariantList GetModels(int type, const QString &lang);
     int KeepAliveService();
     int KeepAliveTask(int task);

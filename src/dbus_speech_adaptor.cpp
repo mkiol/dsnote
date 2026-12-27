@@ -239,6 +239,14 @@ QDBusVariant SpeechAdaptor::GetClientSetting(const QString &scope, const QString
     return result;
 }
 
+QVariantList SpeechAdaptor::GetMissingModels()
+{
+    // handle method call org.mkiol.Speech.GetMissingModels
+    QVariantList models;
+    QMetaObject::invokeMethod(parent(), "GetMissingModels", Q_RETURN_ARG(QVariantList, models));
+    return models;
+}
+
 QVariantList SpeechAdaptor::GetModels(int type, const QString &lang)
 {
     // handle method call org.mkiol.Speech.GetModels

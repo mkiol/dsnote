@@ -1,4 +1,4 @@
-/* Copyright (C) 2023-2025 Michal Kosciesza <michal@mkiol.net>
+/* Copyright (C) 2023-2026 Michal Kosciesza <michal@mkiol.net>
  *
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this
@@ -8,12 +8,24 @@
 import QtQuick
 import QtQuick.Controls
 
-DialogPage {
+HelpDialog {
     id: root
 
     objectName: "hello"
 
     title: qsTr("Welcome!")
+
+    onAccepted: {
+        appWin.openDialog("LangsPage.qml")
+    }
+
+    footer: DialogButtonBox {
+        Button {
+            enabled: !app.busy
+            text: qsTranslate("MainToolBar", "Languages and Models")
+            DialogButtonBox.buttonRole: DialogButtonBox.AcceptRole
+        }
+    }
 
     RichLabel {
         text: "<p>" + qsTr("%1 let you take, read and translate notes in multiple languages. " +

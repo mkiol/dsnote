@@ -218,6 +218,7 @@ class speech_service : public QObject, public singleton<speech_service> {
         settings::speech_mode_t speech_mode);
     void unload_models();
     void remove_cached_files_in_idle_state();
+    QVariantList missing_models() const;
 
    signals:
     void models_changed();
@@ -685,6 +686,7 @@ class speech_service : public QObject, public singleton<speech_service> {
                                   const QVariantMap &options);
     Q_INVOKABLE QVariantMap MntGetOutLangs(const QString &lang);
     Q_INVOKABLE QVariantList GetModels(int type, const QString &lang);
+    Q_INVOKABLE QVariantList GetMissingModels();
     Q_INVOKABLE int TttRepairText(const QString &text,
                                   const QVariantMap &options);
     Q_INVOKABLE QVariantMap FeaturesAvailability();

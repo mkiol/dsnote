@@ -608,6 +608,8 @@ class dsnote_app : public QObject {
     void trans_rule_export_done();
     void trans_rule_import_done();
     void tts_current_request_changed();
+    void update_missing_models_requested();
+    void missing_models_found(const QVariantList &models);
 
    private:
     enum class action_t : uint8_t {
@@ -853,7 +855,6 @@ class dsnote_app : public QObject {
     [[nodiscard]] QVariantList available_tts_models_for_in_mnt() const;
     [[nodiscard]] QVariantList available_stt_models_for_in_mnt() const;
     [[nodiscard]] QVariantList available_tts_models_for_out_mnt() const;
-    void handle_models_changed();
     void handle_stt_text_decoded(QString text, const QString &lang, int task);
     void handle_tts_partial_speech(const QString &text, int task);
     bool busy() const;
@@ -1169,6 +1170,8 @@ class dsnote_app : public QObject {
     bool current_tts_mnt_in() const;
     bool current_tts_mnt_out() const;
     static bool app_stanalone_mode();
+    void check_missing_models();
+    void update_busy(bool old_busy);
 };
 
 #endif  // DSNOTE_APP_H

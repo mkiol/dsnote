@@ -7,6 +7,8 @@
 
 #include "dsnote_app.h"
 
+#include <qdbusextratypes.h>
+
 #include <QAudioOutput>
 #include <QClipboard>
 #include <QDBusConnection>
@@ -479,6 +481,8 @@ dsnote_app::dsnote_app(QObject *parent)
     connect(
         this, &dsnote_app::audio_devices_changed, this,
         [this] { update_audio_sources(); }, Qt::QueuedConnection);
+    connect(this, &dsnote_app::update_missing_models_requested, this,
+            &dsnote_app::check_missing_models, Qt::QueuedConnection);
     connect(&m_mc, &media_converter::state_changed, this,
             &dsnote_app::handle_mc_state_changed, Qt::QueuedConnection);
     connect(&m_mc, &media_converter::progress_changed, this,
@@ -517,6 +521,17 @@ dsnote_app::dsnote_app(QObject *parent)
         [this] {
             qDebug() << "app pending service state timeout:" << m_service_state
                      << "=>" << m_service_state_pending;
+
+            if (settings::launch_mode == settings::launch_mode_t::app &&
+                (m_service_state_pending == service_state_t::StateIdle ||
+                 m_service_state_pending ==
+                     service_state_t::StateNotConfigured) &&
+                m_service_reload_called) {
+                const auto old_busy = busy();
+                m_service_reload_update_done = true;
+                update_busy(old_busy);
+            }
+
             if (m_service_state != m_service_state_pending &&
                 m_service_state_pending != service_state_t::StateUnknown) {
                 set_service_state(m_service_state_pending);
@@ -1814,10 +1829,7 @@ void dsnote_app::handle_current_task_changed(int task) {
         emit another_app_connected_changed();
     }
 
-    if (old_busy != busy()) {
-        qDebug() << "app busy:" << old_busy << "=>" << busy();
-        emit busy_changed();
-    }
+    update_busy(old_busy);
 
     start_keepalive();
     update_task_state();
@@ -4099,10 +4111,7 @@ void dsnote_app::set_service_state(service_state_t new_service_state) {
 
         update_tray_state();
 
-        if (old_busy != busy()) {
-            qDebug() << "app busy:" << old_busy << "=>" << busy();
-            emit busy_changed();
-        }
+        update_busy(old_busy);
 
         if (old_connected != connected()) {
             qDebug() << "app connected:" << old_connected << "=>"
@@ -4520,19 +4529,15 @@ QVariantMap dsnote_app::translations() const {
 
 void dsnote_app::update_configured_state() {
     auto new_stt_configured = [this] {
-        if (m_service_state == service_state_t::StateUnknown ||
-            m_service_state == service_state_t::StateNotConfigured ||
-            m_available_stt_models_map.empty())
-            return false;
-        return true;
+        return m_service_state != service_state_t::StateUnknown &&
+               m_service_state != service_state_t::StateNotConfigured &&
+               !m_available_stt_models_map.empty();
     }();
 
     auto new_tts_configured = [this] {
-        if (m_service_state == service_state_t::StateUnknown ||
-            m_service_state == service_state_t::StateNotConfigured ||
-            m_available_tts_models_map.empty())
-            return false;
-        return true;
+        return m_service_state != service_state_t::StateUnknown &&
+               m_service_state != service_state_t::StateNotConfigured &&
+               !m_available_tts_models_map.empty();
     }();
 
     auto new_ttt_diacritizer_ar_configured = [this] {
@@ -4575,11 +4580,9 @@ void dsnote_app::update_configured_state() {
     }();
 
     auto new_mnt_configured = [this] {
-        if (m_service_state == service_state_t::StateUnknown ||
-            m_service_state == service_state_t::StateNotConfigured ||
-            m_available_mnt_langs_map.empty())
-            return false;
-        return true;
+        return m_service_state != service_state_t::StateUnknown &&
+               m_service_state != service_state_t::StateNotConfigured &&
+               !m_available_mnt_langs_map.empty();
     }();
 
     if (m_stt_configured != new_stt_configured) {
@@ -4626,10 +4629,15 @@ void dsnote_app::update_configured_state() {
         m_mnt_configured = new_mnt_configured;
         emit mnt_configured_changed();
     }
+
+    if (m_service_state == service_state_t::StateNotConfigured) {
+        emit update_missing_models_requested();
+    }
 }
 
 bool dsnote_app::busy() const {
     return m_service_state == service_state_t::StateBusy ||
+           m_service_state == service_state_t::StateUnknown ||
            another_app_connected() ||
            (settings::launch_mode == settings::launch_mode_t::app &&
             !m_service_reload_update_done && m_service_reload_called);
@@ -7098,4 +7106,34 @@ bool dsnote_app::current_tts_mnt_out() const {
 
 bool dsnote_app::app_stanalone_mode() {
     return settings::launch_mode == settings::launch_mode_t::app_standalone;
+}
+
+void dsnote_app::check_missing_models() {
+    QVariantList models;
+    if (settings::launch_mode == settings::launch_mode_t::app_standalone) {
+        models = speech_service::instance()->missing_models();
+    } else {
+        qDebug() << "[app => dbus] call GetMissingModels";
+        QVariantList dmodels = m_dbus_service.GetMissingModels();
+        for (const auto &m : dmodels) {
+            models.push_back(
+                qdbus_cast<QVariantMap>(qvariant_cast<QDBusArgument>(m)));
+        }
+    }
+
+    if (!models.empty()) {
+        qDebug() << "app missing models detected:" << models;
+        emit missing_models_found(models);
+    }
+}
+
+void dsnote_app::update_busy(bool old_busy) {
+    bool new_busy = busy();
+    if (old_busy != new_busy) {
+        qDebug() << "app busy:" << old_busy << "=>" << new_busy;
+        emit busy_changed();
+        if (!new_busy) {
+            emit update_missing_models_requested();
+        }
+    }
 }

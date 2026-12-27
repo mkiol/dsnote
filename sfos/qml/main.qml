@@ -24,50 +24,67 @@ ApplicationWindow {
     cover: Qt.resolvedUrl("CoverPage.qml")
 
     function popToMain() {
-        var main_page = pageStack.find(function(page) { return page.objectName === "main" })
-        pageStack.pop(main_page)
+        var main_page = pageStack.find(function (page) {
+            return page.objectName === "main";
+        });
+        pageStack.pop(main_page);
     }
 
     function importUrls(urls) {
-        popToMain()
+        popToMain();
 
         if (app.note.length > 0 && _settings.file_import_action === Settings.FileImportActionAsk) {
             if (addTextDialog) {
-                var urls_to_import = urls.slice(0) // deep copy
-                addTextDialog.addHandler = function(){
-                    app.import_urls(urls_to_import, false)}
-                addTextDialog.replaceHandler = function(){app.import_urls(urls_to_import, true)}
-                addTextDialog.show()
+                var urls_to_import = urls.slice(0); // deep copy
+                addTextDialog.addHandler = function () {
+                    app.import_urls(urls_to_import, false);
+                };
+                addTextDialog.replaceHandler = function () {
+                    app.import_urls(urls_to_import, true);
+                };
+                addTextDialog.show();
             }
         } else {
-            app.import_urls(urls, _settings.file_import_action === Settings.FileImportActionReplace)
+            app.import_urls(urls, _settings.file_import_action === Settings.FileImportActionReplace);
         }
 
-        appWin.activate()
+        appWin.activate();
     }
 
     function importText(text) {
         if (app.note.length > 0 && _settings.file_import_action === Settings.FileImportActionAsk) {
             if (addTextDialog) {
-                var text_to_import = text
-                addTextDialog.addHandler = function(){app.update_note(text, false)}
-                addTextDialog.replaceHandler = function(){app.update_note(text, true)}
-                addTextDialog.show()
+                var text_to_import = text;
+                addTextDialog.addHandler = function () {
+                    app.update_note(text, false);
+                };
+                addTextDialog.replaceHandler = function () {
+                    app.update_note(text, true);
+                };
+                addTextDialog.show();
             }
         } else {
-            app.update_note(text, _settings.file_import_action === Settings.FileImportActionAsk)
+            app.update_note(text, _settings.file_import_action === Settings.FileImportActionAsk);
         }
 
-        appWin.activate()
+        appWin.activate();
     }
 
     function shareText(text, title) {
         var sa = Qt.createQmlObject("import Sailfish.Share 1.0; ShareAction{}", appWin);
-        sa.resources = [{ "data": text, "status": text, "name": "speech-note", linkTitle: "speech-note", "type": "text/plain" }]
-        sa.mimeType = "text/plain"
-        sa.title = title
-        sa.trigger()
-        sa.destroy()
+        sa.resources = [
+            {
+                "data": text,
+                "status": text,
+                "name": "speech-note",
+                linkTitle: "speech-note",
+                "type": "text/plain"
+            }
+        ];
+        sa.mimeType = "text/plain";
+        sa.title = title;
+        sa.trigger();
+        sa.destroy();
     }
 
     SpeechConfig {
@@ -79,7 +96,7 @@ ApplicationWindow {
 
         Component.onCompleted: {
             // register app in dbus server
-            _app_server.setDsnoteApp(app)
+            _app_server.setDsnoteApp(app);
         }
     }
 
@@ -91,24 +108,25 @@ ApplicationWindow {
             objectName: "main"
 
             readonly property bool verticalMode: isPortrait
-            readonly property bool canCancelStt: !app.another_app_connected &&
-                                                 (app.state === DsnoteApp.StateTranscribingFile ||
-                                                  app.state === DsnoteApp.StateListeningSingleSentence ||
-                                                  app.state === DsnoteApp.StateListeningAuto ||
-                                                  app.state === DsnoteApp.StateListeningManual)
-            readonly property bool canCancelTts: !app.another_app_connected &&
-                                                 (app.state === DsnoteApp.StatePlayingSpeech ||
-                                                  app.state === DsnoteApp.StateWritingSpeechToFile)
+            readonly property bool canCancelStt: !app.another_app_connected && (app.state === DsnoteApp.StateTranscribingFile || app.state === DsnoteApp.StateListeningSingleSentence || app.state === DsnoteApp.StateListeningAuto || app.state === DsnoteApp.StateListeningManual)
+            readonly property bool canCancelTts: !app.another_app_connected && (app.state === DsnoteApp.StatePlayingSpeech || app.state === DsnoteApp.StateWritingSpeechToFile)
             readonly property bool panelAlwaysOpen: false
             readonly property real notchSize: {
-                if (!verticalMode) return false
-                var avoid_cutout = false
-                switch(_settings.ui_cutout_policy) {
-                    case Settings.UiCutoutPolicyAuto: avoid_cutout = _settings.device_has_cutout(); break
-                    case Settings.UiCutoutPolicyNone: avoid_cutout = false; break
-                    case Settings.UiCutoutPolicyAvoid: avoid_cutout = true; break
+                if (!verticalMode)
+                    return false;
+                var avoid_cutout = false;
+                switch (_settings.ui_cutout_policy) {
+                case Settings.UiCutoutPolicyAuto:
+                    avoid_cutout = _settings.device_has_cutout();
+                    break;
+                case Settings.UiCutoutPolicyNone:
+                    avoid_cutout = false;
+                    break;
+                case Settings.UiCutoutPolicyAvoid:
+                    avoid_cutout = true;
+                    break;
                 }
-                return avoid_cutout ? Theme.paddingLarge : 0
+                return avoid_cutout ? Theme.paddingLarge : 0;
             }
             property var notepad: null
             property var translator: null
@@ -119,22 +137,24 @@ ApplicationWindow {
             onTranslatorChanged: update()
 
             function update() {
-                if (notepad) notepad.update()
-                if (translator) translator.update()
-                tabs.update()
+                if (notepad)
+                    notepad.update();
+                if (translator)
+                    translator.update();
+                tabs.update();
             }
 
             function openFile(path) {
-                appWin.importUrls([_settings.url_from_file_path(path)])
-                _settings.file_open_dir = _settings.dir_of_file(path)
+                appWin.importUrls([_settings.url_from_file_path(path)]);
+                _settings.file_open_dir = _settings.dir_of_file(path);
             }
 
             onOrientationChanged: update()
 
             Component.onCompleted: {
                 if (APP_VERSION !== _settings.prev_app_ver) {
-                    console.log("new version detected")
-                    _settings.prev_app_ver = APP_VERSION
+                    console.log("new version detected");
+                    _settings.prev_app_ver = APP_VERSION;
                 }
             }
 
@@ -143,10 +163,7 @@ ApplicationWindow {
 
                 width: parent.width
                 height: parent.height - (_addTextDialog.expanded ? _addTextDialog.height : 0)
-                contentHeight: Math.max(column.height + root.notchSize +
-                                        (root.translator && root.translator.enabled ? root.translator.height : 0) +
-                                        (root.notepad && root.notepad.enabled ? root.notepad.height : 0) +
-                                        (panel.open ? panel.height : 0), height)
+                contentHeight: Math.max(column.height + root.notchSize + (root.translator && root.translator.enabled ? root.translator.height : 0) + (root.notepad && root.notepad.enabled ? root.notepad.height : 0) + (panel.open ? panel.height : 0), height)
                 clip: true
 
                 Column {
@@ -160,7 +177,7 @@ ApplicationWindow {
 
                         onActiveChanged: {
                             if (active && modelDownloadHint.enabled) {
-                                _settings.set_hint_done(Settings.HintDoneModelDownload)
+                                _settings.set_hint_done(Settings.HintDoneModelDownload);
                             }
                         }
                     }
@@ -172,22 +189,20 @@ ApplicationWindow {
                     y: root.notchSize
                     width: parent.width
                     height: root.height - root.notchSize - (panel.open ? panel.height : 0)
-                    tabBarVisible: root.verticalMode && (
-                                       (!_settings.translator_mode && (!root.notepad || !root.notepad.textHighlighted)) ||
-                                       (_settings.translator_mode && (!root.translator || !root.translator.textHighlighted)))
+                    tabBarVisible: root.verticalMode && ((!_settings.translator_mode && (!root.notepad || !root.notepad.textHighlighted)) || (_settings.translator_mode && (!root.translator || !root.translator.textHighlighted)))
                     currentIndex: _settings.translator_mode ? 1 : 0
                     tabBarPosition: Qt.AlignTop
                     onCurrentIndexChanged: {
                         // disable translatorHint
                         if (translatorHint.enabled) {
-                            _settings.set_hint_done(Settings.HintDoneTranslator)
+                            _settings.set_hint_done(Settings.HintDoneTranslator);
                         }
 
-                        _settings.translator_mode = currentIndex !== 0
+                        _settings.translator_mode = currentIndex !== 0;
                     }
 
                     function update() {
-                        currentIndex = _settings.translator_mode ? 1 : 0
+                        currentIndex = _settings.translator_mode ? 1 : 0;
                     }
 
                     Opal.Tab {
@@ -201,12 +216,15 @@ ApplicationWindow {
                                     enabled: !_settings.translator_mode
                                     visible: opacity > 0.0
                                     opacity: root.canCancelStt || root.canCancelTts ? 0.8 : 1.0
-                                    Behavior on opacity { FadeAnimator { duration: 100 } }
+                                    Behavior on opacity {
+                                        FadeAnimator {
+                                            duration: 100
+                                        }
+                                    }
                                     maxHeight: parent.height
                                     anchors.fill: parent
                                     verticalMode: root.verticalMode
-                                    readOnly: !app.another_app_connected &&
-                                              (app.busy || service.busy || !app.connected)
+                                    readOnly: !app.another_app_connected && (app.busy || service.busy || !app.connected)
 
                                     Component.onCompleted: root.notepad = _notepad
                                     Component.onDestruction: root.notepad = null
@@ -226,13 +244,16 @@ ApplicationWindow {
                                     enabled: _settings.translator_mode
                                     visible: opacity > 0.0
                                     opacity: root.canCancelStt || root.canCancelTts ? 0.8 : 1.0
-                                    Behavior on opacity { FadeAnimator { duration: 100 } }
+                                    Behavior on opacity {
+                                        FadeAnimator {
+                                            duration: 100
+                                        }
+                                    }
                                     maxHeight: parent.height
                                     anchors.fill: parent
                                     verticalMode: root.verticalMode
                                     width: parent.width
-                                    readOnly: !app.another_app_connected &&
-                                              (app.busy || service.busy || !app.connected)
+                                    readOnly: !app.another_app_connected && (app.busy || service.busy || !app.connected)
 
                                     Component.onCompleted: root.translator = _translator
                                     Component.onDestruction: root.translator = null
@@ -245,37 +266,13 @@ ApplicationWindow {
                 SpeechWidget {
                     id: panel
 
-                    property bool open: !app.connected ||
-                                        (app.state !== DsnoteApp.StateIdle &&
-                                         app.state !== DsnoteApp.StateTranslating) ||
-                                        root.panelAlwaysOpen
+                    property bool open: !app.connected || (app.state !== DsnoteApp.StateIdle && app.state !== DsnoteApp.StateTranslating) || root.panelAlwaysOpen
                     width: parent.width
                     enabled: open
                     y: open ? parent.height - height : parent.height
-                    canCancel: app.connected && !app.busy &&
-                               app.task_state !== DsnoteApp.TaskStateCancelling &&
-                                 (app.task_state === DsnoteApp.TaskStateProcessing ||
-                                 app.task_state === DsnoteApp.TaskStateInitializing ||
-                                 app.state === DsnoteApp.StateTranscribingFile ||
-                                 app.state === DsnoteApp.StateListeningSingleSentence ||
-                                 app.state === DsnoteApp.StateListeningManual ||
-                                 app.state === DsnoteApp.StateListeningAuto ||
-                                 app.state === DsnoteApp.StatePlayingSpeech ||
-                                 app.state === DsnoteApp.StateWritingSpeechToFile ||
-                                 app.state === DsnoteApp.StateTranslating ||
-                                 app.state === DsnoteApp.StateExporting ||
-                                 app.state === DsnoteApp.StateImporting ||
-                                 app.state === DsnoteApp.StateDownloading)
-                    canPause: app.task_state !== DsnoteApp.TaskStateCancelling &&
-                              app.state === DsnoteApp.StatePlayingSpeech &&
-                              (app.task_state === DsnoteApp.TaskStateProcessing ||
-                               app.task_state === DsnoteApp.TaskStateSpeechPlaying ||
-                               app.task_state === DsnoteApp.TaskStateSpeechPaused)
-                    canStop: app.task_state !== DsnoteApp.TaskStateCancelling &&
-                             app.connected && !app.busy &&
-                                 app.task_state !== DsnoteApp.TaskStateProcessing &&
-                                 app.task_state !== DsnoteApp.TaskStateInitializing &&
-                                 (app.state === DsnoteApp.StateListeningSingleSentence || app.state === DsnoteApp.StateListeningAuto)
+                    canCancel: app.connected && !app.busy && app.task_state !== DsnoteApp.TaskStateCancelling && (app.task_state === DsnoteApp.TaskStateProcessing || app.task_state === DsnoteApp.TaskStateInitializing || app.state === DsnoteApp.StateTranscribingFile || app.state === DsnoteApp.StateListeningSingleSentence || app.state === DsnoteApp.StateListeningManual || app.state === DsnoteApp.StateListeningAuto || app.state === DsnoteApp.StatePlayingSpeech || app.state === DsnoteApp.StateWritingSpeechToFile || app.state === DsnoteApp.StateTranslating || app.state === DsnoteApp.StateExporting || app.state === DsnoteApp.StateImporting || app.state === DsnoteApp.StateDownloading)
+                    canPause: app.task_state !== DsnoteApp.TaskStateCancelling && app.state === DsnoteApp.StatePlayingSpeech && (app.task_state === DsnoteApp.TaskStateProcessing || app.task_state === DsnoteApp.TaskStateSpeechPlaying || app.task_state === DsnoteApp.TaskStateSpeechPaused)
+                    canStop: app.task_state !== DsnoteApp.TaskStateCancelling && app.connected && !app.busy && app.task_state !== DsnoteApp.TaskStateProcessing && app.task_state !== DsnoteApp.TaskStateInitializing && (app.state === DsnoteApp.StateListeningSingleSentence || app.state === DsnoteApp.StateListeningAuto)
                     onCancelClicked: app.cancel()
                     onPauseClicked: app.pause_speech()
                     onResumeClicked: app.resume_speech()
@@ -297,19 +294,19 @@ ApplicationWindow {
                 id: modelDownloadHint
 
                 modal: false
-                enabled: !app.busy && !service.busy && app.connected && (!app.tts_configured && !app.stt_configured && !app.mnt_configured) &&
-                         (_settings.hint_done_flags & Settings.HintDoneModelDownload) == 0
-                text: qsTr("Go to the %1 to download models for the languages you intend to use.")
-                      .arg("<i>" + qsTr("Languages and Models") + "</i>")
+                enabled: !app.busy && !service.busy && app.connected && (!app.tts_configured && !app.stt_configured && !app.mnt_configured) && (_settings.hint_done_flags & Settings.HintDoneModelDownload) == 0
+                text: qsTr("Go to the %1 to download models for the languages you intend to use.").arg("<i>" + qsTr("Languages and Models") + "</i>")
                 onEnabledChanged: appWin.showingModelDownloadHint = enabled
-                Component.onCompleted:  appWin.showingModelDownloadHint = enabled
+                Component.onCompleted: appWin.showingModelDownloadHint = enabled
             }
 
             TouchInteractionHint {
                 visible: modelDownloadHint.enabled
                 onVisibleChanged: {
-                    if (visible) start()
-                    else stop()
+                    if (visible)
+                        start();
+                    else
+                        stop();
                 }
                 interactionMode: TouchInteraction.Pull
                 direction: TouchInteraction.Down
@@ -320,18 +317,17 @@ ApplicationWindow {
                 id: translatorHint
 
                 modal: false
-                enabled: !modelDownloadHint.enabled &&
-                         (app.tts_configured || app.stt_configured || app.mnt_configured) &&
-                         (_settings.hint_done_flags & Settings.HintDoneTranslator) == 0
-                text: qsTr("Swipe left or right to switch between %1 and %2.")
-                          .arg("<i>" + qsTr("Notepad") + "</i>").arg("<i>" + qsTr("Translator") + "</i>")
+                enabled: !modelDownloadHint.enabled && (app.tts_configured || app.stt_configured || app.mnt_configured) && (_settings.hint_done_flags & Settings.HintDoneTranslator) == 0
+                text: qsTr("Swipe left or right to switch between %1 and %2.").arg("<i>" + qsTr("Notepad") + "</i>").arg("<i>" + qsTr("Translator") + "</i>")
             }
 
             TouchInteractionHint {
                 visible: translatorHint.enabled
                 onVisibleChanged: {
-                    if (visible) start()
-                    else stop()
+                    if (visible)
+                        start();
+                    else
+                        stop();
                 }
                 interactionMode: TouchInteraction.Swipe
                 direction: _settings.translator_mode ? TouchInteraction.Right : TouchInteraction.Left
@@ -357,7 +353,7 @@ ApplicationWindow {
                 FilePickerPage {
                     nameFilters: [ '*.txt', '*.html', '*.md', '*.srt', '*.ass', '*.ssa', '*.sub', '*.vtt', '*.wav', '*.mp3', '*.ogg', '*.oga', '*.ogx', '*.opus', '*.spx', '*.flac', '*.m4a', '*.aac', '*.mp4', '*.mkv', '*.ogv', '*.webm' ]
                     onSelectedContentPropertiesChanged: {
-                        openFile(selectedContentProperties.filePath)
+                        openFile(selectedContentProperties.filePath);
                     }
                 }
             }
@@ -372,10 +368,10 @@ ApplicationWindow {
                 target: _app_server
                 onActivate_requested: appWin.activate()
                 onUrls_to_open_requested: {
-                    appWin.importUrls(urls)
+                    appWin.importUrls(urls);
                 }
                 onText_to_open_requested: {
-                    appWin.importText(text)
+                    appWin.importText(text);
                 }
             }
 
@@ -399,66 +395,75 @@ ApplicationWindow {
                 onTrans_rule_export_done: toast.show(qsTr("Export to file is complete!"))
                 onText_repair_done: toast.show(qsTr("The text conversion is complete!"))
                 onImport_file_multiple_streams: {
-                    pageStack.push(Qt.resolvedUrl("StreamSelectionDialog.qml"),
-                                   {acceptDestination: root, acceptDestinationAction: PageStackAction.Pop,
-                                    filePath: file_path, replace: replace, streams: streams})
+                    pageStack.push(Qt.resolvedUrl("StreamSelectionDialog.qml"), {
+                        acceptDestination: root,
+                        acceptDestinationAction: PageStackAction.Pop,
+                        filePath: file_path,
+                        replace: replace,
+                        streams: streams
+                    });
+                }
+                onMissing_models_found: {
+                    pageStack.push(Qt.resolvedUrl("MissingModelsDialog.qml"), {
+                        models: models
+                    })
                 }
                 onStt_auto_lang_changed: {
                     if (app.stt_auto_lang_name.length > 0)
-                        toast.show(app.stt_auto_lang_name)
+                        toast.show(app.stt_auto_lang_name);
                 }
                 onError: {
                     switch (type) {
                     case DsnoteApp.ErrorFileSource:
-                        toast.show(qsTr("Error: Audio file processing has failed."))
+                        toast.show(qsTr("Error: Audio file processing has failed."));
                         break;
                     case DsnoteApp.ErrorMicSource:
-                        toast.show(qsTr("Error: Couldn't access Microphone."))
+                        toast.show(qsTr("Error: Couldn't access Microphone."));
                         break;
                     case DsnoteApp.ErrorSttEngine:
-                        toast.show(qsTr("Error: Speech to Text engine initialization has failed."))
+                        toast.show(qsTr("Error: Speech to Text engine initialization has failed."));
                         break;
                     case DsnoteApp.ErrorTtsEngine:
-                        toast.show(qsTr("Error: Text to Speech engine initialization has failed."))
+                        toast.show(qsTr("Error: Text to Speech engine initialization has failed."));
                         break;
                     case DsnoteApp.ErrorMntEngine:
-                        toast.show(qsTr("Error: Translation engine initialization has failed."))
+                        toast.show(qsTr("Error: Translation engine initialization has failed."));
                         break;
                     case DsnoteApp.ErrorMntRuntime:
-                        toast.show(qsTr("Error: Not all text has been translated."))
+                        toast.show(qsTr("Error: Not all text has been translated."));
                         break;
                     case DsnoteApp.ErrorExportFileGeneral:
-                        toast.show(qsTr("Error: Couldn't export to the file."))
+                        toast.show(qsTr("Error: Couldn't export to the file."));
                         break;
                     case DsnoteApp.ErrorImportFileGeneral:
-                        toast.show(qsTr("Error: Couldn't import the file."))
+                        toast.show(qsTr("Error: Couldn't import the file."));
                         break;
                     case DsnoteApp.ErrorImportFileNoStreams:
-                        toast.show(qsTr("Error: Couldn't import. The file does not contain audio or subtitles."))
+                        toast.show(qsTr("Error: Couldn't import. The file does not contain audio or subtitles."));
                         break;
                     case DsnoteApp.ErrorImportUrlDownload:
-                        toast.show(qsTr("Error: Couldn't import. Failed to download the URL."))
+                        toast.show(qsTr("Error: Couldn't import. Failed to download the URL."));
                         break;
                     case DsnoteApp.ErrorImportUrlInvalid:
-                        toast.show(qsTr("Error: Couldn't import. The URL has no text content."))
+                        toast.show(qsTr("Error: Couldn't import. The URL has no text content."));
                         break;
                     case DsnoteApp.ErrorImportUrlGeneral:
-                        toast.show(qsTr("Error: Couldn't import the URL."))
+                        toast.show(qsTr("Error: Couldn't import the URL."));
                         break;
                     case DsnoteApp.ErrorSttNotConfigured:
-                        toast.show(qsTr("Error: Speech to Text model has not been set up yet."))
+                        toast.show(qsTr("Error: Speech to Text model has not been set up yet."));
                         break;
                     case DsnoteApp.ErrorTtsNotConfigured:
-                        toast.show(qsTr("Error: Text to Speech model has not been set up yet."))
+                        toast.show(qsTr("Error: Text to Speech model has not been set up yet."));
                         break;
                     case DsnoteApp.ErrorMntNotConfigured:
-                        toast.show(qsTr("Error: Translator model has not been set up yet."))
+                        toast.show(qsTr("Error: Translator model has not been set up yet."));
                         break;
                     case DsnoteApp.ErrorLicenseDownload:
-                        toast.show(qsTr("Error: Couldn't download a licence."))
+                        toast.show(qsTr("Error: Couldn't download a licence."));
                         break;
                     default:
-                        toast.show(qsTr("Error: An unknown problem has occurred."))
+                        toast.show(qsTr("Error: An unknown problem has occurred."));
                     }
                 }
             }

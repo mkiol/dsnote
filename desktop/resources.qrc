@@ -68,6 +68,7 @@
         <file>qml/StackViewQuick.qml</file>
         <file>qml/ImportUrlDialog.qml</file>
         <file>qml/CheckBoxSetting.qml</file>
+        <file>qml/MissingModelsDialog.qml</file>
         <file alias="config/models.json">../config/models.json</file>
         <file alias="nonbreaking_prefixes/ca.txt">../nonbreaking_prefixes/ca.txt</file>
         <file alias="nonbreaking_prefixes/cs.txt">../nonbreaking_prefixes/cs.txt</file>
