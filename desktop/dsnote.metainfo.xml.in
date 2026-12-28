@@ -101,10 +101,23 @@
   <releases>
     <release version="4.9.2" date="2026-12-28">
       <description>
-      <p>Speech to Text:</p>
-      <ul>
-      <li>Updated CrisperWhisper models from nyra labs. Large, Medium, Small and Turbo models are enabled for FasterWhisper engine.</li>
-      </ul>
+        <p>General:</p>
+        <ul>
+        <li>Show missing models message if some of the model files are missing or outdated.
+          Users will see a notification indicating which models need to be re-downloaded.</li>
+        <li>Updated Chinese translation</li>
+        <li>Fix: Crash when no CUDA memory is available.
+          The application now handles the case when CUDA has no available memory gracefully instead of crashing.</li>
+        <li>Fix: All models were disabled after changing directory for storing model files.
+          The application now correctly enables models after updating the model storage path.</li>
+        </ul>
+        <p>Speech to Text:</p>
+        <ul>
+        <li>Updated 'CrisperWhisper' models. Now Large, Medium, Small and Turbo models are enabled for FasterWhisper engine.</li>
+        <li>Fix: Setting option to force specific compute-type in FasterWhisper.</li>
+        <li>Enabled Parakeet fine-tuned models including 'Parakeet Ultra' which provides
+          improved transcription quality and faster inference.</li>
+        </ul>
       </description>
     </release>
     <release version="4.9.1" date="2026-12-17">

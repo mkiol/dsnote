@@ -38,6 +38,7 @@ class fasterwhisper_engine : public stt_engine {
     void stop_processing_impl() override;
     void start_processing_impl() override;
     void stop();
+    static bool compute_type_valid(const std::string& compute_type);
 };
 
 #endif  // FASTERWHISPER_ENGINE_H

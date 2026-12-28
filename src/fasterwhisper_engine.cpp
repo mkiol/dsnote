@@ -14,6 +14,7 @@
 #include <chrono>
 #include <cstdlib>
 #include <sstream>
+#include <string>
 
 #include "cpu_tools.hpp"
 #include "gpu_tools.hpp"
@@ -22,6 +23,7 @@
 #include "text_tools.hpp"
 
 using namespace pybind11::literals;
+using namespace std::string_literals;
 
 fasterwhisper_engine::fasterwhisper_engine(config_t config,
                                            callbacks_t call_backs)
@@ -118,19 +120,29 @@ void fasterwhisper_engine::create_model() {
         auto make_model = [&] {
             auto fw = py::module_::import("faster_whisper");
 
+            auto compute_type =
+                m_config.whisper_config.has_value() &&
+                        compute_type_valid(
+                            m_config.whisper_config->compute_type)
+                    ? m_config.whisper_config->compute_type
+                    : "default"s;
+            LOGD("using compute-type: " << compute_type);
+
             if (use_flash_attn) {
                 m_model.emplace(fw.attr("WhisperModel")(
                     "model_size_or_path"_a = m_config.model_files.model_file,
                     "device"_a = use_cuda ? "cuda" : "cpu",
                     "device_index"_a = use_cuda ? m_config.gpu_device.id : 0,
                     "local_files_only"_a = true, "cpu_threads"_a = n_threads,
+                    "compute_type"_a = compute_type,
                     "flash_attention"_a = m_config.gpu_device.flash_attn));
             } else {
                 m_model.emplace(fw.attr("WhisperModel")(
                     "model_size_or_path"_a = m_config.model_files.model_file,
                     "device"_a = use_cuda ? "cuda" : "cpu",
                     "device_index"_a = use_cuda ? m_config.gpu_device.id : 0,
-                    "local_files_only"_a = true, "cpu_threads"_a = n_threads));
+                    "local_files_only"_a = true, "cpu_threads"_a = n_threads,
+                    "compute_type"_a = compute_type));
             }
         };
 
@@ -384,4 +396,12 @@ void fasterwhisper_engine::decode_speech(const f32_buf_t& buf) {
 
     if (!m_intermediate_text || m_intermediate_text != result)
         set_intermediate_text(result, auto_lang);
+}
+
+bool fasterwhisper_engine::compute_type_valid(const std::string& compute_type) {
+    // https://opennmt.net/CTranslate2/quantization.html#quantize-on-model-conversion
+    return compute_type == "int8" || compute_type == "int8_float32" ||
+           compute_type == "int8_float16" || compute_type == "int8_bfloat16" ||
+           compute_type == "int16" || compute_type == "float16" ||
+           compute_type == "bfloat16" || compute_type == "float32";
 }

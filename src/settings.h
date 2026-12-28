@@ -542,7 +542,9 @@ class settings : public QSettings, public singleton<settings> {
                    set_##name##_temperature NOTIFY name##_changed)           \
     Q_PROPERTY(                                                              \
         int name##_repetition_penalty READ name##_repetition_penalty WRITE   \
-            set_##name##_repetition_penalty NOTIFY name##_changed)
+            set_##name##_repetition_penalty NOTIFY name##_changed)           \
+    Q_PROPERTY(QString name##_compute_type READ name##_compute_type WRITE    \
+                   set_##name##_compute_type NOTIFY name##_changed)
     WHISPER_ENGINE_TABLE
 #undef X
 
@@ -1237,7 +1239,10 @@ class settings : public QSettings, public singleton<settings> {
     Q_INVOKABLE void reset_##name##_temperature();         \
     int name##_repetition_penalty() const;                 \
     void set_##name##_repetition_penalty(int value);       \
-    Q_INVOKABLE void reset_##name##_repetition_penalty();
+    Q_INVOKABLE void reset_##name##_repetition_penalty();  \
+    QString name##_compute_type() const;                   \
+    void set_##name##_compute_type(const QString &value);  \
+    Q_INVOKABLE void reset_##name##_compute_type();
     WHISPER_ENGINE_TABLE
 #undef X
 #define X(_name, _2, _gpu, ...) X##_gpu(_name)

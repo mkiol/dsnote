@@ -1652,6 +1652,8 @@ QString speech_service::restart_stt_engine(speech_mode_t speech_mode,
             .toStdString();                                                    \
     wc.temperature = 0.0F;                                                     \
     wc.repetition_penalty = 1.2F;                                              \
+    wc.compute_type =                                                          \
+        settings::instance()->name_##_compute_type().toStdString();            \
     switch (settings::instance()->name_##_profile()) {                         \
         case settings::engine_profile_t::EngineProfilePerformance:             \
             wc.beam_search = 3;                                                \

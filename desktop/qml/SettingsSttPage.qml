@@ -432,7 +432,7 @@ ColumnLayout {
 
                     Connections {
                         target: _settings
-                        function onWhisper_changed() { 
+                        function onWhisper_changed() {
                             whispercppThreadsSpinBox.spinBox.value = _settings.whisper_cpu_threads < 1 ? 1 : _settings.whisper_cpu_threads > 32 ? 32 : _settings.whisper_cpu_threads
                             whispercppBeamSpinBox.spinBox.value = _settings.whisper_beam_search < 1 ? 1 : _settings.whisper_beam_search > 100 ? 100 : _settings.whisper_beam_search
                             whispercppContextSizeSpinBox.spinBox.value = _settings.whisper_audioctx_size_value
@@ -680,7 +680,7 @@ ColumnLayout {
                     Connections {
                         target: _settings
 
-                        function onFasterwhisper_changed() { 
+                        function onFasterwhisper_changed() {
                             fasterwhisperThreadsSpinBox.spinBox.value = _settings.fasterwhisper_cpu_threads < 1 ? 1 : _settings.fasterwhisper_cpu_threads > 32 ? 32 : _settings.fasterwhisper_cpu_threads
                             fasterwhisperBeamSpinBox.spinBox.value = _settings.fasterwhisper_beam_search < 1 ? 1 : _settings.fasterwhisper_beam_search > 100 ? 100 : _settings.fasterwhisper_beam_search
                             fasterwhisperTemperatureSpinBox.spinBox.value = _settings.fasterwhisper_temperature
@@ -773,7 +773,7 @@ ColumnLayout {
                             text: qsTranslate("SettingsPage", "Reset")
                             onClicked: _settings.reset_fasterwhisper_beam_search()
                         }
-                        
+
                     }
 
                     SpinBoxForm {
@@ -844,6 +844,50 @@ ColumnLayout {
                         hoverEnabled: true
                     }
 
+                    ComboBoxForm {
+                        label.text: "Compute-Type"
+                        comboBox {
+                            currentIndex: {
+                                switch(_settings.fasterwhisper_compute_type) {
+                                case "int8": return 1
+                                case "int8_float32": return 2
+                                case "int8_float16": return 3
+                                case "int8_bfloat16": return 4
+                                case "int16": return 5
+                                case "float16": return 6
+                                case "bfloat16": return 7
+                                case "float32": return 8
+                                }
+                                return 0
+                            }
+                            model: [
+                                qsTranslate("SettingsPage", "Default"),
+                                "int8",
+                                "int8_float32",
+                                "int8_float16",
+                                "int8_bfloat16",
+                                "int16",
+                                "float16",
+                                "bfloat16",
+                                "float32"
+                            ]
+                            onActivated: (index) => {
+                                var type = ""
+                                switch(index) {
+                                case 1: type = "int8"; break
+                                case 2: type = "int8_float32"; break
+                                case 3: type = "int8_float16"; break
+                                case 4: type = "int8_bfloat16"; break
+                                case 5: type = "int16"; break
+                                case 6: type = "float16"; break
+                                case 7: type = "bfloat16"; break
+                                case 8: type = "float32"; break
+                                }
+                                _settings.fasterwhisper_compute_type = type
+                            }
+                        }
+                    }
+
                     GpuComboBox {
                         id: fasterwhisperGpuComboBox
 
@@ -869,7 +913,7 @@ ColumnLayout {
 
                     Connections {
                         target: _settings
-                        function onParakeet_changed() { 
+                        function onParakeet_changed() {
                             parakeetThreadsSpinBox.spinBox.value = _settings.parakeet_cpu_threads < 1 ? 1 : _settings.parakeet_cpu_threads > 32 ? 32 : _settings.parakeet_cpu_threads
                         }
                     }
@@ -981,4 +1025,3 @@ ColumnLayout {
         Layout.fillHeight: true
     }
 }
-

@@ -2159,6 +2159,20 @@ X(whisper)
     void settings::reset_##name##_repetition_penalty() {                       \
         set_##name##_repetition_penalty(12);                                   \
     }                                                                          \
+    QString settings::name##_compute_type() const {                            \
+        return value(QStringLiteral("service/" #name "_compute_type"), "")     \
+            .toString();                                                       \
+    }                                                                          \
+    void settings::set_##name##_compute_type(const QString& value) {           \
+        if (name##_compute_type() != value) {                                  \
+            setValue(QStringLiteral("service/" #name "_compute_type"), value); \
+            emit name##_changed();                                             \
+            set_restart_required(true);                                        \
+        }                                                                      \
+    }                                                                          \
+    void settings::reset_##name##_compute_type() {                             \
+        set_##name##_compute_type("");                                         \
+    }                                                                          \
     void settings::reset_##name##_options() {                                  \
         reset_##name##_gpu_flash_attn();                                       \
         reset_##name##_cpu_threads();                                          \
@@ -2168,6 +2182,7 @@ X(whisper)
         reset_##name##_audioctx_size_value();                                  \
         reset_##name##_temperature();                                          \
         reset_##name##_repetition_penalty();                                   \
+        reset_##name##_compute_type();                                         \
     }
 WHISPER_ENGINE_TABLE
 #undef X

@@ -2732,7 +2732,6 @@ void models_manager::generate_checksums() {
     m_delayed_gen_checksum = false;
     m_models_for_gen_checksum.clear();
 
-    qDebug() << "generating checksums for:";
     std::for_each(m_models.cbegin(), m_models.cend(), [&](const auto& pair) {
         if (is_modelless_engine(pair.second.engine) && pair.second.urls.empty())
             return;
@@ -2742,10 +2741,19 @@ void models_manager::generate_checksums() {
             std::any_of(
                 pair.second.sup_models.cbegin(), pair.second.sup_models.cend(),
                 [](const auto& sup) { return sup.checksum.isEmpty(); })) {
-            qDebug() << pair.first;
             m_models_for_gen_checksum.insert(pair);
         }
     });
+
+    if (m_models_for_gen_checksum.empty()) {
+        // no models for checksum generation
+        return;
+    }
+
+    qDebug() << "generating checksums for:";
+    for (auto& [id, _] : m_models_for_gen_checksum) {
+        qDebug() << id;
+    }
 
     m_it_for_gen_checksum = m_models_for_gen_checksum.begin();
 

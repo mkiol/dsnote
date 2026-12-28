@@ -232,7 +232,8 @@ std::ostream& operator<<(std::ostream& os,
        << ", translate=" << config.translate
        << ", initial_prompt=" << config.initial_prompt.empty()
        << ", temperature=" << config.temperature
-       << ", repetition-penalty=" << config.repetition_penalty;
+       << ", repetition-penalty=" << config.repetition_penalty
+       << ", compute-type=" << config.compute_type;
     return os;
 }
 

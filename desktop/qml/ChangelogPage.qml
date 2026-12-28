@@ -18,9 +18,22 @@ DialogPage {
     }
 
     RichLabel {
-        text: "<p>" + qsTr("Speech to Text") + "</p>
+        text: "<p>" + qsTr("General") + "</p>
         <ul>
-        <li>Updated CrisperWhisper models from <i>nyra labs</i>. Large, Medium, Small and Turbo models are enabled for FasterWhisper engine.</li>
+        <li>Show missing models message if some of the model files are missing or outdated.
+            Users will see a notification indicating which models need to be re-downloaded.</li>
+        <li>Updated Chinese translation</li>
+        <li>Fix: Crash when no CUDA memory is available.
+            The application now handles the case when CUDA has no available memory gracefully instead of crashing.</li>
+        <li>Fix: All models were disabled after changing directory for storing model files.
+            The application now correctly enables models after updating the model storage path.</li>
+        </ul>
+        <p>" + qsTr("Speech to Text") + "</p>
+        <ul>
+        <li>Added new Parakeet TDT fine-tuned models, including <i>Parakeet Ultra</i>, which provides improved
+            transcription quality and faster inference.</li>
+        <li>Updated <i>CrisperWhisper</i> models. Large, Medium, Small and Turbo models are enabled for FasterWhisper engine.</li>
+        <li>Setting option to force specific \"compute-type\" in FasterWhisper</li>
         </ul>"
     }
 

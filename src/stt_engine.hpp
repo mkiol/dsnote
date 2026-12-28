@@ -125,6 +125,7 @@ class stt_engine {
         std::string initial_prompt;
         float temperature = 0.0;
         float repetition_penalty = 1.0;
+        std::string compute_type;  // used in faster-whisper
 
         auto operator<=>(const whisper_config_t&) const = default;
     };
@@ -188,8 +189,12 @@ class stt_engine {
     void set_sub_config(sub_config_t value) { m_config.sub_config = value; }
     bool stop_requested() const { return m_thread_exit_requested; }
     void set_insert_stats(bool value) { m_config.insert_stats = value; }
-    void set_inline_timestamp_template(std::string value) { m_config.inline_timestamp_template = std::move(value); }
-    void set_inline_timestamp_min_interval(int value) { m_config.inline_timestamp_min_interval = value; }
+    void set_inline_timestamp_template(std::string value) {
+        m_config.inline_timestamp_template = std::move(value);
+    }
+    void set_inline_timestamp_min_interval(int value) {
+        m_config.inline_timestamp_min_interval = value;
+    }
     auto whisper_config() const { return m_config.whisper_config; }
     void set_whisper_config(whisper_config_t whisper_config) {
         m_config.whisper_config.emplace(std::move(whisper_config));

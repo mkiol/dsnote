@@ -1268,7 +1268,6 @@
       ],
       "hidden": true
     },
-
     {
       "name": "Multilingual (FasterWhisper CrisperWhisper 2.0 Large)",
       "model_id": "multilang_fasterwhisper_crisperwhisper",
