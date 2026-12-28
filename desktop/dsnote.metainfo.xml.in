@@ -99,6 +99,14 @@
       <mediatype>application/x-subrip</mediatype>
   </provides>
   <releases>
+    <release version="4.9.2" date="2026-12-28">
+      <description>
+      <p>Speech to Text:</p>
+      <ul>
+      <li>Updated CrisperWhisper models from nyra labs. Large, Medium, Small and Turbo models are enabled for FasterWhisper engine.</li>
+      </ul>
+      </description>
+    </release>
     <release version="4.9.1" date="2026-12-17">
       <description>
       <p>General</p>
@@ -133,7 +141,7 @@
       </ul>
       <p>Speech to Text:</p>
       <ul>
-      <li>Support for Parakeet TDT model. Parakeet TDT is NVIDIA multilingual STT model designed for high-throughput speech to text transcription. 
+      <li>Support for Parakeet TDT model. Parakeet TDT is NVIDIA multilingual STT model designed for high-throughput speech to text transcription.
         The model automatically detects the language of the audio, therefore is enabled in 'Auto detected' category.
         The model works well on CPU but also supports Vulkan, CUDA and ROCm GPU acceleration.</li>
       <li>Support for 'Qwen3-ASR' 0.6B and 1.7B models. Qwen3-ASR is a multilingual STT model from the Qwen team,
@@ -190,7 +198,7 @@
       <li>Setting option to force dark or light user interface color appearance.
           Change if you observe problems with incorrect colors under a dark theme.</li>
       <li>Speech Note has been translated into Portuguese-Brazilian language.</li>
-      <li>Improved error message shown when 'ydotool' daeemon can't be connected. 
+      <li>Improved error message shown when 'ydotool' daeemon can't be connected.
           The message contains information about what error occurred and on what socket it occurred.</li>
       </ul>
       <p>Flatpak:</p>

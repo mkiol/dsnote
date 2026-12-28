@@ -14,6 +14,17 @@ DialogPage {
     title: qsTr("Changes")
 
     SectionLabel {
+        text: qsTr("Version %1").arg("4.9.2")
+    }
+
+    RichLabel {
+        text: "<p>" + qsTr("Speech to Text") + "</p>
+        <ul>
+        <li>Updated CrisperWhisper models from <i>nyra labs</i>. Large, Medium, Small and Turbo models are enabled for FasterWhisper engine.</li>
+        </ul>"
+    }
+
+    SectionLabel {
         text: qsTr("Version %1").arg("4.9.1")
     }
 
@@ -56,10 +67,10 @@ DialogPage {
         </ul>
         <p>" + qsTr("Speech to Text") + "</p>
         <ul>
-        <li>Support for <i>Parakeet</i> TDT model. Parakeet TDT is NVIDIA multilingual STT model designed for high-throughput speech to text transcription. 
+        <li>Support for <i>Parakeet</i> TDT model. Parakeet TDT is NVIDIA multilingual STT model designed for high-throughput speech to text transcription.
             The model automatically detects the language of the audio, therefore is enabled in <i>Auto detected</i> category.
             The model works well on CPU but also supports Vulkan, CUDA and ROCm GPU acceleration.
-            Parakeet TDT is available for the following languages: 
+            Parakeet TDT is available for the following languages:
             Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Italian, Latvian, Lithuanian,
             Maltese, Polish, Portuguese, Romanian, Slovak, Slovenian, Spanish, Swedish, Russian and Ukrainian.</li>
         <li>Support for <i>Qwen3-ASR</i> 0.6B and 1.7B models. Qwen3-ASR is a multilingual STT model from the Qwen team.
@@ -70,7 +81,7 @@ DialogPage {
             Italian, Japanese, Korean, Macedonian, Malay, Persian, Polish, Portuguese, Romanian, Russian, Spanish, Swedish, Tagalog, Thai, Turkish and Vietnamese.</li>
         <li>Inline timestamps in text output.
             A new output format is now available, displaying timestamps that show when each segment of text was recognized in the audio.
-            To enable new format set <i>Text format</i> to <i>Inline timestamps</i>. 
+            To enable new format set <i>Text format</i> to <i>Inline timestamps</i>.
             You can also customize the timestamp interval and format in the settings.</li>
         <li>Whisper Large finetuned 'AiLab' model for Latvian</li>
         <li>Improved transcription performance in <i>WhisperCpp</i>.
@@ -88,7 +99,6 @@ DialogPage {
         <li>Fixed dropped audio in <i>Always on</i> listening mode.
             Some speech was lost when decoding of the previous sentence took too long.
             Now everything you say is transcribed, even while long sentences are still being processed.</li>
-        </ul>
         </ul>
         <p>" + qsTr("Text to Speech") + "</p>
         <ul>
