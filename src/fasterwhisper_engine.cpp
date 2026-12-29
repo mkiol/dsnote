@@ -274,10 +274,10 @@ void fasterwhisper_engine::decode_speech(const f32_buf_t& buf) {
                                        ? "translate"
                                        : "transcribe",
                         "initial_prompt"_a =
-                            m_config.whisper_config->initial_prompt.empty()
+                            m_config.initial_prompt.empty()
                                 ? static_cast<py::object>(py::none())
-                                : static_cast<py::object>(py::str(
-                                      m_config.whisper_config->initial_prompt)),
+                                : static_cast<py::object>(
+                                      py::str(m_config.initial_prompt)),
                         "temperature"_a = std::clamp(
                             m_config.whisper_config->temperature, 0.0F, 1.0F),
                         "repetition_penalty"_a = std::clamp(

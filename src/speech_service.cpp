@@ -1436,7 +1436,7 @@ bool speech_service::is_new_stt_engine_required(
     models_manager::model_engine_t engine_type,
     const stt_engine::config_t &config) const {
     if (!m_stt_engine) return true;
-    auto &t = *m_stt_engine.get();
+    auto &t = *m_stt_engine;
     const auto &type = typeid(t);
 #define X(_name, _role, ...)                                             \
     if (engine_type ==                                                   \
@@ -1475,7 +1475,7 @@ bool speech_service::is_new_tts_engine_required(
         return true;
     }
 
-    auto &t = *m_tts_engine.get();
+    tts_engine &t = *m_tts_engine;
     const auto &type = typeid(t);
 #define X(_name, _role, ...)                                             \
     if (engine_type ==                                                   \
@@ -1626,6 +1626,9 @@ QString speech_service::restart_stt_engine(speech_mode_t speech_mode,
         config.cache_dir = settings::instance()->cache_dir().toStdString();
         config.insert_stats =
             get_value_from_options("insert_stats", false, options);
+        config.initial_prompt =
+            get_value_from_options("initial_prompt", QString{}, options)
+                .toStdString();
 #ifdef ARCH_ARM_32
         /* rnnoise on arm32 does not use any simd and therefore is extreamly
          * slow */
@@ -1647,9 +1650,6 @@ QString speech_service::restart_stt_engine(speech_mode_t speech_mode,
     stt_engine::whisper_config_t wc{};                                         \
     wc.translate =                                                             \
         !out_lang_id.isEmpty() && out_lang_id == "en" && config.lang != "en";  \
-    wc.initial_prompt =                                                        \
-        get_value_from_options("initial_prompt", QString{}, options)           \
-            .toStdString();                                                    \
     wc.temperature = 0.0F;                                                     \
     wc.repetition_penalty = 1.2F;                                              \
     wc.compute_type =                                                          \
@@ -1738,12 +1738,6 @@ QString speech_service::restart_stt_engine(speech_mode_t speech_mode,
         }
         if (model_config->stt->engine ==
             models_manager::model_engine_t::stt_qwen3asr) {
-            // initial_prompt is used as qwen3-asr context
-            stt_engine::whisper_config_t wc{};
-            wc.initial_prompt =
-                get_value_from_options("initial_prompt", QString{}, options)
-                    .toStdString();
-            config.whisper_config.emplace(std::move(wc));
             if (settings::instance()->qwen3asr_use_gpu() &&
                 settings::instance()->has_qwen3asr_gpu_device()) {
                 if (auto device = make_gpu_device<stt_engine>(
@@ -1850,6 +1844,7 @@ QString speech_service::restart_stt_engine(speech_mode_t speech_mode,
                 config.inline_timestamp_template);
             m_stt_engine->set_inline_timestamp_min_interval(
                 config.inline_timestamp_min_interval);
+            m_stt_engine->set_initial_prompt(std::move(config.initial_prompt));
             if (config.whisper_config.has_value()) {
                 m_stt_engine->set_whisper_config(
                     std::move(*config.whisper_config));

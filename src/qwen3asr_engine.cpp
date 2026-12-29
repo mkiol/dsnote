@@ -387,10 +387,9 @@ void qwen3asr_engine::decode_speech(const f32_buf_t& buf) {
 
             auto results = m_model->attr("transcribe")(
                 "audio"_a = py::make_tuple(array, k_sample_rate),
-                "context"_a =
-                    m_config.whisper_config.has_value()
-                        ? make_context(m_config.whisper_config->initial_prompt)
-                        : std::string{},
+                "context"_a = m_config.initial_prompt.empty()
+                                  ? std::string{}
+                                  : make_context(m_config.initial_prompt),
                 "language"_a =
                     m_lang_name.empty()
                         ? static_cast<py::object>(py::none())

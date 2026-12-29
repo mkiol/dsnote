@@ -230,7 +230,6 @@ std::ostream& operator<<(std::ostream& os,
        << ", audio-ctx-conf=" << config.audio_ctx_conf
        << ", audio-ctx-conf-size=" << config.audio_ctx_size
        << ", translate=" << config.translate
-       << ", initial_prompt=" << config.initial_prompt.empty()
        << ", temperature=" << config.temperature
        << ", repetition-penalty=" << config.repetition_penalty
        << ", compute-type=" << config.compute_type;
@@ -247,6 +246,7 @@ std::ostream& operator<<(std::ostream& os, const stt_engine::config_t& config) {
        << ", text-format=" << config.text_format
        << ", options=" << config.options
        << ", insert-stats=" << config.insert_stats
+       << ", initial_prompt=" << config.initial_prompt.size()
        << ", use-denoiser=" << config.use_denoiser
        << ", use-gpu=" << config.use_gpu << ", gpu-device=["
        << config.gpu_device << ']' << ", sub-config=[" << config.sub_config

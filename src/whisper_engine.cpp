@@ -550,9 +550,8 @@ void whisper_engine::decode_speech(const f32_buf_t& buf) {
                     std::numeric_limits<int>::max())),
                 1500);
         }
-        if (!m_config.whisper_config->initial_prompt.empty()) {
-            m_wparams.initial_prompt =
-                m_config.whisper_config->initial_prompt.c_str();
+        if (!m_config.initial_prompt.empty()) {
+            m_wparams.initial_prompt = m_config.initial_prompt.c_str();
         }
     }
     LOGD("audio_ctx: " << m_wparams.audio_ctx);

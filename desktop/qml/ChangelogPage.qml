@@ -37,8 +37,9 @@ DialogPage {
         <ul>
         <li>Added new Parakeet TDT fine-tuned models, including <i>Parakeet Ultra</i>, which provides improved
             transcription quality and faster inference.</li>
-        <li>Updated <i>CrisperWhisper</i> models. Large, Medium, Small and Turbo models are enabled for FasterWhisper engine.</li>
+        <li>Updated <i>CrisperWhisper</i> models. Now Large, Medium, Small and Turbo models are enabled for FasterWhisper engine.</li>
         <li>Setting option to force specific \"compute-type\" in FasterWhisper</li>
+        <li>Fix: The model was reloaded on every note change, delaying the start of transcoding.</li>
         </ul>"
     }
 

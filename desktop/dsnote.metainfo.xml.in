@@ -99,24 +99,30 @@
       <mediatype>application/x-subrip</mediatype>
   </provides>
   <releases>
-    <release version="4.9.2" date="2026-12-28">
+    <release version="4.9.2" date="2026-12-29">
       <description>
         <p>General:</p>
         <ul>
         <li>Show missing models message if some of the model files are missing or outdated.
           Users will see a notification indicating which models need to be re-downloaded.</li>
-        <li>Updated Chinese translation</li>
         <li>Fix: Crash when no CUDA memory is available.
           The application now handles the case when CUDA has no available memory gracefully instead of crashing.</li>
         <li>Fix: All models were disabled after changing directory for storing model files.
           The application now correctly enables models after updating the model storage path.</li>
         </ul>
+        <p>User Interface:</p>
+        <ul>
+        <li>Updated Chinese translation</li>
+        <li>Fix: Invalid model name in system tray menu</li>
+        <li>Fix: Closing the app window exited the whole application despite the system tray icon being enabled.</li>
+        </ul>
         <p>Speech to Text:</p>
         <ul>
+        <li>Added new Parakeet TDT fine-tuned models, including 'Parakeet Ultra', which provides improved
+          transcription quality and faster inference.</li>
         <li>Updated 'CrisperWhisper' models. Now Large, Medium, Small and Turbo models are enabled for FasterWhisper engine.</li>
-        <li>Fix: Setting option to force specific compute-type in FasterWhisper.</li>
-        <li>Enabled Parakeet fine-tuned models including 'Parakeet Ultra' which provides
-          improved transcription quality and faster inference.</li>
+        <li>Setting option to force specific 'compute-type' in FasterWhisper.</li>
+        <li>Fix: The model was reloaded on every note change, delaying the start of transcoding.</li>
         </ul>
       </description>
     </release>

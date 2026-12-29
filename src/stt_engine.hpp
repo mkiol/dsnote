@@ -122,7 +122,6 @@ class stt_engine {
         unsigned int beam_search = 5;
         audio_ctx_conf_t audio_ctx_conf = audio_ctx_conf_t::dynamic;
         int audio_ctx_size = 1500;
-        std::string initial_prompt;
         float temperature = 0.0;
         float repetition_penalty = 1.0;
         std::string compute_type;  // used in faster-whisper
@@ -151,6 +150,7 @@ class stt_engine {
         gpu_device_t gpu_device;
         std::vector<int> available_devices;
         sub_config_t sub_config;
+        std::string initial_prompt;
         std::optional<whisper_config_t> whisper_config;
 
         bool has_option(char c) const {
@@ -194,6 +194,9 @@ class stt_engine {
     }
     void set_inline_timestamp_min_interval(int value) {
         m_config.inline_timestamp_min_interval = value;
+    }
+    void set_initial_prompt(std::string value) {
+        m_config.initial_prompt = std::move(value);
     }
     auto whisper_config() const { return m_config.whisper_config; }
     void set_whisper_config(whisper_config_t whisper_config) {
