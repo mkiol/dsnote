@@ -4231,7 +4231,7 @@ QString dsnote_app::model_name(const QString &model_id,
 
     auto l = it.value().toStringList();
 
-    return l.isEmpty() ? QString{} : l.front();
+    return l.size() < 2 ? QString{} : l.at(1);
 }
 
 QString dsnote_app::active_stt_model_name() const {
