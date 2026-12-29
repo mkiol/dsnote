@@ -252,6 +252,15 @@ ApplicationWindow {
     visible: false
     header: MainToolBar {}
     onActiveChanged: update_dektop_notification()
+    onClosing: (event) => {
+        if (_settings.use_tray) {
+            // when tray icon is enabled, hide window instead of closing
+            event.accepted = false
+            visible = false
+        } else {
+            event.accepted = true
+        }
+    }
 
     Component {
         id: refVoiceHelpMessage
