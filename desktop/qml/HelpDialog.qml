@@ -1,4 +1,4 @@
-/* Copyright (C) 2024-2025 Michal Kosciesza <michal@mkiol.net>
+/* Copyright (C) 2024-2026 Michal Kosciesza <michal@mkiol.net>
  *
  * This Source Code Form is subject to the terms of the Mozilla Public
  * License, v. 2.0. If a copy of the MPL was not distributed with this
@@ -21,7 +21,7 @@ Dialog {
     bottomInset: appWin.padding
     modal: true
 
-    width: flick.width - (2 * appWin.padding)
+    width: flick.width + (flick.ScrollBar.vertical.visible ? (root.mirrored ? rightPadding : leftPadding) : rightPadding + leftPadding)
     height: flick.height + header.height + footer.height + topPadding + bottomPadding + bottomInset
 
     Component.onCompleted: {
@@ -34,7 +34,7 @@ Dialog {
         width: contentWidth
         height: Math.min(contentHeight, root.parentHeight -
                          root.header.height - root.footer.height - root.topPadding - root.bottomPadding - root.bottomInset)
-        contentWidth: Math.min(column.implicitWidth, root.parentWidth - root.leftPadding - root.rightPadding)
+        contentWidth: Math.min(column.implicitWidth, root.parentWidth - root.leftPadding - root.rightPadding) - root.leftPadding - root.rightPadding
         contentHeight: column.height
         clip: true
 
@@ -46,8 +46,8 @@ Dialog {
             id: column
 
             width: Math.min(column.implicitWidth - appWin.padding, root.parentWidth - root.leftPadding - root.rightPadding - 4 * appWin.padding) -
-                    (((!root.mirrored && flick.ScrollBar.vertical.visible) ? flick.ScrollBar.vertical.width : root.rightPadding) + x)
-            x: (root.mirrored && flick.ScrollBar.vertical.visible) ? flick.ScrollBar.vertical.width : 0
+                    (((!root.mirrored && flick.ScrollBar.vertical.visible) ? 3 * flick.ScrollBar.vertical.width : root.rightPadding) + x)
+            x: (root.mirrored && flick.ScrollBar.vertical.visible) ? 2 * flick.ScrollBar.vertical.width : 0
         }
     }
 }

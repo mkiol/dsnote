@@ -441,22 +441,22 @@ DialogPage {
                 }
 
                 contentItem: RowLayout {
-                    anchors.top: parent.top
-                    anchors.bottom: parent.bottom
+                    anchors.verticalCenter: parent.verticalCenter
                     Text {
                         text: packDelegate.text
                         font: packDelegate.font
                         color: root.textColor
                         elide: Text.ElideRight
                         verticalAlignment: Text.AlignVCenter
+                        horizontalAlignment: Text.AlignLeft
                         Layout.alignment: Qt.AlignVCenter
                         Layout.fillWidth: true
-                        horizontalAlignment: Text.AlignLeft
+                        Layout.fillHeight: true
                     }
 
                     BusyIndicator {
                         visible: !model.available
-                        height: parent.height
+                        Layout.fillHeight: true
                         Layout.alignment: Qt.AlignVCenter
                         running: model.downloading
                     }
@@ -464,6 +464,7 @@ DialogPage {
                     Row {
                         visible: model.available
                         Layout.alignment: Qt.AlignVCenter
+                        Layout.fillHeight: true
                         spacing: 0
                         Label {
                             color: root.textColor
@@ -546,14 +547,14 @@ DialogPage {
                 }
 
                 contentItem: RowLayout {
-                    anchors.top: parent.top
-                    anchors.bottom: parent.bottom
+                    anchors.verticalCenter: parent.verticalCenter
                     Label {
                         text: model.name
                         elide: Text.ElideRight
                         verticalAlignment: Text.AlignVCenter
                         Layout.alignment: Qt.AlignVCenter
                         Layout.fillWidth: true
+                        Layout.fillHeight: true
                     }
 
                     Button {
@@ -686,7 +687,7 @@ DialogPage {
             property string packName: ""
             readonly property bool langsView: langId.length === 0
             readonly property bool packView: packId.length !== 0
-            
+
             Layout.fillWidth: true
             focus: true
             clip: true

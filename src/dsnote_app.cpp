@@ -5715,6 +5715,14 @@ bool dsnote_app::feature_hotkeys_portal() const {
 #endif
 }
 
+bool dsnote_app::feature_hotkeys_x11() const {
+#ifdef USE_DESKTOP
+    return m_gs_manager.is_x11_supported();
+#else
+    return false;
+#endif
+}
+
 bool dsnote_app::feature_pinyin() const {
     return feature_available("pinyin", false);
 }

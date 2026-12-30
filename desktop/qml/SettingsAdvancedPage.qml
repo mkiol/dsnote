@@ -94,8 +94,8 @@ ColumnLayout {
         optionName: "inactivity_reset_timeout_sec"
         text: qsTranslate("SettingsPage", "Inactivity timeout")
         unitName: "s"
-        toolTipText: qsTranslate("SettingsPage", "After a specified number of seconds of inactivity, the model will be unloaded to free up memory.") + " " + 
-                     qsTranslate("SettingsPage", "Lower values save memory but slow down the next response, as model needs to be reloaded.") + " " + 
+        toolTipText: qsTranslate("SettingsPage", "After a specified number of seconds of inactivity, the model will be unloaded to free up memory.") + " " +
+                     qsTranslate("SettingsPage", "Lower values save memory but slow down the next response, as model needs to be reloaded.") + " " +
                      qsTranslate("SettingsPage", "Higher values keep responses fast but hold memory longer.")
     }
 
@@ -105,7 +105,7 @@ ColumnLayout {
 
         ToolTip.delay: Qt.styleHints.mousePressAndHoldInterval
         ToolTip.visible: hovered
-        ToolTip.text: qsTranslate("SettingsPage", "Unloads all active models to free up memory.") + " " + 
+        ToolTip.text: qsTranslate("SettingsPage", "Unloads all active models to free up memory.") + " " +
                       qsTranslate("SettingsPage", "Models will reload automatically when needed.")
         hoverEnabled: true
     }
@@ -327,7 +327,7 @@ ColumnLayout {
 
     CheckBox {
         id: scanFlagParlerTtsCheckbox
-        
+
         visible: _settings.py_scan_mode === Settings.PyScanOffAllEnabled
         checked: _settings.scan_flags & Settings.ScanFlagParlerTtsEnabledWhenOffAll
         text: qsTranslate("SettingsPage", "Assume %1 is available").arg("<i>Parler TTS</i>")
@@ -489,14 +489,14 @@ ColumnLayout {
     ComboBoxForm {
         id: hotkeysCombo
 
-        visible: app.feature_hotkeys && app.feature_hotkeys_portal && _settings.is_xcb()
+        visible: app.feature_hotkeys && app.feature_hotkeys_portal && app.feature_hotkeys_x11
         label.text: qsTranslate("SettingsPage", "Global keyboard shortcuts method")
         toolTip: qsTranslate("SettingsPage", "Method used to set global keyboard shortcuts.")
         comboBox {
             currentIndex: {
                 if (_settings.hotkeys_type === Settings.HotkeysTypeX11) return 0
                 if (_settings.hotkeys_type === Settings.HotkeysTypePortal) return 1
-                return _settings.is_xcb() ? 0 : 1
+                return app.feature_hotkeys_x11 ? 0 : 1
             }
             model: [
                 "X11",

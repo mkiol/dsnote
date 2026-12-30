@@ -22,6 +22,7 @@ GridLayout {
     property bool compact: true
     property bool scanning: false
     property int psize: 500
+    property bool mirrored: false
 
     signal resetClicked()
 
@@ -31,17 +32,17 @@ GridLayout {
 
     Label {
         id: _label
-
-        Layout.preferredWidth: root.verticalMode ? psize * 2 : psize
+        Layout.fillWidth: root.verticalMode
+        wrapMode: root.verticalMode ? Text.WordWrap : Text.NoWrap
+        Layout.leftMargin: root.mirrored ? 3 * appWin.padding : 0
     }
 
     TextField {
         id: _textField
 
         enabled: !root.scanning
-        Layout.preferredWidth: (root.verticalMode ? psize * 2 : (psize - (_scanButton.width + _resetButton.width + 2 * root.columnSpacing))) - 3 * appWin.padding
-        Layout.leftMargin: root.verticalMode ? appWin.padding : 0
-        Layout.rightMargin: root.verticalMode ? 3 * appWin.padding : 0
+        Layout.fillWidth: true
+        Layout.leftMargin: root.mirrored ? 3* appWin.padding : appWin.padding
         color: appWin.appTextColor
 
         TextContextMenu {}
@@ -50,8 +51,8 @@ GridLayout {
     RowLayout {
         id: buttonRow
 
-        Layout.leftMargin: root.verticalMode ? appWin.padding : 0
-        Layout.rightMargin: root.verticalMode ? 0 : 3 * appWin.padding
+        Layout.leftMargin: root.verticalMode ? appWin.padding : (root.mirrored  ? appWin.padding : 0)
+        Layout.rightMargin: root.verticalMode ? (root.mirrored  ? appWin.padding : 0) : 2 * appWin.padding
 
         Button {
             id: _scanButton

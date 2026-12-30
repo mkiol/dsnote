@@ -47,7 +47,7 @@ ColumnLayout {
     Button {
         id: gsConfButton
 
-        visible: _settings.hotkeys_enabled && app.feature_hotkeys && _settings.hotkeys_type === Settings.HotkeysTypeX11
+        visible: _settings.hotkeys_enabled && app.feature_hotkeys && app.feature_hotkeys_x11 && _settings.hotkeys_type === Settings.HotkeysTypeX11
         text: qsTranslate("SettingsPage", "Configure global keyboard shortcuts")
         Layout.leftMargin: appWin.padding
         onClicked: {
@@ -73,13 +73,15 @@ ColumnLayout {
         id: hotkeysEditDialog
 
         HelpDialog {
+            id: dialog
+
             title: qsTranslate("SettingsPage", "Global keyboard shortcuts")
             Repeater {
                 model: _settings.hotkeys_table
                 ShortcutForm {
                     verticalMode: root.verticalMode
+                    mirrored: dialog.mirrored
                     psize: (appWin.width / 2) - (4 * appWin.padding)
-                    visible: _settings.hotkeys_enabled && app.feature_hotkeys
                     label: modelData[1]
                     text: modelData[2]
                     onTextChanged: _settings.set_hotkey(modelData[0], text);
@@ -182,4 +184,3 @@ ColumnLayout {
         Layout.fillHeight: true
     }
 }
-

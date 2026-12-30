@@ -61,6 +61,7 @@
     X(fake_keyboard_ydo) \
     X(hotkeys)           \
     X(hotkeys_portal)    \
+    X(hotkeys_x11)       \
     X(pinyin)
 
 // name, name_str
