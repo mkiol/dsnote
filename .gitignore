@@ -24,8 +24,8 @@ bak
 flatpak/.*
 flatpak/*.sh
 
-deb/noble
-deb/plucky
+deb/old
+deb/build
 
 arch/local
 arch/*/dsnote

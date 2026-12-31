@@ -2,10 +2,23 @@
 
 set -e
 
-VERSION="4.9.1"
+# set VERSION_CODENAME based on /etc/os-release
+source /etc/os-release
+
+VERSION="4.9.2"
 REV="1"
 ARCH="amd64"
-DIST="resolute"
+
+DIST=$VERSION_CODENAME
+# DIST="resolute"
+# DIST="trixie"
+
+if [ -z "$DIST" ]; then
+    echo "Failed to detect distro name"
+    exit 1
+fi
+
+echo "Building version ${VERSION} for ${DIST}"
 
 LDIR="$(
     cd "$(dirname "$0")"
@@ -21,7 +34,6 @@ mkdir -p "$BUILDDIR" && cd "$BUILDDIR"
 
 CMAKE="-DCMAKE_BUILD_TYPE=Release \
        -DCMAKE_INSTALL_PREFIX=/usr \
-       -DWITH_X11_FEATURES=OFF \
        -DBUILD_VOSK=OFF \
        -DDOWNLOAD_VOSK=ON \
        -DBUILD_WHISPERCPP_VULKAN=ON \
@@ -29,13 +41,13 @@ CMAKE="-DCMAKE_BUILD_TYPE=Release \
        -DBUILD_TAGLIB=OFF \
        -DBUILD_XZ=OFF \
        -DBUILD_LIBARCHIVE=OFF \
-       -DBUILD_PCRE2=OFF
+       -DBUILD_PCRE2=OFF \
        -Wno-dev"
 
 # Build for CUDA if needed packages are found
-# Building for the 'native' CUDA architecture means that a binary will be compiled 
-# only for the currently installed NVIDIA GPU. To support multiple NVIDIA GPU architectures, 
-# insert a list of architectures into CMAKE_CUDA_ARCHITECTURES, or remove 
+# Building for the 'native' CUDA architecture means that a binary will be compiled
+# only for the currently installed NVIDIA GPU. To support multiple NVIDIA GPU architectures,
+# insert a list of architectures into CMAKE_CUDA_ARCHITECTURES, or remove
 # CMAKE_CUDA_ARCHITECTURES completely to compile with support for a wide range of GPUs.
 dpkg -s nvidia-cuda-dev &> /dev/null && CUDA1=true || CUDA1=false
 dpkg -s nvidia-cuda-toolkit &> /dev/null && CUDA2=true || CUDA2=false
@@ -51,7 +63,13 @@ $TEST_BUILD && CMAKE+=" -DBUILD_BERGAMOT=OFF -DBUILD_RHVOICE=OFF -DBUILD_RHVOICE
 
 cmake "$SOURCEDIR" $CMAKE
 
-test $(nproc) -gt 2 && make -j$(($(nproc)-2)) || make
+# Determine number of jobs in make: ~2 GB per job for C++ compilation
+mem_jobs=$(free -k | awk '/^Mem:/{print int($2/(2*1024*1024))}')
+cpu_jobs=$(nproc)
+make_jobs=$(( mem_jobs < cpu_jobs ? mem_jobs : cpu_jobs ))
+echo "Using ${make_jobs} jobs for building"
+
+make -j${make_jobs}
 
 mkdir -p "$DS_DEB"
 

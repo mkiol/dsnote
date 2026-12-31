@@ -15,7 +15,7 @@ sudo apt install \
     qml6-module-qtquick-templates qt6-l10n-tools qt6-base-dev-tools \
     libnoise-dev librubberband-dev libtag-dev meson \
     zlib1g-dev libarchive-dev liblzma-dev libpcre2-dev libshaderc-dev \
-    glslc
+    glslc libxkbcommon-dev libxkbcommon-x11-dev
 ```
 
 **Note:** The makedeb.sh script now builds most dependencies statically (libfmt, libopenblas, etc.) to ensure compatibility across different Ubuntu versions.
