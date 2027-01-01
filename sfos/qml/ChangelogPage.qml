@@ -48,6 +48,7 @@ Page {
                 <ul>
                 <li>Added new Parakeet TDT fine-tuned models, including <i>Parakeet Ultra</i>, which provides improved
                     transcription quality and faster inference.</li>
+                <li>New supported languages in Whisper: Galician, Urdu</li>
                 <li>Fix: The model was reloaded on every note change, delaying the start of transcoding.</li>
                 </ul>
                 <p>" + qsTr("Translator") + "</p>

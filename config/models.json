@@ -4418,6 +4418,90 @@
       "lang_id": "af"
     },
     {
+      "name": "Galego (FasterWhisper Tiny)",
+      "model_id": "gl_fasterwhisper_tiny",
+      "model_alias_of": "multilang_fasterwhisper_tiny",
+      "lang_id": "gl"
+    },
+    {
+      "name": "Galego (FasterWhisper Base)",
+      "model_id": "gl_fasterwhisper_base",
+      "model_alias_of": "multilang_fasterwhisper_base",
+      "lang_id": "gl"
+    },
+    {
+      "name": "Galego (FasterWhisper Small)",
+      "model_id": "gl_fasterwhisper_small",
+      "model_alias_of": "multilang_fasterwhisper_small",
+      "lang_id": "gl"
+    },
+    {
+      "name": "Galego (FasterWhisper Medium)",
+      "model_id": "gl_fasterwhisper_medium",
+      "model_alias_of": "multilang_fasterwhisper_medium",
+      "lang_id": "gl"
+    },
+    {
+      "name": "Galego (FasterWhisper Large-v3)",
+      "model_id": "gl_fasterwhisper_large3",
+      "model_alias_of": "multilang_fasterwhisper_large3",
+      "lang_id": "gl"
+    },
+    {
+      "name": "Galego (FasterWhisper Large-v3 Turbo)",
+      "model_id": "gl_fasterwhisper_large3_turbo",
+      "model_alias_of": "multilang_fasterwhisper_large3_turbo",
+      "lang_id": "gl"
+    },
+    {
+      "name": "Galego (FasterWhisper Large-v2)",
+      "model_id": "gl_fasterwhisper_large2",
+      "model_alias_of": "multilang_fasterwhisper_large2",
+      "lang_id": "gl"
+    },
+    {
+      "name": "اُردُو (FasterWhisper Tiny)",
+      "model_id": "ur_fasterwhisper_tiny",
+      "model_alias_of": "multilang_fasterwhisper_tiny",
+      "lang_id": "ur"
+    },
+    {
+      "name": "اُردُو (FasterWhisper Base)",
+      "model_id": "ur_fasterwhisper_base",
+      "model_alias_of": "multilang_fasterwhisper_base",
+      "lang_id": "ur"
+    },
+    {
+      "name": "اُردُو (FasterWhisper Small)",
+      "model_id": "ur_fasterwhisper_small",
+      "model_alias_of": "multilang_fasterwhisper_small",
+      "lang_id": "ur"
+    },
+    {
+      "name": "اُردُو (FasterWhisper Medium)",
+      "model_id": "ur_fasterwhisper_medium",
+      "model_alias_of": "multilang_fasterwhisper_medium",
+      "lang_id": "ur"
+    },
+    {
+      "name": "اُردُو (FasterWhisper Large-v3)",
+      "model_id": "ur_fasterwhisper_large3",
+      "model_alias_of": "multilang_fasterwhisper_large3",
+      "lang_id": "ur"
+    },
+    {
+      "name": "اُردُو (FasterWhisper Large-v3 Turbo)",
+      "model_id": "ur_fasterwhisper_large3_turbo",
+      "model_alias_of": "multilang_fasterwhisper_large3_turbo",
+      "lang_id": "ur"
+    },
+    {
+      "name": "اُردُو (FasterWhisper Large-v2)",
+      "model_id": "ur_fasterwhisper_large2",
+      "model_alias_of": "multilang_fasterwhisper_large2",
+      "lang_id": "ur"
+    },
+    {
       "name": "עברית (FasterWhisper Tiny)",
       "model_id": "he_fasterwhisper_tiny",
       "model_alias_of": "multilang_fasterwhisper_tiny",
@@ -8176,6 +8260,90 @@
       "model_id": "af_whisper_large2",
       "model_alias_of": "multilang_whisper_large2",
       "lang_id": "af"
+    },
+    {
+      "name": "Galego (WhisperCpp Tiny)",
+      "model_id": "gl_whisper_tiny",
+      "model_alias_of": "multilang_whisper_tiny",
+      "lang_id": "gl"
+    },
+    {
+      "name": "Galego (WhisperCpp Base)",
+      "model_id": "gl_whisper_base",
+      "model_alias_of": "multilang_whisper_base",
+      "lang_id": "gl"
+    },
+    {
+      "name": "Galego (WhisperCpp Small)",
+      "model_id": "gl_whisper_small",
+      "model_alias_of": "multilang_whisper_small",
+      "lang_id": "gl"
+    },
+    {
+      "name": "Galego (WhisperCpp Medium)",
+      "model_id": "gl_whisper_medium",
+      "model_alias_of": "multilang_whisper_medium",
+      "lang_id": "gl"
+    },
+    {
+      "name": "Galego (WhisperCpp Large-v3)",
+      "model_id": "gl_whisper_large",
+      "model_alias_of": "multilang_whisper_large",
+      "lang_id": "gl"
+    },
+    {
+      "name": "Galego (WhisperCpp Large-v3 Turbo)",
+      "model_id": "gl_whisper_large3_turbo",
+      "model_alias_of": "multilang_whisper_large3_turbo",
+      "lang_id": "gl"
+    },
+    {
+      "name": "Galego (WhisperCpp Large-v2)",
+      "model_id": "gl_whisper_large2",
+      "model_alias_of": "multilang_whisper_large2",
+      "lang_id": "gl"
+    },
+    {
+      "name": "اُردُو (WhisperCpp Tiny)",
+      "model_id": "ur_whisper_tiny",
+      "model_alias_of": "multilang_whisper_tiny",
+      "lang_id": "ur"
+    },
+    {
+      "name": "اُردُو (WhisperCpp Base)",
+      "model_id": "ur_whisper_base",
+      "model_alias_of": "multilang_whisper_base",
+      "lang_id": "ur"
+    },
+    {
+      "name": "اُردُو (WhisperCpp Small)",
+      "model_id": "ur_whisper_small",
+      "model_alias_of": "multilang_whisper_small",
+      "lang_id": "ur"
+    },
+    {
+      "name": "اُردُو (WhisperCpp Medium)",
+      "model_id": "ur_whisper_medium",
+      "model_alias_of": "multilang_whisper_medium",
+      "lang_id": "ur"
+    },
+    {
+      "name": "اُردُو (WhisperCpp Large-v3)",
+      "model_id": "ur_whisper_large",
+      "model_alias_of": "multilang_whisper_large",
+      "lang_id": "ur"
+    },
+    {
+      "name": "اُردُو (WhisperCpp Large-v3 Turbo)",
+      "model_id": "ur_whisper_large3_turbo",
+      "model_alias_of": "multilang_whisper_large3_turbo",
+      "lang_id": "ur"
+    },
+    {
+      "name": "اُردُو (WhisperCpp Large-v2)",
+      "model_id": "ur_whisper_large2",
+      "model_alias_of": "multilang_whisper_large2",
+      "lang_id": "ur"
     },
     {
       "name": "עברית (WhisperCpp Tiny)",
@@ -39429,6 +39597,30 @@
       "id": "af_fasterwhisper",
       "engine": "stt_fasterwhisper",
       "lang_id": "af"
+    },
+    {
+      "name": "Galego (FasterWhisper)",
+      "id": "gl_fasterwhisper",
+      "engine": "stt_fasterwhisper",
+      "lang_id": "gl"
+    },
+    {
+      "name": "Galego (WhisperCpp)",
+      "id": "gl_whisper",
+      "engine": "stt_whisper",
+      "lang_id": "gl"
+    },
+    {
+      "name": "اُردُو (FasterWhisper)",
+      "id": "ur_fasterwhisper",
+      "engine": "stt_fasterwhisper",
+      "lang_id": "ur"
+    },
+    {
+      "name": "اُردُو (WhisperCpp)",
+      "id": "ur_whisper",
+      "engine": "stt_whisper",
+      "lang_id": "ur"
     },
     {
       "name": "Afrikaans (WhisperCpp)",
