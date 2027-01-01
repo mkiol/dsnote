@@ -6898,7 +6898,7 @@ void dsnote_app::update_stt_auto_lang(QString lang_id) {
 
     qDebug() << "stt auto lang changed:" << m_stt_auto_lang_id << "=>"
              << lang_id;
-    m_stt_auto_lang_id = lang_id;
+    m_stt_auto_lang_id = std::move(lang_id);
     emit stt_auto_lang_changed();
 }
 
@@ -7003,7 +7003,8 @@ QString dsnote_app::stt_auto_lang_name() const {
         {QStringLiteral("ba"), tr("Bashkir")},
         {QStringLiteral("jw"), tr("Javanese")},
         {QStringLiteral("su"), tr("Sundanese")},
-        {QStringLiteral("yue"), tr("Cantonese")}};
+        {QStringLiteral("yue"), tr("Cantonese")},
+    };
 
     auto it = langs.find(m_stt_auto_lang_id);
     if (it == langs.end()) return {};

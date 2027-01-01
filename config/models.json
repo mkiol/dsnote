@@ -247,6 +247,11 @@
       "id": "gu"
     },
     {
+      "name": "Galego",
+      "name_en": "Galician",
+      "id": "gl"
+    },
+    {
       "name": "Oʻzbekcha",
       "name_en": "Uzbek",
       "id": "uz"
@@ -385,6 +390,11 @@
       "name": "اُردُو",
       "name_en": "Urdu",
       "id": "ur"
+    },
+    {
+      "name": "ئۇيغۇرچە",
+      "name_en": "Uighur",
+      "id": "ug"
     }
   ],
   "models": [
@@ -31058,19 +31068,65 @@
       "options": "an"
     },
     {
+      "name": "English to Afrikaans",
+      "model_id": "en_bergamot_enaf",
+      "engine": "mnt_bergamot",
+      "lang_id": "en",
+      "trg_lang_id": "af",
+      "checksum": "4ed75176",
+      "checksum_quick": "5f192572",
+      "size": "25637734",
+      "comp": "dirgz",
+      "urls": [
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-af/lex.50.50.enaf.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-af/model.enaf.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-af/vocab.enaf.spm.gz"
+      ],
+      "license": {
+        "id": "MPL 2.0",
+        "name": "Mozilla Public License Version 2.0",
+        "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+        "accept_required": false
+      },
+      "recommended_model": "af_bergamot_afen"
+    },
+    {
+      "name": "Afrikaans na Engels (Afrikaans to English)",
+      "model_id": "af_bergamot_afen",
+      "engine": "mnt_bergamot",
+      "lang_id": "af",
+      "trg_lang_id": "en",
+      "checksum": "22e72c9a",
+      "checksum_quick": "4a500e7d",
+      "size": "26021945",
+      "comp": "dirgz",
+      "urls": [
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/af-en/lex.50.50.afen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/af-en/model.afen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/af-en/vocab.afen.spm.gz"
+      ],
+      "license": {
+        "id": "MPL 2.0",
+        "name": "Mozilla Public License Version 2.0",
+        "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+        "accept_required": false
+      },
+      "recommended_model": "en_bergamot_enaf"
+    },
+    {
       "name": "English to Arabic",
       "model_id": "en_bergamot_enar",
       "engine": "mnt_bergamot",
       "lang_id": "en",
       "trg_lang_id": "ar",
-      "checksum": "d8d9890e",
-      "checksum_quick": "b9cebffb",
-      "size": "34276865",
+      "checksum": "7af4835",
+      "checksum_quick": "bafe2b4e",
+      "size": "24915968",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ar/lex.50.50.enar.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ar/model.enar.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ar/vocab.enar.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ar/lex.50.50.enar.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ar/model.enar.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ar/vocab.enar.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31091,9 +31147,9 @@
       "size": "33131085",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ar-en/lex.50.50.aren.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ar-en/model.aren.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ar-en/vocab.aren.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ar-en/lex.50.50.aren.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ar-en/model.aren.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ar-en/vocab.aren.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31109,15 +31165,15 @@
       "engine": "mnt_bergamot",
       "lang_id": "en",
       "trg_lang_id": "az",
-      "checksum": "dbdfb72",
-      "checksum_quick": "e5a5e987",
-      "size": "15363608",
+      "checksum": "1765b5ac",
+      "checksum_quick": "aa229913",
+      "size": "25128598",
       "comp": "dirgz",
       "score": 0,
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-az/lex.50.50.enaz.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-az/model.enaz.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-az/vocab.enaz.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-az/lex.50.50.enaz.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-az/model.enaz.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-az/vocab.enaz.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31133,15 +31189,14 @@
       "engine": "mnt_bergamot",
       "lang_id": "az",
       "trg_lang_id": "en",
-      "checksum": "a27ac43e",
-      "checksum_quick": "7a5927a9",
-      "size": "15426172",
+      "checksum": "ececa984",
+      "checksum_quick": "562082c0",
+      "size": "25807442",
       "comp": "dirgz",
-      "score": 0,
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/az-en/lex.50.50.azen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/az-en/model.azen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/az-en/vocab.azen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/az-en/lex.50.50.azen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/az-en/model.azen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/az-en/vocab.azen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31152,27 +31207,52 @@
       "recommended_model": "en_bergamot_enaz"
     },
     {
-      "name": "беларускага на англійскую (Belarusian to English)",
-      "model_id": "be_bergamot_been",
+      "name": "English to Belarusian",
+      "model_id": "en_bergamot_enbe",
       "engine": "mnt_bergamot",
-      "lang_id": "be",
-      "trg_lang_id": "en",
-      "checksum": "ed6534d9",
-      "checksum_quick": "7711d3fd",
-      "size": "15046337",
+      "lang_id": "en",
+      "trg_lang_id": "be",
+      "checksum": "f3340dde",
+      "checksum_quick": "cc69259a",
+      "size": "24631937",
       "comp": "dirgz",
       "score": 0,
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/be-en/lex.50.50.been.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/be-en/model.been.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/be-en/vocab.been.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-be/lex.50.50.enbe.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-be/model.enbe.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-be/vocab.enbe.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
         "name": "Mozilla Public License Version 2.0",
         "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
         "accept_required": false
-      }
+      },
+      "recommended_model": "be_bergamot_been"
+    },
+    {
+      "name": "беларускага на англійскую (Belarusian to English)",
+      "model_id": "be_bergamot_been",
+      "engine": "mnt_bergamot",
+      "lang_id": "be",
+      "trg_lang_id": "en",
+      "checksum": "afba7c1c",
+      "checksum_quick": "f267f093",
+      "size": "25282266",
+      "comp": "dirgz",
+      "score": 0,
+      "urls": [
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/be-en/lex.50.50.been.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/be-en/model.been.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/be-en/vocab.been.spm.gz"
+      ],
+      "license": {
+        "id": "MPL 2.0",
+        "name": "Mozilla Public License Version 2.0",
+        "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+        "accept_required": false
+      },
+      "recommended_model": "en_bergamot_enbe"
     },
     {
       "name": "English to Bulgarian",
@@ -31185,9 +31265,9 @@
       "size": "25415532",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-bg/lex.50.50.enbg.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-bg/model.enbg.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-bg/vocab.enbg.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-bg/lex.50.50.enbg.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-bg/model.enbg.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-bg/vocab.enbg.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31208,9 +31288,9 @@
       "size": "25021262",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/bg-en/lex.50.50.bgen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/bg-en/model.bgen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/bg-en/vocab.bgen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/bg-en/lex.50.50.bgen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/bg-en/model.bgen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/bg-en/vocab.bgen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31232,9 +31312,9 @@
       "comp": "dirgz",
       "score": 0,
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-bn/lex.50.50.enbn.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-bn/model.enbn.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-bn/vocab.enbn.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-bn/lex.50.50.enbn.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-bn/model.enbn.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-bn/vocab.enbn.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31255,9 +31335,9 @@
       "size": "15367712",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/bn-en/lex.50.50.bnen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/bn-en/model.bnen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/bn-en/vocab.bnen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/bn-en/lex.50.50.bnen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/bn-en/model.bnen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/bn-en/vocab.bnen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31278,9 +31358,9 @@
       "size": "25027895",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-bs/lex.50.50.enbs.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-bs/model.enbs.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-bs/vocab.enbs.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-bs/lex.50.50.enbs.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-bs/model.enbs.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-bs/vocab.enbs.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31301,9 +31381,9 @@
       "size": "15239065",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/bs-en/lex.50.50.bsen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/bs-en/model.bsen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/bs-en/vocab.bsen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/bs-en/lex.50.50.bsen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/bs-en/model.bsen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/bs-en/vocab.bsen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31324,9 +31404,9 @@
       "size": "25670249",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ca/lex.50.50.enca.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ca/model.enca.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ca/vocab.enca.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ca/lex.50.50.enca.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ca/model.enca.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ca/vocab.enca.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31347,9 +31427,9 @@
       "size": "25454995",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ca-en/lex.50.50.caen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ca-en/model.caen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ca-en/vocab.caen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ca-en/lex.50.50.caen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ca-en/model.caen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ca-en/vocab.caen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31370,9 +31450,9 @@
       "size": "25501917",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-cs/lex.50.50.encs.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-cs/model.encs.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-cs/vocab.encs.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-cs/lex.50.50.encs.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-cs/model.encs.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-cs/vocab.encs.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31393,9 +31473,9 @@
       "size": "25736689",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/cs-en/lex.50.50.csen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/cs-en/model.csen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/cs-en/vocab.csen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/cs-en/lex.50.50.csen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/cs-en/model.csen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/cs-en/vocab.csen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31416,9 +31496,9 @@
       "size": "14705475",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-da/lex.50.50.enda.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-da/model.enda.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-da/vocab.enda.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-da/lex.50.50.enda.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-da/model.enda.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-da/vocab.enda.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31439,9 +31519,9 @@
       "size": "15096083",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/da-en/lex.50.50.daen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/da-en/model.daen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/da-en/vocab.daen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/da-en/lex.50.50.daen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/da-en/model.daen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/da-en/vocab.daen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31462,9 +31542,9 @@
       "size": "25720702",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-de/lex.50.50.ende.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-de/model.ende.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-de/vocab.ende.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-de/lex.50.50.ende.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-de/model.ende.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-de/vocab.ende.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31485,9 +31565,9 @@
       "size": "25444292",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/de-en/lex.50.50.deen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/de-en/model.deen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/de-en/vocab.deen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/de-en/lex.50.50.deen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/de-en/model.deen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/de-en/vocab.deen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31508,9 +31588,9 @@
       "size": "14579945",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-el/lex.50.50.enel.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-el/model.enel.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-el/vocab.enel.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-el/lex.50.50.enel.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-el/model.enel.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-el/vocab.enel.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31531,9 +31611,9 @@
       "size": "14966961",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/el-en/lex.50.50.elen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/el-en/model.elen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/el-en/vocab.elen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/el-en/lex.50.50.elen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/el-en/model.elen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/el-en/vocab.elen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31554,9 +31634,9 @@
       "size": "25373354",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-es/lex.50.50.enes.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-es/model.enes.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-es/vocab.enes.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-es/lex.50.50.enes.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-es/model.enes.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-es/vocab.enes.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31577,9 +31657,9 @@
       "size": "26241052",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/es-en/lex.50.50.esen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/es-en/model.esen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/es-en/vocab.esen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/es-en/lex.50.50.esen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/es-en/model.esen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/es-en/vocab.esen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31600,9 +31680,9 @@
       "size": "25231423",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-et/lex.50.50.enet.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-et/model.enet.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-et/vocab.enet.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-et/lex.50.50.enet.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-et/model.enet.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-et/vocab.enet.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31623,9 +31703,9 @@
       "size": "25520665",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/et-en/lex.50.50.eten.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/et-en/model.eten.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/et-en/vocab.eten.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/et-en/lex.50.50.eten.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/et-en/model.eten.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/et-en/vocab.eten.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31634,6 +31714,52 @@
         "accept_required": false
       },
       "recommended_model": "en_bergamot_enet"
+    },
+    {
+      "name": "English to Basque",
+      "model_id": "en_bergamot_eneu",
+      "engine": "mnt_bergamot",
+      "lang_id": "en",
+      "trg_lang_id": "eu",
+      "checksum": "2ef72513",
+      "checksum_quick": "45bd31be",
+      "size": "25116821",
+      "comp": "dirgz",
+      "urls": [
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-eu/lex.50.50.eneu.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-eu/model.eneu.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-eu/vocab.eneu.spm.gz"
+      ],
+      "license": {
+        "id": "MPL 2.0",
+        "name": "Mozilla Public License Version 2.0",
+        "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+        "accept_required": false
+      },
+      "recommended_model": "eu_bergamot_euen"
+    },
+    {
+      "name": "Euskaratik ingelesera (Basque to English)",
+      "model_id": "eu_bergamot_euen",
+      "engine": "mnt_bergamot",
+      "lang_id": "eu",
+      "trg_lang_id": "en",
+      "checksum": "cfc2105b",
+      "checksum_quick": "cbeef884",
+      "size": "25550679",
+      "comp": "dirgz",
+      "urls": [
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/eu-en/lex.50.50.euen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/eu-en/model.euen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/eu-en/vocab.euen.spm.gz"
+      ],
+      "license": {
+        "id": "MPL 2.0",
+        "name": "Mozilla Public License Version 2.0",
+        "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+        "accept_required": false
+      },
+      "recommended_model": "en_bergamot_eneu"
     },
     {
       "name": "English to Persian",
@@ -31646,9 +31772,9 @@
       "size": "15203098",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-fa/lex.50.50.enfa.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-fa/model.enfa.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-fa/vocab.enfa.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-fa/lex.50.50.enfa.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-fa/model.enfa.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-fa/vocab.enfa.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31669,9 +31795,9 @@
       "size": "15426804",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/fa-en/lex.50.50.faen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/fa-en/model.faen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/fa-en/vocab.faen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/fa-en/lex.50.50.faen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/fa-en/model.faen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/fa-en/vocab.faen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31692,9 +31818,9 @@
       "size": "24869864",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-fi/lex.50.50.enfi.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-fi/model.enfi.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-fi/vocab.enfi.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-fi/lex.50.50.enfi.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-fi/model.enfi.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-fi/vocab.enfi.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31715,9 +31841,9 @@
       "size": "25930043",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/fi-en/lex.50.50.fien.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/fi-en/model.fien.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/fi-en/vocab.fien.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/fi-en/lex.50.50.fien.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/fi-en/model.fien.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/fi-en/vocab.fien.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31738,9 +31864,9 @@
       "size": "25752472",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-fr/lex.50.50.enfr.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-fr/model.enfr.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-fr/vocab.enfr.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-fr/lex.50.50.enfr.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-fr/model.enfr.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-fr/vocab.enfr.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31761,9 +31887,9 @@
       "size": "26234715",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/fr-en/lex.50.50.fren.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/fr-en/model.fren.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/fr-en/vocab.fren.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/fr-en/lex.50.50.fren.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/fr-en/model.fren.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/fr-en/vocab.fren.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31772,6 +31898,52 @@
         "accept_required": false
       },
       "recommended_model": "en_bergamot_enfr"
+    },
+    {
+      "name": "English to Galician",
+      "model_id": "en_bergamot_engl",
+      "engine": "mnt_bergamot",
+      "lang_id": "en",
+      "trg_lang_id": "gl",
+      "checksum": "2e8fe8be",
+      "checksum_quick": "36869dc9",
+      "size": "25436493",
+      "comp": "dirgz",
+      "urls": [
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-gl/lex.50.50.engl.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-gl/model.engl.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-gl/vocab.engl.spm.gz"
+      ],
+      "license": {
+        "id": "MPL 2.0",
+        "name": "Mozilla Public License Version 2.0",
+        "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+        "accept_required": false
+      },
+      "recommended_model": "gl_bergamot_glen"
+    },
+    {
+      "name": "Galego a inglés (Galician to English)",
+      "model_id": "gl_bergamot_glen",
+      "engine": "mnt_bergamot",
+      "lang_id": "gl",
+      "trg_lang_id": "en",
+      "checksum": "f9b4aed4",
+      "checksum_quick": "1a4edd71",
+      "size": "25657316",
+      "comp": "dirgz",
+      "urls": [
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/gl-en/lex.50.50.glen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/gl-en/model.glen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/gl-en/vocab.glen.spm.gz"
+      ],
+      "license": {
+        "id": "MPL 2.0",
+        "name": "Mozilla Public License Version 2.0",
+        "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+        "accept_required": false
+      },
+      "recommended_model": "en_bergamot_engl"
     },
     {
       "name": "English to Gujarati",
@@ -31784,9 +31956,9 @@
       "size": "14621890",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-gu/lex.50.50.engu.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-gu/model.engu.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-gu/vocab.engu.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-gu/lex.50.50.engu.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-gu/model.engu.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-gu/vocab.engu.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31807,9 +31979,9 @@
       "size": "15381564",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/gu-en/lex.50.50.guen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/gu-en/model.guen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/gu-en/vocab.guen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/gu-en/lex.50.50.guen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/gu-en/model.guen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/gu-en/vocab.guen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31830,9 +32002,9 @@
       "size": "14958840",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-he/lex.50.50.enhe.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-he/model.enhe.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-he/vocab.enhe.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-he/lex.50.50.enhe.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-he/model.enhe.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-he/vocab.enhe.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31853,9 +32025,9 @@
       "size": "15644623",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/he-en/lex.50.50.heen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/he-en/model.heen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/he-en/vocab.heen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/he-en/lex.50.50.heen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/he-en/model.heen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/he-en/vocab.heen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31876,9 +32048,9 @@
       "size": "14856351",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-hi/lex.50.50.enhi.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-hi/model.enhi.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-hi/vocab.enhi.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-hi/lex.50.50.enhi.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-hi/model.enhi.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-hi/vocab.enhi.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31899,9 +32071,9 @@
       "size": "15501784",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/hi-en/lex.50.50.hien.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/hi-en/model.hien.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/hi-en/vocab.hien.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/hi-en/lex.50.50.hien.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/hi-en/model.hien.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/hi-en/vocab.hien.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31922,9 +32094,9 @@
       "size": "24882698",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-hr/lex.50.50.enhr.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-hr/model.enhr.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-hr/vocab.enhr.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-hr/lex.50.50.enhr.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-hr/model.enhr.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-hr/vocab.enhr.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31945,9 +32117,9 @@
       "size": "15333032",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/hr-en/lex.50.50.hren.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/hr-en/model.hren.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/hr-en/vocab.hren.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/hr-en/lex.50.50.hren.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/hr-en/model.hren.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/hr-en/vocab.hren.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31963,14 +32135,14 @@
       "engine": "mnt_bergamot",
       "lang_id": "en",
       "trg_lang_id": "hu",
-      "checksum": "93bf0971",
-      "checksum_quick": "3215b605",
-      "size": "25884324",
+      "checksum": "aa128152",
+      "checksum_quick": "49161df7",
+      "size": "25106135",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-hu/lex.50.50.enhu.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-hu/model.enhu.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-hu/vocab.enhu.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-hu/lex.50.50.enhu.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-hu/model.enhu.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-hu/vocab.enhu.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -31986,14 +32158,14 @@
       "engine": "mnt_bergamot",
       "lang_id": "hu",
       "trg_lang_id": "en",
-      "checksum": "c05770f0",
-      "checksum_quick": "50b6c621",
-      "size": "16379723",
+      "checksum": "ec509856",
+      "checksum_quick": "388a454c",
+      "size": "25438130",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/hu-en/lex.50.50.huen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/hu-en/model.huen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/hu-en/vocab.huen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/hu-en/lex.50.50.huen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/hu-en/model.huen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/hu-en/vocab.huen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32014,9 +32186,9 @@
       "size": "14617628",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-id/lex.50.50.enid.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-id/model.enid.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-id/vocab.enid.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-id/lex.50.50.enid.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-id/model.enid.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-id/vocab.enid.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32037,9 +32209,9 @@
       "size": "15208738",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/id-en/lex.50.50.iden.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/id-en/model.iden.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/id-en/vocab.iden.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/id-en/lex.50.50.iden.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/id-en/model.iden.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/id-en/vocab.iden.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32060,9 +32232,9 @@
       "size": "24979335",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-is/lex.50.50.enis.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-is/model.enis.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-is/vocab.enis.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-is/lex.50.50.enis.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-is/model.enis.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-is/vocab.enis.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32083,9 +32255,9 @@
       "size": "25654535",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/is-en/lex.50.50.isen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/is-en/model.isen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/is-en/vocab.isen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/is-en/lex.50.50.isen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/is-en/model.isen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/is-en/vocab.isen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32106,9 +32278,9 @@
       "size": "26509835",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-it/lex.50.50.enit.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-it/model.enit.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-it/vocab.enit.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-it/lex.50.50.enit.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-it/model.enit.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-it/vocab.enit.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32129,9 +32301,9 @@
       "size": "26242301",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/it-en/lex.50.50.iten.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/it-en/model.iten.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/it-en/vocab.iten.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/it-en/lex.50.50.iten.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/it-en/model.iten.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/it-en/vocab.iten.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32147,16 +32319,16 @@
       "engine": "mnt_bergamot",
       "lang_id": "en",
       "trg_lang_id": "ja",
-      "checksum": "7cc2650d",
-      "checksum_quick": "6cbb488",
-      "size": "48430203",
+      "checksum": "135d7502",
+      "checksum_quick": "39e88ad7",
+      "size": "36229257",
       "comp": "dirgz",
       "score": 0,
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ja/lex.50.50.enja.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ja/model.enja.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ja/srcvocab.enja.spm.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ja/trgvocab.enja.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ja/lex.50.50.enja.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ja/model.enja.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ja/srcvocab.enja.spm.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ja/trgvocab.enja.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32177,9 +32349,9 @@
       "size": "48650784",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ja-en/lex.50.50.jaen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ja-en/model.jaen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ja-en/vocab.jaen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ja-en/lex.50.50.jaen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ja-en/model.jaen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ja-en/vocab.jaen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32200,9 +32372,9 @@
       "size": "14875419",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-kn/lex.50.50.enkn.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-kn/model.enkn.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-kn/vocab.enkn.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-kn/lex.50.50.enkn.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-kn/model.enkn.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-kn/vocab.enkn.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32223,9 +32395,9 @@
       "size": "15656541",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/kn-en/lex.50.50.knen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/kn-en/model.knen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/kn-en/vocab.knen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/kn-en/lex.50.50.knen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/kn-en/model.knen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/kn-en/vocab.knen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32247,10 +32419,10 @@
       "comp": "dirgz",
       "score": 0,
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ko/lex.50.50.enko.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ko/model.enko.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ko/srcvocab.enko.spm.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ko/trgvocab.enko.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ko/lex.50.50.enko.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ko/model.enko.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ko/srcvocab.enko.spm.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ko/trgvocab.enko.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32271,9 +32443,9 @@
       "size": "48227909",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ko-en/lex.50.50.koen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ko-en/model.koen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ko-en/vocab.koen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ko-en/lex.50.50.koen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ko-en/model.koen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ko-en/vocab.koen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32294,9 +32466,9 @@
       "size": "36850377",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-lt/lex.50.50.enlt.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-lt/model.enlt.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-lt/vocab.enlt.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-lt/lex.50.50.enlt.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-lt/model.enlt.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-lt/vocab.enlt.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32317,9 +32489,9 @@
       "size": "15284093",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/lt-en/lex.50.50.lten.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/lt-en/model.lten.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/lt-en/vocab.lten.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/lt-en/lex.50.50.lten.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/lt-en/model.lten.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/lt-en/vocab.lten.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32340,9 +32512,9 @@
       "size": "25861087",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-lv/lex.50.50.enlv.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-lv/model.enlv.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-lv/vocab.enlv.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-lv/lex.50.50.enlv.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-lv/model.enlv.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-lv/vocab.enlv.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32363,9 +32535,9 @@
       "size": "15228176",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/lv-en/lex.50.50.lven.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/lv-en/model.lven.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/lv-en/vocab.lven.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/lv-en/lex.50.50.lven.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/lv-en/model.lven.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/lv-en/vocab.lven.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32387,9 +32559,9 @@
       "comp": "dirgz",
       "score": 0,
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ml/lex.50.50.enml.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ml/model.enml.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ml/vocab.enml.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ml/lex.50.50.enml.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ml/model.enml.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ml/vocab.enml.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32410,9 +32582,9 @@
       "size": "15543598",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ml-en/lex.50.50.mlen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ml-en/model.mlen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ml-en/vocab.mlen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ml-en/lex.50.50.mlen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ml-en/model.mlen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ml-en/vocab.mlen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32421,6 +32593,53 @@
         "accept_required": false
       },
       "recommended_model": "en_bergamot_enml"
+    },
+    {
+      "name": "English to Marathi",
+      "model_id": "en_bergamot_enmr",
+      "engine": "mnt_bergamot",
+      "lang_id": "en",
+      "trg_lang_id": "mr",
+      "checksum": "11da94fe",
+      "checksum_quick": "614bb918",
+      "size": "24741587",
+      "comp": "dirgz",
+      "score": 0,
+      "urls": [
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-mr/lex.50.50.enmr.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-mr/model.enmr.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-mr/vocab.enmr.spm.gz"
+      ],
+      "license": {
+        "id": "MPL 2.0",
+        "name": "Mozilla Public License Version 2.0",
+        "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+        "accept_required": false
+      },
+      "recommended_model": "mr_bergamot_mren"
+    },
+    {
+      "name": "मराठी ते इंग्रजी (Marathi to English)",
+      "model_id": "mr_bergamot_mren",
+      "engine": "mnt_bergamot",
+      "lang_id": "mr",
+      "trg_lang_id": "en",
+      "checksum": "370e47b1",
+      "checksum_quick": "3ce08ee0",
+      "size": "25060232",
+      "comp": "dirgz",
+      "urls": [
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/mr-en/lex.50.50.mren.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/mr-en/model.mren.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/mr-en/vocab.mren.spm.gz"
+      ],
+      "license": {
+        "id": "MPL 2.0",
+        "name": "Mozilla Public License Version 2.0",
+        "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+        "accept_required": false
+      },
+      "recommended_model": "en_bergamot_enmr"
     },
     {
       "name": "English to Malay",
@@ -32433,9 +32652,9 @@
       "size": "15487819",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ms/lex.50.50.enms.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ms/model.enms.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ms/vocab.enms.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ms/lex.50.50.enms.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ms/model.enms.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ms/vocab.enms.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32456,9 +32675,9 @@
       "size": "15083678",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ms-en/lex.50.50.msen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ms-en/model.msen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ms-en/vocab.msen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ms-en/lex.50.50.msen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ms-en/model.msen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ms-en/vocab.msen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32479,9 +32698,9 @@
       "size": "25951889",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-nl/lex.50.50.ennl.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-nl/model.ennl.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-nl/vocab.ennl.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-nl/lex.50.50.ennl.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-nl/model.ennl.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-nl/vocab.ennl.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32502,9 +32721,9 @@
       "size": "25674063",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/nl-en/lex.50.50.nlen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/nl-en/model.nlen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/nl-en/vocab.nlen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/nl-en/lex.50.50.nlen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/nl-en/model.nlen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/nl-en/vocab.nlen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32525,9 +32744,9 @@
       "size": "15316161",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-no/lex.50.50.enno.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-no/model.enno.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-no/vocab.enno.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-no/lex.50.50.enno.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-no/model.enno.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-no/vocab.enno.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32548,9 +32767,9 @@
       "size": "15911406",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/no-en/lex.50.50.noen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/no-en/model.noen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/no-en/vocab.noen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/no-en/lex.50.50.noen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/no-en/model.noen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/no-en/vocab.noen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32571,9 +32790,9 @@
       "size": "24864968",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-pl/lex.50.50.enpl.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-pl/model.enpl.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-pl/vocab.enpl.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-pl/lex.50.50.enpl.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-pl/model.enpl.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-pl/vocab.enpl.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32594,9 +32813,9 @@
       "size": "25533351",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/pl-en/lex.50.50.plen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/pl-en/model.plen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/pl-en/vocab.plen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/pl-en/lex.50.50.plen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/pl-en/model.plen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/pl-en/vocab.plen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32617,9 +32836,9 @@
       "size": "25866313",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-pt/lex.50.50.enpt.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-pt/model.enpt.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-pt/vocab.enpt.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-pt/lex.50.50.enpt.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-pt/model.enpt.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-pt/vocab.enpt.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32640,9 +32859,9 @@
       "size": "25596942",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/pt-en/lex.50.50.pten.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/pt-en/model.pten.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/pt-en/vocab.pten.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/pt-en/lex.50.50.pten.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/pt-en/model.pten.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/pt-en/vocab.pten.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32663,9 +32882,9 @@
       "size": "14450698",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ro/lex.50.50.enro.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ro/model.enro.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ro/vocab.enro.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ro/lex.50.50.enro.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ro/model.enro.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ro/vocab.enro.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32686,9 +32905,9 @@
       "size": "15278473",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ro-en/lex.50.50.roen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ro-en/model.roen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ro-en/vocab.roen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ro-en/lex.50.50.roen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ro-en/model.roen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ro-en/vocab.roen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32709,9 +32928,9 @@
       "size": "32465951",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ru/lex.50.50.enru.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ru/model.enru.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ru/vocab.enru.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ru/lex.50.50.enru.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ru/model.enru.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ru/vocab.enru.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32727,14 +32946,14 @@
       "engine": "mnt_bergamot",
       "lang_id": "ru",
       "trg_lang_id": "en",
-      "checksum": "f1856db4",
-      "checksum_quick": "fa85daf4",
-      "size": "14995467",
+      "checksum": "cd092305",
+      "checksum_quick": "96231c6b",
+      "size": "25387047",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ru-en/lex.50.50.ruen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ru-en/model.ruen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ru-en/vocab.ruen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ru-en/lex.50.50.ruen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ru-en/model.ruen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ru-en/vocab.ruen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32755,9 +32974,9 @@
       "size": "25017423",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-sk/lex.50.50.ensk.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-sk/model.ensk.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-sk/vocab.ensk.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-sk/lex.50.50.ensk.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-sk/model.ensk.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-sk/vocab.ensk.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32778,9 +32997,9 @@
       "size": "15574825",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/sk-en/lex.50.50.sken.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/sk-en/model.sken.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/sk-en/vocab.sken.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/sk-en/lex.50.50.sken.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/sk-en/model.sken.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/sk-en/vocab.sken.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32801,9 +33020,9 @@
       "size": "24809638",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-sl/lex.50.50.ensl.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-sl/model.ensl.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-sl/vocab.ensl.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-sl/lex.50.50.ensl.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-sl/model.ensl.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-sl/vocab.ensl.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32824,9 +33043,9 @@
       "size": "26267497",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/sl-en/lex.50.50.slen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/sl-en/model.slen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/sl-en/vocab.slen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/sl-en/lex.50.50.slen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/sl-en/model.slen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/sl-en/vocab.slen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32847,9 +33066,9 @@
       "size": "15376815",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-sq/lex.50.50.ensq.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-sq/model.ensq.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-sq/vocab.ensq.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-sq/lex.50.50.ensq.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-sq/model.ensq.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-sq/vocab.ensq.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32870,9 +33089,9 @@
       "size": "15170001",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/sq-en/lex.50.50.sqen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/sq-en/model.sqen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/sq-en/vocab.sqen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/sq-en/lex.50.50.sqen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/sq-en/model.sqen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/sq-en/vocab.sqen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32893,9 +33112,9 @@
       "size": "24737527",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-sr/lex.50.50.ensr.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-sr/model.ensr.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-sr/vocab.ensr.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-sr/lex.50.50.ensr.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-sr/model.ensr.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-sr/vocab.ensr.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32916,9 +33135,9 @@
       "size": "15251032",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/sr-en/lex.50.50.sren.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/sr-en/model.sren.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/sr-en/vocab.sren.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/sr-en/lex.50.50.sren.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/sr-en/model.sren.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/sr-en/vocab.sren.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32939,9 +33158,9 @@
       "size": "15094740",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-sv/lex.50.50.ensv.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-sv/model.ensv.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-sv/vocab.ensv.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-sv/lex.50.50.ensv.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-sv/model.ensv.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-sv/vocab.ensv.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32962,9 +33181,9 @@
       "size": "15410099",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/sv-en/lex.50.50.sven.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/sv-en/model.sven.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/sv-en/vocab.sven.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/sv-en/lex.50.50.sven.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/sv-en/model.sven.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/sv-en/vocab.sven.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -32980,14 +33199,14 @@
       "engine": "mnt_bergamot",
       "lang_id": "en",
       "trg_lang_id": "ta",
-      "checksum": "ea87a35e",
-      "checksum_quick": "ef135e7f",
-      "size": "14546100",
+      "checksum": "1256ea2b",
+      "checksum_quick": "fb5f12a7",
+      "size": "25090166",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ta/lex.50.50.enta.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ta/model.enta.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-ta/vocab.enta.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ta/lex.50.50.enta.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ta/model.enta.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ta/vocab.enta.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -33003,14 +33222,14 @@
       "engine": "mnt_bergamot",
       "lang_id": "ta",
       "trg_lang_id": "en",
-      "checksum": "ec8b5115",
-      "checksum_quick": "975fcdbd",
-      "size": "26573274",
+      "checksum": "3c340a35",
+      "checksum_quick": "3f59bee8",
+      "size": "26388788",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ta-en/lex.50.50.taen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ta-en/model.taen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/ta-en/vocab.taen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ta-en/lex.50.50.taen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ta-en/model.taen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ta-en/vocab.taen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -33031,9 +33250,9 @@
       "size": "14473805",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-te/lex.50.50.ente.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-te/model.ente.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-te/vocab.ente.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-te/lex.50.50.ente.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-te/model.ente.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-te/vocab.ente.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -33054,9 +33273,9 @@
       "size": "15860062",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/te-en/lex.50.50.teen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/te-en/model.teen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/te-en/vocab.teen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/te-en/lex.50.50.teen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/te-en/model.teen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/te-en/vocab.teen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -33078,9 +33297,9 @@
       "comp": "dirgz",
       "score": 0,
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-th/lex.50.50.enth.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-th/model.enth.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-th/vocab.enth.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-th/lex.50.50.enth.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-th/model.enth.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-th/vocab.enth.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -33101,9 +33320,9 @@
       "size": "25664671",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/th-en/lex.50.50.then.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/th-en/model.then.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/th-en/vocab.then.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/th-en/lex.50.50.then.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/th-en/model.then.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/th-en/vocab.then.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -33112,6 +33331,52 @@
         "accept_required": false
       },
       "recommended_model": "en_bergamot_enth"
+    },
+    {
+      "name": "English to Tagalog",
+      "model_id": "en_bergamot_entl",
+      "engine": "mnt_bergamot",
+      "lang_id": "en",
+      "trg_lang_id": "tl",
+      "checksum": "3f0f1648",
+      "checksum_quick": "6c09f914",
+      "size": "25322364",
+      "comp": "dirgz",
+      "urls": [
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-tl/lex.50.50.entl.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-tl/model.entl.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-tl/vocab.entl.spm.gz"
+      ],
+      "license": {
+        "id": "MPL 2.0",
+        "name": "Mozilla Public License Version 2.0",
+        "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+        "accept_required": false
+      },
+      "recommended_model": "tl_bergamot_tlen"
+    },
+    {
+      "name": "Tagalog sa Ingles (Tagalog to English)",
+      "model_id": "tl_bergamot_tlen",
+      "engine": "mnt_bergamot",
+      "lang_id": "tl",
+      "trg_lang_id": "en",
+      "checksum": "27ce06bc",
+      "checksum_quick": "f27cccaf",
+      "size": "26065497",
+      "comp": "dirgz",
+      "urls": [
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/tl-en/lex.50.50.tlen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/tl-en/model.tlen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/tl-en/vocab.tlen.spm.gz"
+      ],
+      "license": {
+        "id": "MPL 2.0",
+        "name": "Mozilla Public License Version 2.0",
+        "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+        "accept_required": false
+      },
+      "recommended_model": "en_bergamot_entl"
     },
     {
       "name": "English to Turkish",
@@ -33124,9 +33389,9 @@
       "size": "15101045",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-tr/lex.50.50.entr.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-tr/model.entr.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-tr/vocab.entr.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-tr/lex.50.50.entr.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-tr/model.entr.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-tr/vocab.entr.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -33147,9 +33412,9 @@
       "size": "15242651",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/tr-en/lex.50.50.tren.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/tr-en/model.tren.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/tr-en/vocab.tren.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/tr-en/lex.50.50.tren.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/tr-en/model.tren.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/tr-en/vocab.tren.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -33158,6 +33423,54 @@
         "accept_required": false
       },
       "recommended_model": "en_bergamot_entr"
+    },
+    {
+      "name": "English to Uighur",
+      "model_id": "en_bergamot_enug",
+      "engine": "mnt_bergamot",
+      "lang_id": "en",
+      "trg_lang_id": "ug",
+      "checksum": "44a9c978",
+      "checksum_quick": "660bf05f",
+      "size": "25619823",
+      "comp": "dirgz",
+      "score": 0,
+      "urls": [
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ug/lex.50.50.enug.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ug/model.enug.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ug/vocab.enug.spm.gz"
+      ],
+      "license": {
+        "id": "MPL 2.0",
+        "name": "Mozilla Public License Version 2.0",
+        "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+        "accept_required": false
+      },
+      "recommended_model": "ug_bergamot_ugen"
+    },
+    {
+      "name": "ئۇيغۇرچىدىن ئىنگلىزچىغا (Uighur to English)",
+      "model_id": "ug_bergamot_ugen",
+      "engine": "mnt_bergamot",
+      "lang_id": "ug",
+      "trg_lang_id": "en",
+      "checksum": "83ab084",
+      "checksum_quick": "16f57c39",
+      "size": "25644660",
+      "comp": "dirgz",
+      "score": 0,
+      "urls": [
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ug-en/lex.50.50.ugen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ug-en/model.ugen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ug-en/vocab.ugen.spm.gz"
+      ],
+      "license": {
+        "id": "MPL 2.0",
+        "name": "Mozilla Public License Version 2.0",
+        "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+        "accept_required": false
+      },
+      "recommended_model": "en_bergamot_enug"
     },
     {
       "name": "English to Ukrainian",
@@ -33170,9 +33483,9 @@
       "size": "24865346",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-uk/lex.50.50.enuk.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-uk/model.enuk.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-uk/vocab.enuk.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-uk/lex.50.50.enuk.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-uk/model.enuk.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-uk/vocab.enuk.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -33193,9 +33506,9 @@
       "size": "14883286",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/uk-en/lex.50.50.uken.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/uk-en/model.uken.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/uk-en/vocab.uken.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/uk-en/lex.50.50.uken.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/uk-en/model.uken.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/uk-en/vocab.uken.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -33204,6 +33517,52 @@
         "accept_required": false
       },
       "recommended_model": "en_bergamot_enuk"
+    },
+    {
+      "name": "English to Urdu",
+      "model_id": "en_bergamot_enur",
+      "engine": "mnt_bergamot",
+      "lang_id": "en",
+      "trg_lang_id": "ur",
+      "checksum": "bbd05e24",
+      "checksum_quick": "8d200aaa",
+      "size": "24600961",
+      "comp": "dirgz",
+      "urls": [
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ur/lex.50.50.enur.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ur/model.enur.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-ur/vocab.enur.spm.gz"
+      ],
+      "license": {
+        "id": "MPL 2.0",
+        "name": "Mozilla Public License Version 2.0",
+        "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+        "accept_required": false
+      },
+      "recommended_model": "ur_bergamot_uren"
+    },
+    {
+      "name": "اردو سے انگریزی (Urdu to English)",
+      "model_id": "ur_bergamot_uren",
+      "engine": "mnt_bergamot",
+      "lang_id": "ur",
+      "trg_lang_id": "en",
+      "checksum": "d090d35",
+      "checksum_quick": "7fdddd74",
+      "size": "25127667",
+      "comp": "dirgz",
+      "urls": [
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ur-en/lex.50.50.uren.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ur-en/model.uren.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/ur-en/vocab.uren.spm.gz"
+      ],
+      "license": {
+        "id": "MPL 2.0",
+        "name": "Mozilla Public License Version 2.0",
+        "url": "https://www.mozilla.org/media/MPL/2.0/index.txt",
+        "accept_required": false
+      },
+      "recommended_model": "en_bergamot_enur"
     },
     {
       "name": "English to Vietnamese",
@@ -33216,9 +33575,9 @@
       "size": "26890915",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-vi/lex.50.50.envi.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-vi/model.envi.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-vi/vocab.envi.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-vi/lex.50.50.envi.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-vi/model.envi.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-vi/vocab.envi.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -33239,9 +33598,9 @@
       "size": "15177910",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/vi-en/lex.50.50.vien.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/vi-en/model.vien.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/vi-en/vocab.vien.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/vi-en/lex.50.50.vien.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/vi-en/model.vien.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/vi-en/vocab.vien.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -33257,16 +33616,16 @@
       "engine": "mnt_bergamot",
       "lang_id": "en",
       "trg_lang_id": "zh",
-      "checksum": "2f2d9876",
-      "checksum_quick": "63e27892",
-      "size": "34870942",
+      "checksum": "54382fa9",
+      "checksum_quick": "47284eb5",
+      "size": "36745493",
       "comp": "dirgz",
       "score": 0,
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-zh/lex.50.50.enzh.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-zh/model.enzh.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-zh/srcvocab.enzh.spm.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/en-zh/trgvocab.enzh.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-zh/lex.50.50.enzh.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-zh/model.enzh.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-zh/srcvocab.enzh.spm.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/en-zh/trgvocab.enzh.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -33287,9 +33646,9 @@
       "size": "49932172",
       "comp": "dirgz",
       "urls": [
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/zh-en/lex.50.50.zhen.s2t.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/zh-en/model.zhen.intgemm.alphas.bin.gz",
-        "https://huggingface.co/mukowaty/firefox-translations/resolve/e43e74a227e023469fb1d1c0e560dd69c0408410/zh-en/vocab.zhen.spm.gz"
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/zh-en/lex.50.50.zhen.s2t.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/zh-en/model.zhen.intgemm.alphas.bin.gz",
+        "https://huggingface.co/mukowaty/firefox-translations/resolve/410df001922fbf8d824db66918270b0bfd9fc6ab/zh-en/vocab.zhen.spm.gz"
       ],
       "license": {
         "id": "MPL 2.0",
@@ -33298,24 +33657,6 @@
         "accept_required": false
       },
       "recommended_model": "en_bergamot_enzh"
-    },
-    {
-      "name": "Afrikaans (Mimic3 Google NWU Low)",
-      "model_id": "af_mimic3_za_google_nwu_low",
-      "engine": "tts_mimic3",
-      "lang_id": "af",
-      "checksum": "3599ae2c",
-      "checksum_quick": "64f5d4cc",
-      "comp": "dir",
-      "urls": [
-        "https://huggingface.co/mukowaty/mimic3-voices/resolve/2b85a29b20717fdb3da37c96c9058f1bf2dd476f/voices/af_ZA/google-nwu_low/config.json",
-        "https://huggingface.co/mukowaty/mimic3-voices/resolve/2b85a29b20717fdb3da37c96c9058f1bf2dd476f/voices/af_ZA/google-nwu_low/generator.onnx",
-        "https://huggingface.co/mukowaty/mimic3-voices/resolve/2b85a29b20717fdb3da37c96c9058f1bf2dd476f/voices/af_ZA/google-nwu_low/phonemes.txt",
-        "https://huggingface.co/mukowaty/mimic3-voices/resolve/2b85a29b20717fdb3da37c96c9058f1bf2dd476f/voices/af_ZA/google-nwu_low/speakers.txt",
-        "https://huggingface.co/mukowaty/mimic3-voices/resolve/2b85a29b20717fdb3da37c96c9058f1bf2dd476f/voices/af_ZA/google-nwu_low/speaker_map.csv"
-      ],
-      "size": "76364025",
-      "hidden": true
     },
     {
       "name": "Afrikaans (Mimic3 Google NWU 7214 Low Female)",

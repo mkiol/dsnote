@@ -29,6 +29,34 @@ Page {
             }
 
             SectionHeader {
+                text: qsTr("Version %1").arg("4.9.2")
+            }
+
+            LogItem {
+                text: "<p>" + qsTr("General") + "</p>
+                <ul>
+                <li>Show missing models message if some of the model files are missing or outdated.
+                    Users will see a notification indicating which models need to be re-downloaded.</li>
+                <li>Fix: All models were disabled after changing directory for storing model files.
+                    The application now correctly enables models after updating the model storage path.</li>
+                </ul>
+                <p>" + qsTr("User Interface") + "</p>
+                <ul>
+                <li>Updated Chinese translation</li>
+                </ul>
+                <p>" + qsTr("Speech to Text") + "</p>
+                <ul>
+                <li>Added new Parakeet TDT fine-tuned models, including <i>Parakeet Ultra</i>, which provides improved
+                    transcription quality and faster inference.</li>
+                <li>Fix: The model was reloaded on every note change, delaying the start of transcoding.</li>
+                </ul>
+                <p>" + qsTr("Translator") + "</p>
+                <ul>
+                <li>New supported languages: Afrikaans, Belarusian, Basque, Galician, Marathi, Tagalog, Urdu, Uighur</li>
+                </ul>"
+            }
+
+            SectionHeader {
                 text: qsTr("Version %1").arg("4.9.1")
             }
 
@@ -55,7 +83,7 @@ Page {
                 <li>Improved transcription performance in <i>WhisperCpp</i>.
                     The updated <i>WhisperCpp</i> engine reduces transcription time by 10%.
                     Additionally, WhisperCpp models now support also older ARM32 CPUs, such as those in the Jolla C1.</li>
-                <li>Support for <i>Parakeet</i> TDT model. Parakeet TDT is NVIDIA multilingual STT model designed for high-throughput speech to text transcription. 
+                <li>Support for <i>Parakeet</i> TDT model. Parakeet TDT is NVIDIA multilingual STT model designed for high-throughput speech to text transcription.
                     The model automatically detects the language of the audio, therefore is enabled in <i>Auto detected</i> category.
                     Parakeet TDT is available for the following languages:
                     Bulgarian, Croatian, Czech, Danish, Dutch, English, Estonian, Finnish, French, German, Greek, Hungarian, Italian, Latvian, Lithuanian,
@@ -115,7 +143,7 @@ Page {
                 <ul>
                 <li>Inline timestamps in text output.
                 A new output format is now available, displaying timestamps that show when each segment of text was recognized in the audio.
-                To enable new format set <i>Text format</i> to <i>Inline timestamps</i>. 
+                To enable new format set <i>Text format</i> to <i>Inline timestamps</i>.
                 You can also customize the timestamp interval and format in the settings.
                 <i>Inline timestamps</i> option is available only when <i>Subtitles and inline timestamps support</i> is enabled in the settings.</li>
                 </ul>

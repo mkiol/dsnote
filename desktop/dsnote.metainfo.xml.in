@@ -99,7 +99,7 @@
       <mediatype>application/x-subrip</mediatype>
   </provides>
   <releases>
-    <release version="4.9.2" date="2026-12-29">
+    <release version="4.9.2" date="2027-01-01">
       <description>
         <p>General:</p>
         <ul>
@@ -123,6 +123,10 @@
         <li>Updated 'CrisperWhisper' models. Now Large, Medium, Small and Turbo models are enabled for FasterWhisper engine.</li>
         <li>Setting option to force specific 'compute-type' in FasterWhisper.</li>
         <li>Fix: The model was reloaded on every note change, delaying the start of transcoding.</li>
+        </ul>
+        <p>Translator:</p>
+        <ul>
+        <li>New supported languages: Afrikaans, Belarusian, Basque, Galician, Marathi, Tagalog, Urdu, Uighur</li>
         </ul>
       </description>
     </release>
