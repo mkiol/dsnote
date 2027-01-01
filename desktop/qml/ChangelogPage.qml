@@ -32,6 +32,7 @@ DialogPage {
         <li>Updated Chinese translation</li>
         <li>Fix: Invalid model name in system tray menu</li>
         <li>Fix: Closing the app window exited the whole application despite the system tray icon being enabled.</li>
+        <li>Fix: Setting option 'Start minimized to system tray' didn't work when D-Bus activation was used.</li>
         </ul>
         <p>" + qsTr("Speech to Text") + "</p>
         <ul>

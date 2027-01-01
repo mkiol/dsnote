@@ -264,7 +264,7 @@ int app_server::request_another_instance(const cmd::options &options) {
 
 void app_server::urls_to_open(const QList<QUrl> &urls) {
     if (urls.isEmpty()) {
-        emit activate_requested();
+        emit activate_requested(true);
     } else {
         emit urls_to_open_requested(urls);
     }
@@ -272,7 +272,7 @@ void app_server::urls_to_open(const QList<QUrl> &urls) {
 
 void app_server::text_to_open(const QString &text) {
     if (text.isEmpty()) {
-        emit activate_requested();
+        emit activate_requested(true);
     } else {
         emit text_to_open_requested(text);
     }
@@ -355,7 +355,7 @@ QVariantList app_server::GetTtsModels() {
 void app_server::Activate([[maybe_unused]] const QVariantMap &platform_data) {
     qDebug() << "[dbus app] Activate called";
 
-    emit activate_requested();
+    emit activate_requested(false);
 }
 
 void app_server::ActivateAction(
@@ -383,8 +383,8 @@ void app_server::OpenUrl(const QStringList &uris) {
 }
 
 void app_server::openUrl(const QStringList &uris) {
-  qDebug() << "[dbus app] openUrl called:" << uris;
-  open_urls(uris);
+    qDebug() << "[dbus app] openUrl called:" << uris;
+    open_urls(uris);
 }
 
 void app_server::open_urls(const QStringList &uris) {

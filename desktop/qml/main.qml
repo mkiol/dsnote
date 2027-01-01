@@ -581,7 +581,11 @@ ApplicationWindow {
 
     Connections {
         target: _app_server
-        function onActivate_requested() {
+        function onActivate_requested(force) {
+            if (!force && !appWin.visible && _settings.start_in_tray && _settings.use_tray) {
+                // ignore activate requests originating from dbus when app is configured to start hidden
+                return
+            }
             appWin.show()
             appWin.raise()
         }

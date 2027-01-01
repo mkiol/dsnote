@@ -61,7 +61,7 @@ class app_server : public QObject {
     Q_INVOKABLE QVariantList GetTtsModels();
 
    signals:
-    void activate_requested();
+    void activate_requested(bool force);
     void urls_to_open_requested(const QList<QUrl> &urls);
     void text_to_open_requested(const QString &text);
     // dbus dsnote api
@@ -93,7 +93,7 @@ class app_server : public QObject {
 
     void open_urls(const QStringList &uris);
     void urls_to_open(const QList<QUrl> &urls);
-    void text_to_open(const QString& text);
+    void text_to_open(const QString &text);
     int request_another_instance(const cmd::options &options);
     QVariantMap active_stt_model() const;
     QVariantMap active_tts_model() const;
